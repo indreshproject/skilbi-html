@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+      <!-- ==================== New Dashboard Outer Start ============== -->
+      <div class="new-dashboard-recruitment-wrapper min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+         <!-- New Dashboard Sidebar Start -->
+         <div class="new-dashboard-sidebar dark-sidebar d-flex flex-column">
+            <div class="nds-head position-relative">
+               <a href="#!" class="ndr-logo"><img src="include/images/skillbi-logo-entrprise.svg" alt=""></a> 
+               <a href="#!" class="new-dashboard-close-mob d-lg-none d-block align-self-center"><img src="include/images/close-modal-icon.svg" alt=""></a> 
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH START ======= -->
+            <div class="nds-toggle-switch">
+               <div class="btn-group c-btn-toggle">
+                  <div class="c-btn w-50">
+                     <input type="radio" id="option-0" name="options" value="Recruitment" checked="checked"><label class="w-100 d-flex align-items-center justify-content-center input-label" for="option-0">Recruitment</label>
+                  </div>
+                  <div class="c-btn w-50"><input type="radio" id="option-1" name="options" value="Mentorship"><label class="w-100 d-flex align-items-center justify-content-center input-label" for="option-1">Mentorship</label></div>
+               </div>
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH END ======= -->
+            <div class="nds-page-scroll-box add-custom-scroll">
+               <ul class="page-nav-list">
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-home.svg" alt="" />
+                     <span class="page-nav-text">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-briefcase.svg" alt="" />
+                     <span class="page-nav-text">My jobs</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item active">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-personalcard.svg" alt="" />
+                     <span class="page-nav-text">Candidate profiles</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-chat.svg" alt="" />
+                     <span class="page-nav-text">Messages</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-graph.svg" alt="" />
+                     <span class="page-nav-text">Analytics</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-calendar.svg" alt="" />
+                     <span class="page-nav-text">My schedule</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-profile.svg" alt="" />
+                     <span class="page-nav-text">More</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+            <div class="nds-footer">
+               <div class="nds-help-center">
+                  <div class="nds-help-center-icon"><img src="include/images/message-question-icon.svg" alt=""></div>
+                  <h3>Help center</h3>
+                  <p>Amet minim mollit non deserut ullamco est sit aliqua dolor.</p>
+                  <a href="#!" class="btn btn-block btn-transparent">Get help</a>
+               </div>
+               <div class="nds-footer-main d-flex flex-wrap justify-content-between align-items-center">
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-setting-icon.svg" alt=""></a>
+                  <div class="nfm-profile">
+                     <span class="nfm-indicator"></span>
+                     <img src="include/images/image-avatar.svg" alt="">
+                  </div>
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-logout-icon.svg" alt=""></a> 
+               </div>
+            </div>
+         </div>
+         <!-- New Dashboard Sidebar End -->
+         <!-- New Dashboard Main Start --> 
+         <div class="new-dashboard-main-content overflow-hidden">            
+            <div class="new-dashboard-body d-flex">               
+               <!-- =============================== Section Start ================================== -->
+               <div class="nd-page-wrapper ideal-condidate-container w-100 bg-white overflow-hidden">
+                <div class="nd-page-header d-md-flex align-items-md-center justify-content-md-between">
+                    <div class="nd-page-header-text">
+                       <button type="button" class="back-arrow-button d-flex align-items-center"><img src="include/images/left-angle.svg" alt="left angle" /> back</button>
+                       <div class="nd-page-title">Edit ideal candidate attributes</div>
+                    </div>
+                 </div>
+                <div class="nd-page-body"> 
+                    <div class="page-form-group">
+                        <div class="pfg-heading mb-2 d-flex align-items-center">
+                           Compatibity score
+                           <button type="button" class="not-verifed-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-slash.svg" alt=""></button>
+                        </div>
+                        <div class="pfg-body">
+                            <div class="pfg-radio-group d-flex align-items-center">
+                                <div class="pfg-radio-item">
+                                   <div class="pfg-radio-box w-100 h-100 d-flex flex-column position-relative">
+                                      <input type="radio" name="groupRadio" id="groupRadio1" checked="">
+                                      <label for="groupRadio1" class="group-radio-label">Any</label>
+                                   </div>
+                                </div>
+                                <div class="pfg-radio-item">
+                                   <div class="pfg-radio-box w-100 h-100 d-flex flex-column position-relative">
+                                      <input type="radio" name="groupRadio" id="groupRadio2">
+                                      <label for="groupRadio2" class="group-radio-label">&gt; 20</label>
+                                   </div>
+                                </div>
+                                <div class="pfg-radio-item">
+                                   <div class="pfg-radio-box w-100 h-100 d-flex flex-column position-relative">
+                                      <input type="radio" name="groupRadio" id="groupRadio3">
+                                      <label for="groupRadio3" class="group-radio-label">&gt; 40</label>
+                                   </div>
+                                </div>
+                                <div class="pfg-radio-item">
+                                   <div class="pfg-radio-box w-100 h-100 d-flex flex-column position-relative">
+                                      <input type="radio" name="groupRadio" id="groupRadio4">
+                                      <label for="groupRadio4" class="group-radio-label">&gt; 60</label>
+                                   </div>
+                                </div>
+                                <div class="pfg-radio-item">
+                                   <div class="pfg-radio-box w-100 h-100 d-flex flex-column position-relative">
+                                      <input type="radio" name="groupRadio" id="groupRadio5">
+                                      <label for="groupRadio5" class="group-radio-label">&gt; 80</label>
+                                   </div>
+                                </div>
+                                <div class="pfg-radio-item">
+                                   <div class="pfg-radio-box w-100 h-100 d-flex flex-column position-relative">
+                                      <input type="radio" name="groupRadio" id="groupRadio6">
+                                      <label for="groupRadio6" class="group-radio-label">&gt; 100</label>
+                                   </div>
+                                </div>
+                             </div>
+                        </div>
+                    </div>
+                    <div class="page-form-group">
+                        <div class="pfg-heading d-flex align-items-center">Core Attributes<button type="button" class="not-verifed-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-slash.svg" alt=""></button>
+                        </div>
+                        <div class="pfg-body">
+                           <div class="pfg-body-row">
+                              <div class="pfg-label-box mb-2 d-flex align-items-center">
+                                 <span>General</span> 
+                              </div>
+                              <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Strong communication skills</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Attention to detail</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Positive attitude</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Adaptability</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Problem solving</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Teamwork and collaboration</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon has-grey-labeled font-weight-normal">Strong work ethics</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon has-grey-labeled font-weight-normal">Takes initiative</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon has-grey-labeled font-weight-normal">Willingness to learn</div></div>
+                              </div>
+                           </div>
+                           <div class="pfg-body-row">
+                              <div class="pfg-label-box mb-2 d-flex align-items-center">
+                                 <span>Role specific</span>
+                                 <!-- <div class="pfg-label-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-slash.svg" alt="" /></div> -->
+                              </div>
+                              <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Interest in the role</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Relevant experience</div></div>
+                                 <div class="pt-item"><div class="btn-labeled has-no-icon">Relevant education</div></div>
+                              </div>
+                           </div>
+                        </div>
+                    </div>
+                    <div class="page-form-group">
+                        <div class="pfg-heading d-flex align-items-center">
+                           Competencies
+                           <button type="button" class="not-verifed-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-st-icon.svg" alt=""></button>
+                        </div>
+                        <div class="pfg-body">
+                           <div class="pfg-body-row">
+                              <div class="pfg-label-box d-flex align-items-center">
+                                 <span>Software knowledge</span>
+                              </div>
+                              <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                 <div class="pt-item"><div class="btn-labeled">Figma<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Adobe XD<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Sketch<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Dreamweaver<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Illustrator<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">After effects<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Cinema 4D<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Webflow<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Framer<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="add-tag-input-box d-flex"><input type="text" class="add-tag-input"><button type="button">Save</button></div></div>
+                              </div>
+                           </div>
+                           <div class="pfg-body-row">
+                              <div class="pfg-label-box d-flex align-items-center">
+                                 <span>Skills</span>
+                              </div>
+                              <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                 <div class="pt-item"><div class="btn-labeled">Wireframing<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Ux design<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">User research<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><div class="btn-labeled">Prototyping<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                 <div class="pt-item"><button type="button" class="green-outline-btn d-flex align-items-center justify-content-center">Add <img src="include/images/7d-plus-icon.svg" alt=""></button></div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                    <div class="page-form-group">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="pfg-heading mb-0 d-flex align-items-center">Personality Preferences <button type="button" class="not-verifed-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-slash.svg" alt=""></button></div>
+                        <div class="pfg-label-icon-box d-flex align-items-center justify-content-center rounded-pill">Coming soon <img src="include/images/blue-lock-2.svg" alt="" /></div>
+
+                    </div>
+                    <div class="pfg-body">
+                        <div class="btn-labeled-group grey-labeled-group d-flex flex-wrap align-items-center">
+                            <div class="btn-labeled font-weight-normal has-grey-labeled">Realistic</div>
+                            <div class="btn-labeled font-weight-normal has-grey-labeled">Investigative</div>
+                            <div class="btn-labeled font-weight-normal has-grey-labeled">Artistic</div>
+                            <div class="btn-labeled font-weight-normal has-grey-labeled">Social</div>
+                            <div class="btn-labeled font-weight-normal has-grey-labeled">Enterprising</div>
+                            <div class="btn-labeled font-weight-normal has-grey-labeled">Conventional</div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="page-form-group">
+                        <div class="pfg-heading d-flex align-items-center">
+                            Experience level
+                            <button type="button" class="not-verifed-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-st-icon.svg" alt=""></button>
+                         </div>
+                         <div class="pfg-body">
+                            <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                <div class="pt-item"><div class="btn-labeled has-no-icon">Graduate</div></div>
+                                <div class="pt-item"><div class="btn-labeled has-no-icon has-grey-labeled font-weight-normal">Some experience</div></div>
+                                <div class="pt-item"><div class="btn-labeled has-no-icon has-grey-labeled font-weight-normal">Very experienced</div></div>
+                             </div>
+                         </div>
+                    </div>
+                    <div class="page-form-group">
+                        <div class="pfg-heading d-flex align-items-center">
+                            Advanced
+                            <button type="button" class="not-verifed-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-st-icon.svg" alt=""></button>
+                         </div>
+                         <div class="pfg-body">
+                            <div class="page-form-group">
+                                <div class="page-radio-group d-flex flex-wrap align-items-center">
+                                   <div class="page-radio-item">
+                                      <label class="group-radios-label">Role type</label>
+                                      <div class="group-radios-group d-flex align-items-center">
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio1" id="groupRadio1" checked="">
+                                               <label for="groupRadio1" class="group-radio-label">Intership</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio1" id="groupRadio2">
+                                               <label for="groupRadio2" class="group-radio-label">Full-time</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio1" id="groupRadio3">
+                                               <label for="groupRadio3" class="group-radio-label">Part-time</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio1" id="groupRadio4">
+                                               <label for="groupRadio4" class="group-radio-label">Project</label>
+                                            </div>
+                                         </div>
+                                      </div>
+                                   </div>
+                                   <div class="page-radio-item">
+                                      <label class="group-radios-label">Location</label>
+                                      <div class="group-radios-group d-flex align-items-center">
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio2" id="groupRadio1" checked="">
+                                               <label for="groupRadio1" class="group-radio-label">Remote role</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio2" id="groupRadio2">
+                                               <label for="groupRadio2" class="group-radio-label">Hybrid</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio2" id="groupRadio3">
+                                               <label for="groupRadio3" class="group-radio-label">Needed on site</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio2" id="groupRadio4">
+                                               <label for="groupRadio4" class="group-radio-label">Flexible</label>
+                                            </div>
+                                         </div>
+                                      </div>
+                                   </div>
+                                </div>
+                                <div class="page-radio-group d-flex flex-wrap align-items-center">
+                                   <div class="page-radio-item">
+                                      <label class="group-radios-label">Academic credits</label>
+                                      <div class="group-radios-group d-flex align-items-center">
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio3" id="groupRadio1" checked="">
+                                               <label for="groupRadio1" class="group-radio-label">Required</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio3" id="groupRadio2">
+                                               <label for="groupRadio2" class="group-radio-label">Not required</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio3" id="groupRadio3">
+                                               <label for="groupRadio2" class="group-radio-label">Sponsorship available</label>
+                                            </div>
+                                         </div>
+                                      </div>
+                                   </div>
+                                   <div class="page-radio-item">
+                                      <label class="group-radios-label">Work Authorization</label>
+                                      <div class="group-radios-group d-flex align-items-center">
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio4" id="groupRadio1">
+                                               <label for="groupRadio1" class="group-radio-label">Immediately</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio4" id="groupRadio2">
+                                               <label for="groupRadio2" class="group-radio-label">In a week</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio4" id="groupRadio3">
+                                               <label for="groupRadio3" class="group-radio-label">In two weeks</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio4" id="groupRadio4" checked="">
+                                               <label for="groupRadio3" class="group-radio-label">in a month</label>
+                                            </div>
+                                         </div>
+                                         <div class="group-radios-item">
+                                            <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                               <input type="radio" name="groupRadio4" id="groupRadio5">
+                                               <label for="groupRadio3" class="group-radio-label">Any time</label>
+                                            </div>
+                                         </div>
+                                      </div>
+                                   </div>
+                                </div>                                
+                             </div>
+                         </div>
+                     </div>
+                </div>
+                <div class="ng-page-footer d-flex align-content-center justify-content-end mt-auto"> 
+                    <a href="#!" class="btn-group-btn has-green-btn btn-lg-btn d-flex align-items-center justify-content-center">Save</a>
+                 </div>
+             </div>
+               <!-- ============================== Section End   =================================== -->
+            </div>
+         </div>
+         <!-- New Dashboard Main End -->
+      </div>
+      <!-- ==================== New Dashboard Outer End ============== --> 
+      <div class="sidebar-overlay"></div>
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

@@ -1,0 +1,5 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="20" height="20" rx="10" fill="#C3DAFE"/>
+<line y1="-0.75" x2="11.0255" y2="-0.75" transform="matrix(-0.707072 -0.707142 0.707072 -0.707142 14.3906 13.3408)" stroke="#146CFB" stroke-width="1.5"/>
+<line y1="-0.75" x2="11.0255" y2="-0.75" transform="matrix(0.707072 -0.707142 0.707072 0.707142 6.59375 14.4561)" stroke="#146CFB" stroke-width="1.5"/>
+</svg>

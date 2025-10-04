@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header3">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation" id="mainMenu">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <a class="navbar-brand" href="#!"><img src="include/images/logo.svg" alt="" /></a>                  
+                  <div class="navbar-collapse collapse" id="mainNav">
+                     <div class="navbar-inside">
+                        <ul class="navbar-nav">
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Dashboard
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              SMART Goals
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Mentor Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Project Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Event Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Chat
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center">
+                     <div class="header-help-icon dropdown">
+                        <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img class="size-24x24" src="include/images/help-icircle.svg" alt="" />
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Onboarding</a>
+                           <a class="dropdown-item" href="#!">Tutorials</a>
+                        </div>
+                     </div>
+                     <div class="header-notification-dropdown dropdown">
+                        <div class="dropdown-toggle">
+                           <div class="dropdown-toggle-icon position-relative">
+                              <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M15.7656 7C15.7656 5.4087 15.1335 3.88258 14.0083 2.75736C12.883 1.63214 11.3569 1 9.76562 1C8.17433 1 6.6482 1.63214 5.52298 2.75736C4.39777 3.88258 3.76563 5.4087 3.76562 7C3.76563 14 0.765625 16 0.765625 16H18.7656C18.7656 16 15.7656 14 15.7656 7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                 <path d="M11.4952 20C11.3193 20.3031 11.067 20.5547 10.7634 20.7295C10.4598 20.9044 10.1155 20.9965 9.76516 20.9965C9.41478 20.9965 9.07055 20.9044 8.76693 20.7295C8.46331 20.5547 8.21097 20.3031 8.03516 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              </svg>
+                              <span class="notify-count">0</span>
+                           </div>
+                        </div>
+                        <div class="dropdown-menu dropdown-menu-right notify-dropdrown-menu">
+                           <div class="notify-box h-100 d-flex flex-column">
+                              <div class="notify-header d-flex align-items-center">
+                                 <h4>Notifications</h4>
+                                 <div class="markall-text-btn ml-auto">Mark all as read</div>
+                              </div>
+                              <div class="notify-body" data-simplebar>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/Justin.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Justin Donin</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/tatiana.jpg" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Tatiana Botosh</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/kaiya.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Kaiya Lubin</h3>
+                                          <div class="notify-message">Dictum aliquam vitae semper at blandit. Erat nulla urna eu neque pretium. Nulla aenean turpis donec sit egestas.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/abram.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Abram Gouse</h3>
+                                          <div class="notify-message">Sent you a coffee chat request.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="loader-topbar"></div>
+                              </div>
+                              <div class="notify-footer mt-auto">
+                                 <a href="#!" class="viewall-notify-btn" data-toggle="modal" data-target="#notificationModal">View All Notifications</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="header-profile-menu dropdown">
+                        <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="include/images/profile-img.svg" width="30" height="30" class="rounded-circle"><i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Edit Profile</a>
+                           <a class="dropdown-item" href="#!">Settings</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Become a Mentor</a>
+                           <a class="dropdown-item" href="#!">Become an Alumni</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Help</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item logout-item" href="#!">Logout</a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <main id="main" class="bg-white">
+         <!--============================== content container start==============================-->
+         <div class="content-container">
+            <div class="container-fluid">
+               <div class="row mb-5">
+                  <div class="col-sm-2"><a href="#!" class="btn4 btn-default" data-toggle="modal" data-target="#mentorFilter">Filters</a></div>
+               </div>
+               <div class="row mb-5">
+                  <div class="col-sm-2"><a href="#!" class="btn4 btn-default" data-toggle="modal" data-target="#applicationFourm">application form</a></div>
+               </div>
+               <div class="row mb-5">
+                  <div class="col-sm-2"><a href="#!" class="btn4 btn-default" data-toggle="modal" data-target="#Invite">Invite</a></div>
+               </div>
+            </div>
+         </div>
+         <!--============================== content container End ==============================-->
+      </main>
+      <!--============================== Filter Modal start ==============================-->
+      <div class="modal left fade profile-notification-modal" id="mentorFilter" tabindex="-1" role="dialog" aria-labelledby="mentorFilter">
+         <div class="modal-dialog" role="document">
+            <div class="modal-content">
+               <div class="pn-head d-flex align-items-center justify-content-between">
+                  <h5>Filters</h5>
+                  <button type="button" class="close notification-close-icon" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="pn-body" data-simplebar>
+                  <div class="pn-top-wapper">
+                     <div class="pn-top-heading d-flex align-items-center justify-content-between">
+                        <b>Selected Filters</b>
+                        <a href="#!" class="clear_filter_btn">Clear filters</a>
+                     </div>
+                     <div class="tags-wrapper d-flex flex-wrap">
+                        <div class="tag">
+                           <span>Cleveland, Ohio, U.S</span>
+                           <div class="tags-close-icon"><img src="include/images/tags-chevron-down.svg" alt="" /></div>
+                        </div>
+                        <div class="tag">
+                           <span>Intermediate</span>
+                           <div class="tags-close-icon"><img src="include/images/tags-chevron-down.svg" alt="" /></div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="accordion-outer">
+                     <div class="accordion custom-accor" id="filterAccordion">
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true">Experience Level</div>
+                           <div id="collapseOne" class="collapse show"  data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="beginner">
+                                    <label class="form-check-label" for="beginner">Beginner</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="intermediate">
+                                    <label class="form-check-label" for="intermediate">Intermediate</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="expert">
+                                    <label class="form-check-label" for="expert">Expert</label>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false">Industries</div>
+                           <div id="collapseTwo" class="collapse" data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-group">
+                                    <select class="form-select">
+                                       <option>Select</option>
+                                       <option>1</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                    </select>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false">Location</div>
+                           <div id="collapseThree" class="collapse"  data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-group">
+                                    <select class="form-select">
+                                       <option>Hybrid Select</option>
+                                       <option>1</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                    </select>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false">Position Type</div>
+                           <div id="collapseFour" class="collapse" data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="project">
+                                    <label class="form-check-label" for="project">Project</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="Internship">
+                                    <label class="form-check-label" for="Internship">Internship</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="apprenticeship">
+                                    <label class="form-check-label" for="apprenticeship">Apprenticeship</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="fullTime">
+                                    <label class="form-check-label" for="fullTime">Full-Time</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="partTime">
+                                    <label class="form-check-label" for="partTime">Part-Time</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="contract">
+                                    <label class="form-check-label" for="contract">Contract</label>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false">Exclusive</div>
+                           <div id="collapseFive" class="collapse"  data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-group">
+                                    <select class="form-select">
+                                       <option>University</option>
+                                       <option>1</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                       <option>2</option>
+                                    </select>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="pn-footer">
+                  <button type="submit" class="btn btn-blue btn-block btn-lg">Search</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Filter Modal End ==============================-->      
+      <!-- ========================  Application Fourm Modal start ========================= -->
+      <div class="modal fade skilbi-custom-modal" id="applicationFourm" tabindex="-1">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="app-forum-content-box">
+                  <div class="app-forum-header position-relative text-white">
+                     <img src="include/images/app-forum-bg.png" class="app-forum-bg" alt="">
+                     <div class="afh-content">
+                        <h6>Application for Sed amet quis massa praesenltrices sociis egestas urna</h6>
+                        <a href="#!" class="app-forum-btn">View project</a>
+                        <div class="modal-close-icon" data-dismiss="modal">
+                           <img src="include/images/large-close-white.svg" alt="" />
+                        </div>
+                     </div>
+                  </div>
+                  <div class="app-forum-body">
+                     <b>Posted by</b>
+                     <div class="app-forum-profile-box d-flex flex-wrap">
+                        <div class="app-forum-profile-img">
+                           <img src="include/images/alt-profile.png" alt="">
+                        </div>
+                        <div class="app-forum-txt-box">
+                           <h6>Mallory Marach</h6>
+                           <p>Founder & CEO <span>Skilbi</span></p>
+                        </div>
+                     </div>
+                     <h5>Why Should You Be selected?</h5>
+                     <div class="app-forum-form">
+                        <textarea class="form-control" id="textarea4" placeholder="Sed amet quis massa praesent. Ultrices sociis egestas urna tellus consequat. Ac etiam at imperdiet amet sed a, sit purus. Lobortis egestas consequat semper turpis sodales in tristique. Leo et nisi turpis nisi tincidunt libero habitant ut. Tempus volutpat, nec amet, a mi quam risus tincidunt."></textarea>
+                     </div>
+                     <div class="app-forum-form">
+                        <div class="app-forum-label d-flex align-items-center justify-content-between">
+                           <h5>Answers to Screening Questions</h5>
+                           <div class="app-view-btn d-flex align-items-center js-btn-popover--custom" id="pover-one"  data-toggless="popover" data-trigger="click" data-placement="top">
+                              <div class="app-view-icon"><img src="include/images/blue-eye-icon.svg" alt="" /></div>
+                              <span>View</span>
+
+                              <div  class="popover-content">
+                                 <div id="popover-one" class="popover-content-box">
+                                    <ul class="popover-number-list">
+                                       <li><span>1.</span> Libero vestibulum nisl, leo interdum leo, faucibus ornare et. Vestibulum, purus est etiam lacus.</li>                                       
+                                       <li><span>2.</span> Enim elementum convallis vel donec magna. Nunc, cursus senectus ligula eget quis convallis. Sodales aliquet montes, hac erat egestas.</li> 
+                                       <li><span>3.</span> Et diam id amet nibh arcu tincidunt lobortis egestas posuere. Quis phasellus vulputate massa vitae et imperdiet est faucibus habitasse.</li>
+                                    </ul>
+                                 </div>
+                              </div>
+
+
+
+
+                           </div>
+
+
+                        </div>
+                        <textarea class="form-control" id="textarea5" placeholder="Sed amet quis massa praesent. Ultrices sociis egestas urna tellus consequat. Ac etiam at imperdiet amet sed a, sit purus. Lobortis egestas consequat semper turpis sodales in tristique. Leo et nisi turpis nisi tincidunt libero habitant ut."></textarea>
+                     </div>
+                     <div class="app-forum-form">
+                        <div class="app-forum-group d-flex align-items-center">
+                           <h5 class="mb-0">SMART Goal (optional)</h5>
+                           <div class="app-intfo-icon" data-container="body" data-toggle="popover" data-placement="top" data-content="Adding a SMART GOAL makes your application standout and shows how this role fits into your larger career goal.">
+                              <img src="include/images/help-circle--01.svg" alt="" />
+                           </div>
+                        </div>
+                        <input class="form-control" type="text" placeholder="Select a SMART Goal that aligns with this role" />
+                     </div>
+                     <div class="app-forum-form">
+                        <h5>Resume (Optional)</h5>
+                        <div class="app-file-input">
+                           <label for="uploadResume">Upload Resume</label>
+                           <input type="file" class="form-control-file" id="uploadResume">
+                        </div>
+                     </div>
+                     <div class="app-forum-button">
+                        <a href="#!" class="btn4 btn-blue btn-xxl">Apply</a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================  Application Fourm Modal End ========================= -->
+      <!-- ======================== Invite Modal start =============================== -->
+      <div class="modal fade custom-invite-modal" id="Invite" tabindex="-1">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="cim-content-box position-relative">
+                  <div class="cim-close-icon" data-dismiss="modal">
+                     <img src="include/images/thin-close-icon.svg" alt="" />
+                  </div>
+                  <h5>Invite to <span>< Project name ></span></h5>
+                  <div class="cim-filter-row d-md-flex flex-md-wrap align-items-md-center">
+                     <div class="cia-search-box">
+                        <div class="cia-search-icon-box d-flex align-items-center"><img src="include/images/search-user-icon.svg" alt=""></div>
+                        <input type="text" class="cim-form-control" placeholder="Search users">
+                     </div>
+                     <div class="cim-text-box">Invitations Left  : <span>08</span></div>
+                     <div class="custom-dropdown-small dropdown ml-auto">
+                        <a href="#!" class="filter-button-box dropdown-toggle" role="button" id="filterSearch" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                           <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M3 14.0002V9.3335" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M3 6.66667V2" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M8.3335 14V8" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M8.3335 5.33333V2" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M13.6665 13.9998V10.6665" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M13.6665 8V2" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M1 9.3335H5" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M6.3335 5.3335H10.3335" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M11.6665 10.6665H15.6665" stroke-linecap="round" stroke-linejoin="round"></path>
+                           </svg>
+                           Filter
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="filterSearch">
+                           <form>
+                              <div class="form-group">
+                                 <input class="form-control" type="text" placeholder="Skills">
+                              </div>
+                              <div class="form-group">
+                                 <input class="form-control" type="text" placeholder="Industry">
+                              </div>
+                              <div class="form-btn">
+                                 <button type="submit" class="btn4 btn-blue btn-block">Search</button>
+                              </div>
+                           </form>
+                        </div>
+                     </div>
+                  </div>
+                  <ul class="cim-member-list d-flex flex-wrap">
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                     <li class="cim-member-item">
+                        <div class="cim-member-box w-100 h-100 d-flex flex-wrap align-items-center">
+                           <div class="cim-member-img"><img src="include/images/mallory-marach.png" alt="" /></div>
+                           <div class="cim-member-text">
+                              <h5>Mallory Marach</h5>
+                              <p>Founder & CEO, Skilbi</p>
+                           </div>
+                           <span class="cim-text-btn">Invited</span>
+                           <div class="cim-add-member-btn d-flex align-items-center justify-content-center">                           
+                              <img src="include/images/user-plus.svg" alt="" />
+                           </div>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ======================== Invite Modal end =============================== -->
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

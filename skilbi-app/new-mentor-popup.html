@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      
+      <!--============================== Header Start ==============================-->
+      <header id="header3">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation" id="mainMenu">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <a class="navbar-brand" href="#!"><img src="include/images/logo.svg" alt="" /></a>                  
+                  <div class="navbar-collapse collapse" id="mainNav">
+                     <div class="navbar-inside">
+                        <ul class="navbar-nav">
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Dashboard
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              SMART Goals
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Mentor Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Project Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Event Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Chat
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center">
+                     <div class="header-help-icon dropdown">
+                        <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img class="size-24x24" src="include/images/help-icircle.svg" alt="" />
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Onboarding</a>
+                           <a class="dropdown-item" href="#!">Tutorials</a>
+                        </div>
+                     </div>
+                     <div class="header-notification-dropdown dropdown">
+                        <div class="dropdown-toggle">
+                           <div class="dropdown-toggle-icon position-relative">
+                              <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M15.7656 7C15.7656 5.4087 15.1335 3.88258 14.0083 2.75736C12.883 1.63214 11.3569 1 9.76562 1C8.17433 1 6.6482 1.63214 5.52298 2.75736C4.39777 3.88258 3.76563 5.4087 3.76562 7C3.76563 14 0.765625 16 0.765625 16H18.7656C18.7656 16 15.7656 14 15.7656 7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                 <path d="M11.4952 20C11.3193 20.3031 11.067 20.5547 10.7634 20.7295C10.4598 20.9044 10.1155 20.9965 9.76516 20.9965C9.41478 20.9965 9.07055 20.9044 8.76693 20.7295C8.46331 20.5547 8.21097 20.3031 8.03516 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              </svg>
+                              <span class="notify-count">0</span>
+                           </div>
+                        </div>
+                        <div class="dropdown-menu dropdown-menu-right notify-dropdrown-menu">
+                           <div class="notify-box h-100 d-flex flex-column">
+                              <div class="notify-header d-flex align-items-center">
+                                 <h4>Notifications</h4>
+                                 <div class="markall-text-btn ml-auto">Mark all as read</div>
+                              </div>
+                              <div class="notify-body" data-simplebar>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/Justin.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Justin Donin</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/tatiana.jpg" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Tatiana Botosh</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/kaiya.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Kaiya Lubin</h3>
+                                          <div class="notify-message">Dictum aliquam vitae semper at blandit. Erat nulla urna eu neque pretium. Nulla aenean turpis donec sit egestas.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/abram.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Abram Gouse</h3>
+                                          <div class="notify-message">Sent you a coffee chat request.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="loader-topbar"></div>
+                              </div>
+                              <div class="notify-footer mt-auto">
+                                 <a href="#!" class="viewall-notify-btn" data-toggle="modal" data-target="#notificationModal">View All Notifications</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="header-profile-menu dropdown">
+                        <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="include/images/profile-img.svg" width="30" height="30" class="rounded-circle"><i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Edit Profile</a>
+                           <a class="dropdown-item" href="#!">Settings</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Become a Mentor</a>
+                           <a class="dropdown-item" href="#!">Become an Alumni</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Help</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item logout-item" href="#!">Logout</a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <main id="main" class="bg-white">
+         <!--============================== content container start==============================-->
+         <div class="content-container">
+            <div class="container-fluid">
+               <div class="row ml-5">
+                  <div class="col-sm-2">
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#coffeeChatPopup">Coffee Chat popup</a>
+                  </div>
+                  <div class="col-sm-2"><a href="#!" class="btn btn-default" data-toggle="modal" data-target="#mentorFilter">Filters</a></div>
+                                  
+               </div>
+
+            </div>
+         </div>
+         <!--============================== content container End ==============================-->
+      </main>
+      <!--============================== Coffee Chat Modal start==============================-->
+      <div class="modal fade skilbi-custom-modal" id="coffeeChatPopup">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+               </div>
+               <div class="scm-content-box">
+                  <h4 class="skilbi-title">Request Coffee Chat</h4>
+                  <div class="scm-member-details-outer d-flex flex-wrap">
+                     <div class="scm-member-img"><img src="include/images/mrc-member-1.jpg" alt="" /></div>
+                     <div class="scm-member-details">
+                        <h5>Mallory Marach</h5>
+                        <p>Founder & CEO <span>Skilbi</span></p>
+                     </div>
+                  </div>
+                  <div class="form-group">
+                     <label>SMART Goal</label>
+                     <!-- <input type="email" class="form-control" placeholder="Select SMART Goal" />                    -->
+                     <select>
+                        <option>Select SMART Goal</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                     </select>
+                  </div>
+                  <div class="form-group">
+                     <label>Notes</label>
+                     <textarea class="form-control"></textarea>
+                  </div>
+                  <div class="form-btn text-right">
+                     <a href="#!" class="btn btn-xxl btn-blue">Submit</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Coffee Chat Modal End ==============================-->
+      <!--============================== Filter Modal start ==============================-->
+      <div class="modal left fade profile-notification-modal" id="mentorFilter" tabindex="-1" role="dialog" aria-labelledby="mentorFilter">
+         <div class="modal-dialog" role="document">
+            <div class="modal-content">
+               <div class="pn-head d-flex align-items-center justify-content-between">
+                  <h5>Filters</h5>
+                  <button type="button" class="close notification-close-icon" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close.svg" alt="" />
+                  </button>
+               </div>
+               <div class="pn-body">
+                  <div class="pn-top-wapper">
+                     <div class="pn-top-heading d-flex align-items-center justify-content-between">
+                        <b>Selected Filters</b>
+                        <a href="#!" class="clear_filter_btn">Clear filters</a>
+                     </div>
+                     <div class="tags-wrapper d-flex flex-wrap">
+                        <div class="tag">
+                           <span>Cleveland, Ohio, U.S</span>
+                           <div class="tags-close-icon"><img src="include/images/tags-chevron-down.svg" alt="" /></div>
+                        </div>
+                        <div class="tag">
+                           <span>Capital Markets / Hedge Fund / Private Equity</span>
+                           <div class="tags-close-icon"><img src="include/images/tags-chevron-down.svg" alt="" /></div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="accordion-outer">
+                     <div class="accordion custom-accor" id="filterAccordion">
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseOne" aria-expanded="true">Topics</div>
+                           <div id="collapseOne" class="collapse show"  data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="broadcastMedia">
+                                    <label class="form-check-label" for="broadcastMedia">Broadcast Media</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="hedgeFound">
+                                    <label class="form-check-label" for="hedgeFound">Capital Markets / Hedge Fund / Private Equity </label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="civilEngg">
+                                    <label class="form-check-label" for="civilEngg">Civil Engineering</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="cse">
+                                    <label class="form-check-label" for="cse">Computer Software / Engineering</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="consumerGoods">
+                                    <label class="form-check-label" for="consumerGoods">Consumer Goods and Services</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="defenseSpace">
+                                    <label class="form-check-label" for="defenseSpace">Defense / Space</label>
+                                 </div>
+                                 <div class="form-check tick-checkbox">
+                                    <input class="form-check-input" type="checkbox" value="" id="education">
+                                    <label class="form-check-label" for="education">Education</label>
+                                 </div>
+                                 <div class="topic-more-btn"><a href="#!" class="view-all" data-dismiss="modal" data-toggle="modal" data-target="#viewAllTopics">View all</a></div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false">Industries</div>
+                           <div id="collapseTwo" class="collapse" data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 2
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false">Location</div>
+                           <div id="collapseThree" class="collapse"  data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-group">
+                                    <select class="form-select">
+                                      <option>Country</option>
+                                      <option>1</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                    </select>
+                                 </div>
+                                 <div class="form-group">
+                                    <select class="form-select">
+                                      <option>State</option>
+                                      <option>1</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                    </select>
+                                 </div>
+                                 <div class="form-group">
+                                    <select class="form-select">
+                                      <option>City</option>
+                                      <option>1</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                    </select>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="card-header" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false">Exclusive</div>
+                           <div id="collapseFour" class="collapse"  data-parent="#filterAccordion">
+                              <div class="card-body px-0">
+                                 <div class="form-group">
+                                    <select class="form-select">
+                                      <option>Company</option>
+                                      <option>1</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                      <option>2</option>
+                                    </select>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="pn-footer">
+                  <button type="submit" class="btn btn-blue btn-block btn-lg">Search</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Filter Modal End ==============================-->
+      <!--============================== Topic All MOdal start ==============================-->
+      <!-- ================================================  Sub cat modal start ======================================== -->    
+      <div class="modal fade all-topic-modal" id="viewAllTopics" tabindex="-1" role="dialog">
+         <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered">
+            <div class="modal-content">
+               <div class="modal-header">
+                  <h5 class="modal-title">All Topics</h5>
+                  <div class="close-btn" data-dismiss="modal">
+                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6 6L18 18" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                     </svg>
+                  </div>
+               </div>
+               <div class="modal-body">
+                  <ul class="three-column-row d-flex flex-wrap">
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_1" />
+                           <label class="form-check-label" for="sm_check_1">Broadcast Media</label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_2" />
+                           <label class="form-check-label" for="sm_check_2">Broadcast
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_3" />
+                           <label class="form-check-label" for="sm_check_3">Broadcast Media
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_4" />
+                           <label class="form-check-label" for="sm_check_4">Capital Markets / Hedge Fund / Private Equity  
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_5" />
+                           <label class="form-check-label" for="sm_check_5">Capital Markets / Hedge Fund / Private Equity 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_6" />
+                           <label class="form-check-label" for="sm_check_6">Capital Markets / Hedge Fund / Private Equity 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_7" />
+                           <label class="form-check-label" for="sm_check_7">Civil Engineering  
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_8" />
+                           <label class="form-check-label" for="sm_check_8">Civil Engineering 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_9" />
+                           <label class="form-check-label" for="sm_check_9">Civil Engineering 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_10" />
+                           <label class="form-check-label" for="sm_check_10">Computer Software / Engineering 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_11" />
+                           <label class="form-check-label" for="sm_check_11">Computer Software / Engineering 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_12" />
+                           <label class="form-check-label" for="sm_check_12">Computer Software / Engineering  
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_13" />
+                           <label class="form-check-label" for="sm_check_13">Consumer Goods and Services 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_14" />
+                           <label class="form-check-label" for="sm_check_14">Consumer Goods and Services
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_15" />
+                           <label class="form-check-label" for="sm_check_15">Consumer Goods and Services
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_16" />
+                           <label class="form-check-label" for="sm_check_16">Defense / Space 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_17" />
+                           <label class="form-check-label" for="sm_check_17">Defense / Space 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_18" />
+                           <label class="form-check-label" for="sm_check_18">Defense / Space 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_19" />
+                           <label class="form-check-label" for="sm_check_19">Education
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_20" />
+                           <label class="form-check-label" for="sm_check_20">Education
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_21" />
+                           <label class="form-check-label" for="sm_check_21">Education
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_22" />
+                           <label class="form-check-label" for="sm_check_22">Broadcast Media 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_23" />
+                           <label class="form-check-label" for="sm_check_23">Broadcast Media
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_24" />
+                           <label class="form-check-label" for="sm_check_24">Broadcast Media
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_25" />
+                           <label class="form-check-label" for="sm_check_25">Capital Markets / Hedge Fund / Private Equity 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_26" />
+                           <label class="form-check-label" for="sm_check_26">Capital Markets / Hedge Fund / Private Equity 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_27" />
+                           <label class="form-check-label" for="sm_check_27">Capital Markets / Hedge Fund / Private Equity 
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_28" />
+                           <label class="form-check-label" for="sm_check_28">Civil Engineering
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_29" />
+                           <label class="form-check-label" for="sm_check_29">Civil Engineering
+                           </label>
+                        </div>
+                     </li>
+                     <li class="tcr-item">
+                        <div class="form-check d-flex align-items-center tick-checkbox">
+                           <input class="form-check-input" type="checkbox" value="" id="sm_check_30" />
+                           <label class="form-check-label" for="sm_check_30">Civil Engineering
+                           </label>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+               <!--  <div class="modal-footer">
+                  <a href="#!" class="btn btn-black-text" data-bs-dismiss="modal">Clear all</a>
+                  <a href="#!" class="btn btn-default btn-sm">Apply</a>
+                  </div> -->
+            </div>
+         </div>
+      </div>
+      <!-- ================================================  Sub cat modal end ======================================== -->
+      <!--============================== Topic All MOdal End ==============================-->
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

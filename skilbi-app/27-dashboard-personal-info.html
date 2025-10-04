@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+     
+      <!-- ============================== ADMIN PANNEL START HERE ================================== -->
+      <div class="admin-pannel-wrapper has-gray-bg min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+        <div class="admin-sidebar-pannel white-bg d-flex flex-column h-100">
+            <div class="admin-sidebar-pannel-head">
+                <button type="button" class="pannel-back-button text-uppercase d-flex align-items-center justify-content-center rounded-pill"><img src="include/images/arrow-left-2.svg" alt="">BACK</button>
+                <h1 class="admin-page-title mb-0 text-capitalize">Settings</h1>
+            </div>
+            <div class="admin-sidebar-pannel-body flex-grow-1 add-custom-scroll">
+                <ul class="menu">
+                    <li class="menu-header"><span>Workflows</span></li>
+                    <li class="menu-item"><a href="#!">Email templates</a></li>
+                    <li class="menu-item"><a href="#!">Email triggers</a></li>
+                    <li class="menu-item"><a href="#!">Integrations</a></li>
+                    <li class="menu-item"><a href="#!">Enterprise Info</a></li>
+                    <li class="menu-item"><a href="#!">Admins</a></li>
+                    <li class="menu-item"><a href="#!">Rating metrics</a></li>
+                    <li class="menu-item"><a href="#!">Transaction history</a></li>
+                    <li class="menu-item"><a href="#!">Card and billing info</a></li>
+                    <li class="menu-header"><span>My account</span></li>
+                    <li class="menu-item active"><a href="#!">Personal Info</a></li>
+                    <li class="menu-item"><a href="#!">Branding</a></li>
+                    <li class="menu-item"><a href="#!">Security</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="admin-main-pannel">
+            <div class="admin-main-pannel-box white-bg w-100 h-100 d-flex flex-column">
+                <div class="ampb-header d-flex align-items-center justify-content-between">
+                    <div class="align-self-center">
+                        <h2>Personal information</h2>
+                    </div>
+                    <!-- <button type="button" class="green-buttun-green d-flex align-items-center justify-content-center">Save changes</button> -->
+                </div>
+                <div class="ampb-body flex-grow-1">
+                    <div class="upload-thumb-row xs-upload-thumb-row">
+                        <div class="d-flex flex-column">
+                            <div class="utr-image-outer position-relative">
+                                <div class="utr-image rounded-circle d-flex align-items-center justify-content-center"><img src="include/images/ds-rf-img-4.jpg" alt=""></div>
+                                <button type="button" class="utr-button-box position-absolute rounded-circle d-flex align-items-center justify-content-center">
+                                    <img src="include/images/utr-pen-icon.svg" alt="">
+                                    <input type="file" id="file">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="nd-form-group h-team-list-row">
+                        <div class="h-team-item">
+                            <label for="name" class="nd-form-label d-flex align-items-center">Name</label>
+                            <input type="email" class="nd-form-control" id="name" />
+                        </div>
+                        <div class="h-team-item">
+                            <label for="emailAddress" class="nd-form-label d-flex align-items-center">Email address</label>
+                            <input type="email" class="nd-form-control" id="emailAddress" />
+                        </div>
+                    </div>
+                    <div class="nd-form-group h-team-list-row">
+                        <div class="h-team-item">
+                            <label for="acessLevel" class="nd-form-label d-flex align-items-center">Access level</label>
+                            <input type="text" class="nd-form-control" id="acessLevel" value="Manager" />
+                        </div>
+                        <div class="h-team-item">
+                            <label for="product" class="nd-form-label d-flex align-items-center">Product</label>
+                            <input type="tel" class="nd-form-control" id="product" value="Recruitment" />
+                        </div>
+                    </div>
+                    <div class="nd-form-group">
+                        <label for="aboutTextarea1" class="nd-form-label d-flex align-items-center">About</label> 
+                        <textarea class="nd-form-control" id="aboutTextarea1" rows="3"></textarea>
+                    </div>
+                    <!-- <div class="nd-form-group">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <label for="psw" class="nd-form-label d-flex align-items-center">Password</label> 
+                            <button type="button" class="dark-blue-text">Change</button>
+                        </div>
+                        <input type="text" class="nd-form-control" id="psw" />
+                    </div> -->
+                </div>
+            </div>
+        </div>
+      </div>
+      <!-- ============================== ADMIN PANNEL END HERE ==================================== -->
+
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

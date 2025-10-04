@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:ital,wght@0,400;0,500;0,700;1,300&display=swap" rel="stylesheet" />
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      <!--============================== Profile Step Start ============================-->
+      <div class="profile-step-container w-100 position-relative d-flex align-items-center">
+         <div class="side-shape h-100"></div>
+         <div class="profile-step-content-box mx-auto w-100 d-flex flex-column">
+            <div class="page-link-box d-flex align-items-center">
+               <a href="#!" class="page-link-btn d-flex align-items-center">
+                  <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M7 13L1 7L7 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Back</span>
+               </a>
+            </div>
+            <div class="profile-step-main-content flex-grow-1">
+               <div class="profile-step-row d-flex align-items-center flex-wrap">
+                  <div class="d-flex align-items-center">
+                     <div class="psr-img-box"><img src="include/images/profile-image-01.png" alt="" /></div>
+                     <span>Hi, John Doe</span>
+                  </div>
+               </div>
+               <div class="step-title">What students are you looking to hire?</div>
+               <div class="form-check-inline-row d-flex align-items-center">
+                  <div class="form-check circle-type change-input-action" data-id="#stemMajors">
+                     <input class="form-check-input" type="radio" name="radio" id="formCheckOne"  checked="" />
+                     <label class="form-check-label" for="formCheckOne">STEM Majors</label>
+                  </div>
+                  <div class="form-check circle-type change-input-action" data-id="#businessMajors">
+                     <input class="form-check-input" type="radio" name="radio" id="formCheckTwo" />
+                     <label class="form-check-label" for="formCheckTwo">Business Majors</label>
+                  </div>
+                  <div class="form-check circle-type change-input-action" data-id="#both">
+                     <input class="form-check-input" type="radio" name="radio" id="formCheckThree" />
+                     <label class="form-check-label" for="formCheckThree">Both</label>
+                  </div>
+                  <div class="form-check circle-type change-input-action" data-id="#others">
+                     <input class="form-check-input" type="radio" name="radio" id="formCheckFour" />
+                     <label class="form-check-label" for="formCheckFour">Others</label>
+                  </div>
+               </div>
+               <div class="form-check-content-box">
+                  <fieldset class="circle-button-checkbox mt-0" id="stemMajors">
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne1" value="fieldsetGroupOne1"/>
+                        <label class="form-label" for="fieldsetCheckboxOne1">Technology</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne2" value="fieldsetGroupOne2" checked />
+                        <label class="form-label" for="fieldsetCheckboxOne2">Science</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne3" value="fieldsetGroupOne3"/>
+                        <label class="form-label" for="fieldsetCheckboxOne3">Engineering</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne4" value="fieldsetGroupOne4"/>
+                        <label class="form-label" for="fieldsetCheckboxOne4">Communication</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne5" value="fieldsetGroupOne5"/>
+                        <label class="form-label" for="fieldsetCheckboxOne5">Mathematics</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne6" value="fieldsetGroupOne6"/>
+                        <label class="form-label" for="fieldsetCheckboxOne6">Marketing</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne7" value="fieldsetGroupOne7"/>
+                        <label class="form-label" for="fieldsetCheckboxOne7">Finance</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne8" value="fieldsetGroupOne8"/>
+                        <label class="form-label" for="fieldsetCheckboxOne8">Accounting</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxOne9" value="fieldsetGroupOne9"/>
+                        <label class="form-label" for="fieldsetCheckboxOne9">Sales</label>
+                     </div>
+                  </fieldset>
+                  <fieldset class="circle-button-checkbox mt-0" style="display: none;" id="businessMajors">
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo1" value="fieldsetGroupTwo1"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo1">Technology</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo2" value="fieldsetGroupTwo2" checked />
+                        <label class="form-label" for="fieldsetCheckboxTwo2">Science</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo3" value="fieldsetGroupTwo3"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo3">Engineering</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo4" value="fieldsetGroupTwo4"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo4">Communication</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo5" value="fieldsetGroupTwo5"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo5">Mathematics</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo6" value="fieldsetGroupTwo6"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo6">Marketing</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo7" value="fieldsetGroupTwo7"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo7">Finance</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo8" value="fieldsetGroupTwo8"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo8">Accounting</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxTwo9" value="fieldsetGroupTwo9"/>
+                        <label class="form-label" for="fieldsetCheckboxTwo9">Sales</label>
+                     </div>
+                     <!-- <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="radio" name="fieldsetRadio" id="fieldsetGroupOne1" value="fieldsetGroupOne1" checked>
+                        <label class="form-label" for="fieldsetGroupOne1">Accounting</label>
+                        </div>
+                        <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="radio" name="fieldsetRadio" id="fieldsetGroupOne2" value="fieldsetGroupOne2">
+                        <label class="form-label" for="fieldsetGroupOne2">Accounting</label>
+                        </div> -->
+                  </fieldset>
+                  <fieldset class="circle-button-checkbox mt-0" style="display: none;" id="both">
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree1" value="fieldsetGroupThree1"/>
+                        <label class="form-label" for="fieldsetCheckboxThree1">Technology</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree2" value="fieldsetGroupThree2" checked />
+                        <label class="form-label" for="fieldsetCheckboxThree2">Science</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree3" value="fieldsetGroupThree3"/>
+                        <label class="form-label" for="fieldsetCheckboxThree3">Engineering</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree4" value="fieldsetGroupThree4"/>
+                        <label class="form-label" for="fieldsetCheckboxThree4">Communication</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree5" value="fieldsetGroupThree5"/>
+                        <label class="form-label" for="fieldsetCheckboxThree5">Mathematics</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree6" value="fieldsetGroupThree6"/>
+                        <label class="form-label" for="fieldsetCheckboxThree6">Marketing</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree7" value="fieldsetGroupThree7"/>
+                        <label class="form-label" for="fieldsetCheckboxThree7">Finance</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree8" value="fieldsetGroupThree8"/>
+                        <label class="form-label" for="fieldsetCheckboxThree8">Communication</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree9" value="fieldsetGroupThree9"/>
+                        <label class="form-label" for="fieldsetCheckboxThree9">Engineering</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree10" value="fieldsetGroupThree10"/>
+                        <label class="form-label" for="fieldsetCheckboxThree10">Mathematics</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree11" value="fieldsetGroupThree11"/>
+                        <label class="form-label" for="fieldsetCheckboxThree11">Sales</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree12" value="fieldsetGroupThree12"/>
+                        <label class="form-label" for="fieldsetCheckboxThree12">Accounting</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree13" value="fieldsetGroupThree13"/>
+                        <label class="form-label" for="fieldsetCheckboxThree13">Marketing</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree14" value="fieldsetGroupThree14"/>
+                        <label class="form-label" for="fieldsetCheckboxThree14">Engineering</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree15" value="fieldsetGroupThree15"/>
+                        <label class="form-label" for="fieldsetCheckboxThree15">Communication</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree16" value="fieldsetGroupThree16"/>
+                        <label class="form-label" for="fieldsetCheckboxThree16">Mathematics</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree17" value="fieldsetGroupThree17"/>
+                        <label class="form-label" for="fieldsetCheckboxThree17">Marketing</label>
+                     </div>
+                     <div class="form-check-inline m-0 position-relative">
+                        <input class="form-check-input" type="checkbox" id="fieldsetCheckboxThree18" value="fieldsetGroupThree18"/>
+                        <label class="form-label" for="fieldsetCheckboxThree18">Finance</label>
+                     </div>
+                  </fieldset>
+                  <fieldset class="mt-0" style="display: none;"  id="others">
+                     <div class="fieldset-group">
+                        <label class="label">Tell us what students you are looking to hire</label>
+                        <input type="text" class="form-control"  />
+                     </div>
+                  </fieldset>
+               </div>
+            </div>
+            <div class="profile-step-footer mt-auto d-flex align-items-center justify-content-end">
+               <a href="profile-step-2.html" class="btn btn-blue btn-xl">Next</a>
+            </div>
+         </div>
+      </div>
+      <!--============================== Profile Step End ==============================-->
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

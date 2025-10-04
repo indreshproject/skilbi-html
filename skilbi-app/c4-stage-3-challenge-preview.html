@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>skilbi</title>
+    <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+    <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="page-preview-wrapper font-family-plus-jakarta-sans c4-stage-3-preview-wrapper">
+
+        <!-- !! --=========================================== Header start here ==================================-- !! -->
+        <header id="pageHeader">
+            <nav class="navbar">
+                <div class="container container2">
+                    <div class="nav-inside d-flex align-items-end justify-content-between">
+                        <div class="nav-inside-left">
+                            <div class="nav-inside-button  d-flex align-items-center">
+                                <a href="c4-stage-3-18.html"
+                                    class="custom-button-arrow custom-button-arrow-prev rounded-circle d-flex align-items-center justify-content-center">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path id="Vector"
+                                            d="M9.92969 12.9378L5.86527 8.87335C5.38527 8.39335 5.38527 7.60789 5.86527 7.12789L9.92969 3.06348"
+                                            stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                                <a href="c4-stage-3-all-done.html"
+                                    class="custom-button-arrow custom-button-arrow-next rounded-circle d-flex align-items-center justify-content-center">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path id="Vector"
+                                            d="M9.92969 12.9378L5.86527 8.87335C5.38527 8.39335 5.38527 7.60789 5.86527 7.12789L9.92969 3.06348"
+                                            stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </a>
+                            </div>
+                            <h1>Challenge preview</h1>
+                        </div>
+
+                        <div class="nav-inside-right d-flex align-items-center">
+                            <div class="dropdown enterprise-dropdown-menu">
+                                <button
+                                    class="d-btn-transparent dropdown-toggle d-flex align-items-center justify-content-center"
+                                    type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    More
+                                    <img class="carret-drop-icon" src="include/images/chevron-carret-icon.svg" alt="">
+                                </button>
+                                <div class="dropdown-menu dropdown-menu-right">
+                                    <a class="dropdown-item" href="#">Share challenge</a>
+                                    <a class="dropdown-item" href="#">Remove from portfolio</a>
+                                </div>
+                            </div>
+                            <div class="dropdown enterprise-dropdown-menu">
+                                <button
+                                    class="d-btn-default dropdown-toggle d-flex align-items-center justify-content-center"
+                                    type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Edit
+                                    <img class="carret-drop-icon" src="include/images/chevron-edit-icon-white.svg"
+                                        alt="">
+                                </button>
+                                <div class="dropdown-menu dropdown-menu-right">
+                                    <a class="dropdown-item" href="#">Option 1</a>
+                                    <a class="dropdown-item" href="#">Option 2</a>
+                                    <a class="dropdown-item" href="#">Option 3</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- <div class="nav-inside-right d-flex align-items-center">
+                            <a href="#" class="skilbi-icon-btn d-flex align-items-center justify-content-center">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11.75 5.5C12.7855 5.5 13.625 4.66053 13.625 3.625C13.625 2.58947 12.7855 1.75 11.75 1.75C10.7145 1.75 9.875 2.58947 9.875 3.625C9.875 4.66053 10.7145 5.5 11.75 5.5Z" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4.25 9.875C5.28553 9.875 6.125 9.03553 6.125 8C6.125 6.96447 5.28553 6.125 4.25 6.125C3.21447 6.125 2.375 6.96447 2.375 8C2.375 9.03553 3.21447 9.875 4.25 9.875Z" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M11.75 14.25C12.7855 14.25 13.625 13.4105 13.625 12.375C13.625 11.3395 12.7855 10.5 11.75 10.5C10.7145 10.5 9.875 11.3395 9.875 12.375C9.875 13.4105 10.7145 14.25 11.75 14.25Z" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M5.86719 8.94336L10.1359 11.4309" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M10.1297 4.57031L5.86719 7.05781" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>                                    
+                            </a>
+                            <a href="#" class="skilbi-outline-btn d-flex align-items-center justify-content-center">Add to profile 
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.15522 2.34074L10.3286 4.68741C10.4886 5.01407 10.9152 5.32741 11.2752 5.38741L13.4019 5.74074C14.7619 5.96741 15.0819 6.95407 14.1019 7.92741L12.4486 9.58074C12.1686 9.86074 12.0152 10.4007 12.1019 10.7874L12.5752 12.8341C12.9486 14.4541 12.0886 15.0807 10.6552 14.2341L8.66189 13.0541C8.30189 12.8407 7.70856 12.8407 7.34189 13.0541L5.34856 14.2341C3.92189 15.0807 3.05523 14.4474 3.42856 12.8341L3.90189 10.7874C3.98856 10.4007 3.83523 9.86074 3.55523 9.58074L1.90189 7.92741C0.928559 6.95407 1.24189 5.96741 2.60189 5.74074L4.72856 5.38741C5.08189 5.32741 5.50856 5.01407 5.66856 4.68741L6.84189 2.34074C7.48189 1.06741 8.52189 1.06741 9.15522 2.34074Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <!-- !! --=========================================== Header end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container pw-right-image-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="pwr-content d-flex flex-wrap justify-content-between overflow-hidden">
+                            <div class="pwr-text-box">
+                                <div class="pwr-text-insider d-flex flex-column h-100">
+                                    <div class="pwr-icon-box d-flex align-items-center justify-content-center"><img
+                                            src="include/images/pwr-note-icon.svg" alt=""></div>
+                                    <h5>UX Pursuit: The Ideation Challenge ✏️</h5>
+                                    <div class="ui_preview-member-block d-flex flex-column align-items-start mt-auto">
+                                        <div class="ui_pmb-label">Presented by</div>
+                                        <div
+                                            class="ui_pmb-box rounded-pill d-flex flex-wrap align-items-center justify-content-center">
+                                            <div class="ui_pmb-img-box rounded-circle overflow-hidden">
+                                                <img src="include/images/ojas.png" alt="ojas image">
+                                            </div>
+                                            <div class="ui_pmb-text-box">
+                                                <h6>Peter Oladokun</h6>
+                                                <p>University of California • California</p>
+                                                <div class="ui_pmb-social-list d-flex">
+                                                    <div class="ui_pmb-social-item">
+                                                        <a class="ui_pmb-social-box d-flex align-items-center justify-content-center"
+                                                            href="#!">
+                                                            <div
+                                                                class="ui_pmb-social-icon d-flex align-items-center justify-content-center">
+                                                                <img src="include/images/ui_pmb_social-icon-1.svg"
+                                                                    alt="social icon">
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="ui_pmb-social-item">
+                                                        <a class="ui_pmb-social-box d-flex align-items-center justify-content-center"
+                                                            href="#!">
+                                                            <div
+                                                                class="ui_pmb-social-icon d-flex align-items-center justify-content-center">
+                                                                <img src="include/images/ui_pmb_social-icon-2.svg"
+                                                                    alt="social icon">
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="ui_pmb-social-item">
+                                                        <a class="ui_pmb-social-box d-flex align-items-center justify-content-center"
+                                                            href="#!">
+                                                            <div
+                                                                class="ui_pmb-social-icon d-flex align-items-center justify-content-center">
+                                                                <img src="include/images/ui_pmb_social-icon-3.svg"
+                                                                    alt="social icon">
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                    <div class="ui_pmb-social-item">
+                                                        <a class="ui_pmb-social-box d-flex align-items-center justify-content-center"
+                                                            href="#!">
+                                                            <div
+                                                                class="ui_pmb-social-icon d-flex align-items-center justify-content-center">
+                                                                <img src="include/images/ui_pmb_social-icon-4.svg"
+                                                                    alt="social icon">
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pwr-img-box position-relative">
+                                <div class="pwr-img-insider">
+                                    <img src="include/images/c4-s3-challenge-preview-img.png" alt="pwr image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="page__content-container page__intro-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="p-w-content-body">
+                            <div class="c4-stage-3-preview-heading mb-4">
+                                <h4>Challenge overview</h4>
+                            </div>
+                            <p>The objective of this user interview challenge is twofold: firstly, to
+                                identify a problem
+                                that resonates with me personally, and secondly, to create a comprehensive and
+                                empathetic understanding of a specific target user. This exercise aims to showcase my
+                                proficiency in crafting a user persona, which involves delving into the user's world to
+                                gain insights into their behaviors, needs, motivations, and pain points.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="page__content-container preview-badge-grid-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12 position-relative">
+                        <div class="c4-stage-3-preview-heading d-flex flex-column align-items-center">
+                            <div class="c4-s3-preview-heading-icon d-flex align-items-center justify-content-center">
+                                <img src="include/images/c4-s3-icon-1.svg" alt="">
+                            </div>
+                            <h4 class="c4-s3-text-green">STAGE 1:Diving into the core problem</h4>
+                        </div>
+                        <div
+                            class="page__grid-list-box w-100 d-flex flex-column border-radius-20 overflow-hidden ui_grey-bg">
+                            <h6>Problem statement</h6>
+                            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit
+                                officia consequat duis enim velit mollit. Exercitation veniam consequat sunt
+                                nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                                amet sint. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+                                sint. Velit officia consequat duis enim velit mollit. Exercitation veniam
+                                consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit
+                                aliqua dolor do amet sint.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="page__content-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="c4-stage-3-preview-heading d-flex flex-column align-items-center">
+                            <div
+                                class="c4-s3-preview-heading-icon d-flex align-items-center justify-content-center c4-s3-light-blue-bg">
+                                <img src="include/images/c4-s3-icon-2.svg" alt="">
+                            </div>
+                            <h4 class="c4-s3-text-blue">STAGE 2:Generating Ideas to address the problem</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="page__content-container ui_grey-bg">
+                <div class="container container2">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="c4-stage-3-row-group">
+                                <div class="ui_dot-heading d-flex align-items-center">
+                                    <div class="ui_dot"></div>
+                                    <h5>Mind mapping</h5>
+                                </div>
+                                <div class="c4-stage-3-row">
+                                    <div class="c4-stage-3-img"><img src="include/images/c4-s3-mind-mapping-img.png"
+                                            alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="c4-stage-3-row-group">
+                                <div class="ui_dot-heading d-flex align-items-center">
+                                    <div class="ui_dot c4-s3-purple-bg"></div>
+                                    <h5>Story boarding</h5>
+                                </div>
+                                <div class="c4-stage-3-row">
+                                    <div class="text-block-box">
+                                        <h5>My main idea</h5>
+                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+                                            Velit
+                                            officia consequat duis enim velit mollit. Exercitation veniam consequat sunt
+                                            nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                                            amet sint. Velit officia consequat duis enim velit mollit. Exercitation
+                                            veniam
+                                            consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+
+                                <div class="c4-stage-3-row">
+                                    <div class="text-block-box">
+                                        <h5>Why I selected this idea</h5>
+                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+                                            Velit
+                                            officia consequat duis enim velit mollit. Exercitation veniam consequat sunt
+                                            nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                                            amet sint. Velit officia consequat duis enim velit mollit. Exercitation
+                                            veniam
+                                            consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+
+                                <div class="c4-stage-3-row">
+                                    <div class="image-text-card-wrapper">
+                                        <div class="itc-title d-flex align-items-center" for="twTextarea">Visualize best
+                                            ideas through storyboarding
+                                            <div class="position-relative">
+                                                <button type="button"
+                                                    class="ui-tooltip-btn d-flex align-items-center justify-content-center"
+                                                    tabindex="0" data-popover-content="#ui-popover-1"
+                                                    data-trigger="focus" data-toggle="blue-sm-popover"
+                                                    data-placement="bottom">
+                                                    <img src="include/images/ui_blue-info.svg" alt="">
+                                                </button>
+                                                <div id="ui-popover-1" style="display:none;">
+                                                    <div class="popover-body">
+                                                        <div
+                                                            class="d-flex-popover d-flex align-items-center justify-content-between">
+                                                            <h4>Note</h4>
+                                                            <div class="d-flex-popover-btn"><img
+                                                                    src="include/images/close_big-24x24.svg" alt="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="d-flex-body">
+                                                            <p>You can add a min of 6 and a max of 9 cards</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="itc-list d-flex flex-wrap">
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-1.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            1
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-2.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            2
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-3.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            3
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-4.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            4
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-5.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            5
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-6.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            6
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-7.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            7
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-8.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            8
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="itc-item uploaded">
+                                                <div class="itc-box">
+                                                    <div class="itc-img-box">
+                                                        <img src="include/images/itc-img-9.svg" alt="itc img">
+                                                    </div>
+                                                    <div class="itc-text-box d-flex align-items-center">
+                                                        <div
+                                                            class="itc-point d-flex align-items-center justify-content-center">
+                                                            9
+                                                        </div>
+                                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                            do
+                                                            amet sint.</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="c4-stage-3-row">
+                                    <div class="text-block-box">
+                                        <h5>Refining the solution</h5>
+                                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+                                            Velit
+                                            officia consequat duis enim velit mollit. Exercitation veniam consequat sunt
+                                            nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                                            amet sint. Velit officia consequat duis enim velit mollit. Exercitation
+                                            veniam
+                                            consequat sunt nostrud amet.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="page__content-container pt-0">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div
+                            class="page__grid-list-box w-100 d-flex flex-column border-radius-20 overflow-hidden page__grid-color-8">
+                            <h6>What I learned from this challenge</h6>
+                            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+                                consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet
+                                minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Amet minim mollit
+                                non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis
+                                enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit
+                                non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="page__content-container pt-0 skill-learn-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="p-w-grid-head">
+                            <h5>Skills learned</h5>
+                        </div>
+                        <div class="j-badge-list d-flex flex-wrap">
+                            <div class="j-badge-item">
+                                <div class="j-badge d-flex flex-wrap align-items-center justify-content-center">
+                                    Empathy</div>
+                            </div>
+                            <div class="j-badge-item">
+                                <div class="j-badge d-flex flex-wrap align-items-center justify-content-center">
+                                    User Research</div>
+                            </div>
+                            <div class="j-badge-item">
+                                <div class="j-badge d-flex flex-wrap align-items-center justify-content-center">
+                                    Problem Solving</div>
+                            </div>
+                            <div class="j-badge-item">
+                                <div class="j-badge d-flex flex-wrap align-items-center justify-content-center">
+                                    Communication</div>
+                            </div>
+                            <div class="j-badge-item">
+                                <div class="j-badge d-flex flex-wrap align-items-center justify-content-center">
+                                    Collaboration</div>
+                            </div>
+                        </div>
+                        <div class="j-btn-row d-flex align-items-center justify-content-between">
+                            <a href="c4-stage-3-challenge-public-preview.html" class="page__green-link">Save & continue
+                                later</a>
+                            <a href="c4-stage-3-all-done.html"
+                                class="btn-mentor btn-default-green text-center fw-semibold">Next</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <div class="page-progressbar">
+            <div class="progress custom-progress" role="progressbar" aria-valuenow="25" aria-valuemin="0"
+                aria-valuemax="100">
+                <div class="progress-bar" style="width:100%"></div>
+            </div>
+        </div>
+    </div>
+    <script src="include/js/jquery-2.2.2.min.js"></script>
+    <script src="include/js/bootstrap.min.js"></script>
+    <script src="include/js/main.js"></script>
+    <script src="include/js/custom.js"></script>
+</body>
+
+</html>

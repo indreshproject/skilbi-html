@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Cabin&family=Libre+Franklin&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+      <!-- ==================== New Dashboard Outer Start ============== -->
+      <div class="new-dashboard-recruitment-wrapper min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+         <!-- New Dashboard Sidebar Start -->
+         <div class="new-dashboard-sidebar dark-sidebar d-flex flex-column">
+            <div class="nds-head position-relative">
+               <a href="#!" class="ndr-logo"><img src="include/images/skillbi-logo-entrprise.svg" alt=""></a> 
+               <a href="#!" class="new-dashboard-close-mob d-lg-none d-block align-self-center"><img src="include/images/close-modal-icon.svg" alt=""></a> 
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH START ======= -->
+            <div class="nds-toggle-switch">
+               <div class="btn-group c-btn-toggle">
+                  <div class="c-btn w-50">
+                     <input type="radio" id="option-0" name="options" value="Recruitment" checked="checked"><label class="w-100 d-flex align-items-center justify-content-center input-label" for="option-0">Recruitment</label>
+                  </div>
+                  <div class="c-btn w-50"><input type="radio" id="option-1" name="options" value="Mentorship"><label class="w-100 d-flex align-items-center justify-content-center input-label" for="option-1">Mentorship</label></div>
+               </div>
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH END ======= -->
+            <div class="nds-page-scroll-box add-custom-scroll">
+               <ul class="page-nav-list">
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-home.svg" alt="" />
+                     <span class="page-nav-text">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item active">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-briefcase.svg" alt="" />
+                     <span class="page-nav-text">My jobs</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-personalcard.svg" alt="" />
+                     <span class="page-nav-text">candidate profiles</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-chat.svg" alt="" />
+                     <span class="page-nav-text">Messages</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-graph.svg" alt="" />
+                     <span class="page-nav-text">Analytics</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-calendar.svg" alt="" />
+                     <span class="page-nav-text">My schedule</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-profile.svg" alt="" />
+                     <span class="page-nav-text">More</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+            <div class="nds-footer">
+               <div class="nds-help-center">
+                  <div class="nds-help-center-icon"><img src="include/images/message-question-icon.svg" alt=""></div>
+                  <h3>Help center</h3>
+                  <p>Amet minim mollit non deserut ullamco est sit aliqua dolor.</p>
+                  <a href="#!" class="btn btn-block btn-transparent">Get help</a>
+               </div>
+               <div class="nds-footer-main d-flex flex-wrap justify-content-between align-items-center">
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-setting-icon.svg" alt=""></a>
+                  <div class="nfm-profile">
+                     <span class="nfm-indicator"></span>
+                     <img src="include/images/image-avatar.svg" alt="">
+                  </div>
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-logout-icon.svg" alt=""></a> 
+               </div>
+            </div>
+         </div>
+         <!-- New Dashboard Sidebar End -->
+         <!-- New Dashboard Main Start --> 
+         <div class="new-dashboard-main-content overflow-hidden">
+            <div class="new-dashboard-body d-flex">
+               <!-- =============================== Section Start ================================== -->
+               <div class="nd-page-wrapper job-step-container d-flex flex-column bg-white w-100 overflow-hidden">
+                  <div class="nd-page-header d-md-flex align-items-md-center justify-content-md-between">
+                     <div class="nd-page-header-text w-100">
+                        <button type="button" class="back-arrow-button d-flex align-items-center"><img src="include/images/left-angle.svg" alt="left angle" /> back</button>                        
+                        <div class="mt-2 w-100 d-flex align-items-center justify-content-between">
+                           <div class="btn-group-btn2 d-flex align-items-center justify-content-start" role="group">
+                              <a href="#!" class="btn2-item">Top candidates</a>
+                              <a href="#!" class="btn2-item active">All candidates</a>
+                              <a href="#!" class="btn2-item">Shortlisted</a>
+                              <a href="#!" class="btn2-item">Job details</a>
+                           </div>
+                           <div class="dropdown enterprise-dropdown-menu">
+                              <button class="d-btn-default dropdown-toggle" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                              Manage listing
+                              <img class="carret-drop-icon" src="include/images/carret-drop-icon.svg" alt="" />
+                              </button>
+                              <div class="dropdown-menu dropdown-menu-right">
+                                 <a class="dropdown-item" href="#">Duplicate Job post</a>
+                                 <a class="dropdown-item" href="#">Edit hiring team</a>
+                                 <a class="dropdown-item" href="#">Close job post</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="nd-page-body">
+                     <div class="nd-table-wrapper">
+                        <div class="nd-t-filter-row  d-flex flex-wrap align-items-center">
+                           <div class="nd-t-filter-left w-50">
+                              <div class="nd-t-filter-title">Top 20 candidates</div>
+                           </div>
+                           <div class="nd-t-filter-right w-50">
+                              <div class="t-filter-group d-flex align-items-center justify-content-end">
+                                 <div class="t-filter-item">
+                                    <div class="custom-search-custom-box d-flex align-items-center position-relative">
+                                       <input type="text" class="custom-search-custom w-100 h-100" placeholder="Search..." />
+                                       <button type="button" class="custom-search-button d-flex align-items-center justify-content-center"><img src="include/images/iconly-search.svg" alt=""></button>
+                                    </div>
+                                 </div>
+                                 <div class="t-filter-item">
+                                    <button type="button" class="filter-custom-btn"><img src="include/images/ds-blue-filter-icon.svg" alt="" /></button>
+                                 </div>
+                                 <div class="t-filter-item">
+                                    <a href="#!" class="green-outline-green-btn">Reset</a>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="table-page-filter-row d-flex align-items-center justify-content-end">
+                            <div class="table-page-filter-item">
+                                <div class="d-flex align-items-center">
+                                    <div class="tpf-label">Compatibity score</div>
+                                    <div class="tpf-filter-select">
+                                        <select class="nd-form-control">
+                                            <option>>80</option>
+                                            <option>2</option>
+                                            <option>3</option>
+                                            <option>4</option>
+                                            <option>5</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="table-page-filter-item">                                
+                                <div class="d-flex align-items-center">
+                                    <div class="tpf-label">Status</div>
+                                    <div class="tpf-filter-select">
+                                        <select class="nd-form-control">
+                                            <option>Interview</option>
+                                            <option>2</option>
+                                            <option>3</option>
+                                            <option>4</option>
+                                            <option>5</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="table-responsive">
+                           <table class="table candidate-data-table">
+                              <colgroup>
+                                 <col style="width:31%;">
+                                 <col style="width:27%;">
+                                 <col style="width:165px;">
+                                 <col style="width:70px;">
+                                 <col style="width:26px;">
+                              </colgroup>
+                              <tbody>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-1.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Theresa Webb</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label position-relative">
+                                                   Compatibility score
+                                                   <div class="alert custom-alert-blue has-top-arrow alert-dismissible fade show mt-2" role="alert">
+                                                      <div class="cab-header d-flex align-items-center justify-content-between">
+                                                         <h3>Compatibility score</h3>
+                                                         <button type="button" class="cab-close d-flex align-items-center justify-content-center" data-dismiss="alert">
+                                                            <img src="include/images/close_big-24x24.svg" alt="" />
+                                                          </button>
+                                                      </div>
+                                                      <div class="cab-body">
+                                                         <p>This score is calculated based using a combination of the preferred attributes, fit score, personality profile that fit the role you are applying for.</p>
+                                                      </div>                                       
+                                                   </div> 
+                                                </div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Theresa Webb</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title position-relative">
+                                          Shortlist
+                                          <div class="alert custom-alert-blue has-top-arrow alert-right  alert-dismissible fade show" role="alert">
+                                             <div class="cab-header d-flex align-items-center justify-content-between">
+                                                <h3>Shortlist</h3>
+                                                <button type="button" class="cab-close d-flex align-items-center justify-content-center" data-dismiss="alert">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                 </button>
+                                             </div>
+                                             <div class="cab-body">
+                                                <p>Select candidates who may be the best fit for the job role.</p>
+                                             </div>                                       
+                                          </div>
+                                       </div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="1">
+                                          <label class="custom-control-label" for="1"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-1.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Brooklyn Simmons</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Brooklyn Simmons</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="2">
+                                          <label class="custom-control-label" for="2"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-3.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Kathryn Murphy</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Kathryn</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="3">
+                                          <label class="custom-control-label" for="3"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-2.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Darrell Steward</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Darrell Steward</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="4">
+                                          <label class="custom-control-label" for="4"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-4.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Cameron Williamson</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Cameron Williamson</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="5">
+                                          <label class="custom-control-label" for="5"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item">Manage candidate </a>
+                                             <a href="#" class="dropdown-item">Share profile </a>
+                                             <a href="#" class="dropdown-item">Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-5.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Dianne Russell</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Dianne Russell</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                            App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="6">
+                                          <label class="custom-control-label" for="6"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-6.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Robert Fox</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Robert Fox</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="7">
+                                          <label class="custom-control-label" for="7"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-7.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Cameron Williamson</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Cameron Williamson</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="8">
+                                          <label class="custom-control-label" for="8"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-8.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Jane Cooper</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Jane Cooper</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="9">
+                                          <label class="custom-control-label" for="9"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td>
+                                       <div class="c-profile d-flex flex-wrap align-items-center">
+                                          <div class="c-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                             <img src="include/images/candidates-img-9.jpg" alt="" />
+                                          </div>
+                                          <div class="c-profile-content d-flex flex-column">
+                                             <h5>Courtney Henry</h5>
+                                             <div class="c-profile-txt-box d-flex align-items-center">
+                                                <div class="c-profile-label">Compatibility score</div>
+                                                <div class="c-profile-tag">83%</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-text-box position-relative dropdown">
+                                          This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                             They have a passion for machine learning, and have..
+                                          <span class="see-more-dropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             ...see more
+                                           </span>  
+                                          <div class="dropdown-menu">
+                                             <div class="dropdown-flex-header mb-3 d-flex align-items-center justify-content-between">
+                                                <h5 class="mb-0">Learn more about Courtney Henry</h5>
+                                                <button type="button" class="close-dropdownmenu d-flex align-items-center justify-content-center">
+                                                   <img src="include/images/close_big-24x24.svg" alt="" />
+                                                </button>
+                                             </div>
+                                             <p>This candidate is an ambitious product designer who has taken a unique risk of owning a basketball court.
+                                                They have a passion for machine learning, and have already made an impact in the data science industry by 
+                                                building a model to predict housing prices. Their interests in basketball, 
+                                                cooking, and hiking make them a well-rounded individual,
+                                                and their experience with pre-processing datasets with large
+                                                 amounts of missing data makes them uniquely qualified to tackle 
+                                                 difficult projects and achieve success..</p>
+                                          </div>                                        
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Status</div>
+                                       <div class="dropdown custom-dropdown-custom">
+                                          <button class="custom-badges" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                             App Screening
+                                             <span class="badge-arrow">
+                                                <svg width="17" height="20" viewBox="0 0 17 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                   <path d="M13.4336 8.81641H8.24195H3.56695C2.76695 8.81641 2.36695 9.78307 2.93361 10.3497L7.25028 14.6664C7.94195 15.3581 9.06695 15.3581 9.75861 14.6664L11.4003 13.0247L14.0753 10.3497C14.6336 9.78307 14.2336 8.81641 13.4336 8.81641Z"/>
+                                                </svg>
+                                             </span>
+                                          </button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#11ACE2;"> </div>
+                                                App Screening
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#FE9A3E;"> </div>
+                                                Interviewed
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#B277FF;"> </div>
+                                                Reference Checks
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#045AE7;"> </div>
+                                                Offer &amp; Negotiation
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#C00A0A;"> </div>
+                                                rejected
+                                             </a>
+                                             <a href="#" class="dropdown-item">
+                                                <div class="dropdown-dots" style="background:#34B53A;"> </div>
+                                                hired
+                                             </a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="c-td-title">Shortlist</div>
+                                       <div class="c-switch-btn custom-control">
+                                          <input type="checkbox" class="custom-control-input" id="10">
+                                          <label class="custom-control-label" for="10"></label>
+                                       </div>
+                                    </td>
+                                    <td>
+                                       <div class="dropdown page-dropdown-page d-flex align-items-center justify-content-end">
+                                          <button class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><i class="fas fa-ellipsis-v" style="color: #4b545b;"></i></button>
+                                          <div class="dropdown-menu dropdown-menu-right">
+                                             <a href="#" class="dropdown-item"> Manage candidate </a>
+                                             <a href="#" class="dropdown-item"> Share profile </a>
+                                             <a href="#" class="dropdown-item"> Send email</a>
+                                          </div>
+                                       </div>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>                           
+                        </div>
+                        <div class="table-bottom d-flex align-items-center justify-content-end">
+                           <div class="table-bottom-label">Showing 1 - 10 of 80</div>
+                           <div class="d-flex align-items-center">
+                              <nav aria-label="Page navigation example">
+                                 <ul class="pagination d-flex align-items-center">
+                                   <li class="page-item">
+                                       <a class="page-link" href="#">
+                                          <img src="include/images/left-angle-icon.svg" alt="" />
+                                       </a>
+                                    </li>
+                                   <li class="page-item  active"><a class="page-link" href="#">1</a></li>
+                                   <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                   <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                   <li class="page-item"><a class="page-link" href="#">4</a></li>
+                                   <li class="page-item"><a class="page-link" href="#">5</a></li>
+                                   <li class="page-item"><a class="page-link" href="#">6</a></li>
+                                   <li class="page-item"><a class="page-link" href="#">7</a></li>
+                                   <li class="page-item"><a class="page-link" href="#">8</a></li>
+                                   <li class="page-item">
+                                    <a class="page-link" href="#">
+                                       <img src="include/images/right-angle-icon.svg" alt="" />
+                                    </a>
+                                 </li>
+                                 </ul>
+                               </nav>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- ============================== Section End   =================================== -->
+            </div>
+         </div>
+         <!-- New Dashboard Main End -->
+      </div>
+      <!-- ==================== New Dashboard Outer End ============== --> 
+      <div class="sidebar-overlay"></div>
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header3">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation" id="mainMenu">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <a class="navbar-brand" href="#!"><img src="include/images/logo.svg" alt="" /></a>                  
+                  <div class="navbar-collapse collapse" id="mainNav">
+                     <div class="navbar-inside">
+                        <ul class="navbar-nav">
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Dashboard
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              SMART Goals
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Mentor Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Project Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Event Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Chat
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center">
+                     <div class="header-help-icon dropdown">
+                        <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img class="size-24x24" src="include/images/help-icircle.svg" alt="" />
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Onboarding</a>
+                           <a class="dropdown-item" href="#!">Tutorials</a>
+                        </div>
+                     </div>
+                     <div class="header-notification-dropdown dropdown">
+                        <div class="dropdown-toggle">
+                           <div class="dropdown-toggle-icon position-relative">
+                              <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path d="M15.7656 7C15.7656 5.4087 15.1335 3.88258 14.0083 2.75736C12.883 1.63214 11.3569 1 9.76562 1C8.17433 1 6.6482 1.63214 5.52298 2.75736C4.39777 3.88258 3.76563 5.4087 3.76562 7C3.76563 14 0.765625 16 0.765625 16H18.7656C18.7656 16 15.7656 14 15.7656 7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                 <path d="M11.4952 20C11.3193 20.3031 11.067 20.5547 10.7634 20.7295C10.4598 20.9044 10.1155 20.9965 9.76516 20.9965C9.41478 20.9965 9.07055 20.9044 8.76693 20.7295C8.46331 20.5547 8.21097 20.3031 8.03516 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                              </svg>
+                              <span class="notify-count">0</span>
+                           </div>
+                        </div>
+                        <div class="dropdown-menu dropdown-menu-right notify-dropdrown-menu">
+                           <div class="notify-box h-100 d-flex flex-column">
+                              <div class="notify-header d-flex align-items-center">
+                                 <h4>Notifications</h4>
+                                 <div class="markall-text-btn ml-auto">Mark all as read</div>
+                              </div>
+                              <div class="notify-body" data-simplebar>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/Justin.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Justin Donin</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/tatiana.jpg" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Tatiana Botosh</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/kaiya.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Kaiya Lubin</h3>
+                                          <div class="notify-message">Dictum aliquam vitae semper at blandit. Erat nulla urna eu neque pretium. Nulla aenean turpis donec sit egestas.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex  align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/abram.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Abram Gouse</h3>
+                                          <div class="notify-message">Sent you a coffee chat request.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="loader-topbar"></div>
+                              </div>
+                              <div class="notify-footer mt-auto">
+                                 <a href="#!" class="viewall-notify-btn" data-toggle="modal" data-target="#notificationModal">View All Notifications</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="header-profile-menu dropdown">
+                        <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="include/images/profile-img.svg" width="30" height="30" class="rounded-circle"><i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Edit Profile</a>
+                           <a class="dropdown-item" href="#!">Settings</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Become a Mentor</a>
+                           <a class="dropdown-item" href="#!">Become an Alumni</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Help</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item logout-item" href="#!">Logout</a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <main id="main" class="bg-white">
+         <!-- ======================== Inner page banner start ====================== -->
+         <div class="inner-hero-container blue-bg position-relative text-white d-flex align-items-center">
+            <div class="inner-hero-bg" style="background-image: url('include/images/inner-hero-bg.svg');"></div>
+            <div class="container-fluid">
+               <div class="row">
+                  <div class="col-md-12">
+                     <div class="inner-hero-content">
+                        <h1>Welcome to your project management dashboard. Use this to communicate with applicants.</h1>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <!-- ======================== Inner page banner end ======================== -->
+         <!-- ======================== content container start ====================== -->
+         <div class="ph-profile-container">
+            <div class="container-fluid">
+               <div class="row">
+                  <div class="col-md-12">
+                     <div class="header-row d-sm-flex align-items-sm-center justify-content-sm-between">
+                        <h5>Project - Cras ut lobortis ultrices posuere haretra natoque in consequat sed.</h5>
+                        <a href="#!" class="back-button"><img src="include//images/alt-chevron-left.svg" alt="" />Back to My Projects</a>
+                     </div>
+                     <div class="ph-card-row">
+                        <ul class="ph-card-list d-flex flex-wrap">
+                           <li class="ph-card-item">
+                              <div class="ph-card-box w-100 h-100 grey-bg border-radius overflow-hidden">
+                                 <div class="ph-card-header position-relative">
+                                    <div class="ph-card-heading d-flex flex-wrap align-items-center">
+                                       <div class="ph-card-count">1</div>
+                                       <div class="ph-card-text">Pending</div>
+                                    </div>
+                                    <div class="ph-card-bg"><img src="include/images/mr-card-bg1.png" alt="" /></div>
+                                 </div>
+                                 <div class="ph-card-body" data-simplebar>
+                                    <ul class="ph-member-list">
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-1.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Taylor Kuczek</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-2.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Jaylon Culhane</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </li>
+                           <li class="ph-card-item">
+                              <div class="ph-card-box w-100 h-100 grey-bg border-radius overflow-hidden">
+                                 <div class="ph-card-header position-relative">
+                                    <div class="ph-card-heading d-flex flex-wrap align-items-center">
+                                       <div class="ph-card-count">2</div>
+                                       <div class="ph-card-text">In-Progress</div>
+                                    </div>
+                                    <div class="ph-card-bg"><img src="include/images/mr-card-bg2.png" alt="" /></div>
+                                 </div>
+                                 <div class="ph-card-body" data-simplebar>
+                                    <ul class="ph-member-list">
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-1.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Taylor Kuczek</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-3.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Allison George</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-2.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Jaylon Culhane</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </li>
+                           <li class="ph-card-item">
+                              <div class="ph-card-box w-100 h-100 grey-bg border-radius overflow-hidden">
+                                 <div class="ph-card-header position-relative">
+                                    <div class="ph-card-heading d-flex flex-wrap align-items-center">
+                                       <div class="ph-card-count">3</div>
+                                       <div class="ph-card-text">Interviewing</div>
+                                    </div>
+                                    <div class="ph-card-bg"><img src="include/images/mr-card-bg3.png" alt="" /></div>
+                                 </div>
+                                 <div class="ph-card-body" data-simplebar>
+                                    <ul class="ph-member-list">
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-1.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Taylor Kuczek</h4>
+                                             </div>
+                                             <div class="ph-count-notify d-flex align-items-center justify-content-center rounded-circle">3</div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-3.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Allison George</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </li>
+                           <li class="ph-card-item">
+                              <div class="ph-card-box w-100 h-100 grey-bg border-radius overflow-hidden">
+                                 <div class="ph-card-header position-relative d-flex flex-wrap align-items-center">
+                                    <div class="ph-card-heading d-flex flex-wrap align-items-center">
+                                       <div class="ph-card-count">4</div>
+                                       <div class="ph-card-text">Selected</div>
+                                    </div>
+                                    <div class="help-circle-w ml-auto"><img src="include/images/help-circle-w.svg" alt="" /></div>
+                                    <div class="ph-card-bg"><img src="include/images/mr-card-bg4.png" alt="" /></div>
+                                 </div>
+                                 <div class="ph-card-body" data-simplebar>
+                                    <ul class="ph-member-list">
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-1.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Taylor Kuczek</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-3.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Allison George</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-2.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Jaylon Culhane</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-4.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Kaiya Botosh</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-5.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Abram Lipshutz</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-6.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Kaylynn Bergson</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-7.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Madelyn Aminoff</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                       <li class="ph-member-item">
+                                          <a href="#stickytopContaontainer" class="ph-member-box d-flex flex-wrap align-items-center">
+                                             <div class="ph-member-img-box">
+                                                <img class="rounded-circle" src="include/images/ph-card-img-8.png" alt="" />
+                                             </div>
+                                             <div class="ph-member-text-box">
+                                                <h4>Carla Vaccaro</h4>
+                                             </div>
+                                          </a>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <!-- ======================== content container end ====================== -->
+         <!-- ============================= Content container start ====================== -->
+         <div class="ph-card-container" id="stickytopContaontainer">
+            <div class="ph-card-row d-flex flex-column grey-bg add-ph-card-bg">
+               <div class="ph-card-head position-relative">
+                  <div class="ph-card-head-inner d-sm-flex align-items-center justify-content-between">
+                     <div class="ph-card-stage">
+                        <h5>Stage : <span>Interviewing</span></h5>
+                        <h6>Interviewed on  26 June, 2022</h6>
+                     </div>
+                     <div class="ph-card-btn-group d-flex align-items-center">
+                        <a href="#!" class="btn4 btn-red-text btn-sm">Decline</a>
+                        <a href="#!" class="btn4 btn-white btn-sm">Message</a>
+                        <a href="#!" class="btn4 btn-green-geadient-dark btn-sm">Accept</a>
+                     </div>
+                  </div>
+                  <div class="ph-card-pagination d-flex align-items-center">
+                     <a href="#!" class="ph-card-prev-btn d-flex align-items-center">
+                        <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M7 13L1 7L7 1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        Previous                        
+                     </a>
+                     <div class="pagination-nav">01 <span>/ 20</span></div>
+                     <a href="#!" class="ph-card-next-btn d-flex align-items-center">
+                        Next
+                        <svg width="8" height="14" viewBox="0 0 8 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M1 13L7 7L1 1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                     </a>
+                  </div>
+               </div>
+               <div class="ph-card-profile-row d-flex flex-wrap">
+                  <div class="ph-proifle">
+                     <div class="profile-details-wrap" data-simplebar>
+                        <div class="pdw-img">
+                           <img src="include/images/mr-profile1.jpg" alt="" />
+                           <div class="pdw-img-text">
+                              <h5>Craig Lipshutz</h5>
+                              <p>Founder & CEO <span class="d-block">Skilbi</span></p>
+                           </div>
+                           <div class="pdw-view-project-btn">
+                              <a href="#!" class="btn4 btn-orange btn-md">
+                                 <span>View Project</span>
+                                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 8.66667V12.6667C12 13.0203 11.8595 13.3594 11.6095 13.6095C11.3594 13.8595 11.0203 14 10.6667 14H3.33333C2.97971 14 2.64057 13.8595 2.39052 13.6095C2.14048 13.3594 2 13.0203 2 12.6667V5.33333C2 4.97971 2.14048 4.64057 2.39052 4.39052C2.64057 4.14048 2.97971 4 3.33333 4H7.33333" stroke="white" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M10 2H14V6"  stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.66602 9.33333L13.9993 2"  stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                 </svg>
+                              </a>
+                           </div>
+                        </div>
+                        <div class="pdw-content-box" >
+                           <h6>Why Should You Be Selected?</h6>
+                           <p>Ac ac auctor eu eu et at. Aenean tellus lorem quisque at. Adipiscing massa tellus sem nibh. Semper semper sagittis facilisis iaculis orci, eget at blandit euismod. Gravida vitae faucibus justo lorem.</p>
+                           <p>Amet odio nulla pellentesque eget habitant sit quisque. In lectus cursus mattis quis et arcu ac elit amet. Pharetra scelerisque ipsum euismod non id.</p>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="ph-card-profile-text" data-simplebar>
+                     <div class="ph-profile-content-box ph-upper">
+                        <div class="ph-profile-header d-flex flex-wrap align-items-center justify-content-between">
+                           <p>Software Developer at Webexcellis</p>
+                           <a href="#!" class="btn btn-transparent">View Complete Profile</a>
+                        </div>
+                        <div class="ph-profile-content">
+                           <p>I am a self-motivated, hard-working undergraduate student in Business management interested in particular in the HR department. Looking forward to starting my MIB in September 2022. My short future career goals are to gain experience in a big corporation, possibly in the US. My future goals are to open my personal consulting firm, and motivate people...<a href="">view more</a></p>
+                        </div>
+                        <div class="ph-profile-details-box">
+                           <p>He has been</p>
+                           <h6>Working as a CEO in google for past 3 years</h6>
+                        </div>
+                        <div class="ph-profile-details-box">
+                           <p>His core skills are</p>
+                           <h6>Application Coding, Agile Software Development, A Methodical And Systematic Approach To Work, Aero Engineering Thermodynamics,  Leading Cross-Functional Teams, Adaptable...</h6>
+                        </div>
+                        <div class="new-hr-separator"></div>
+                     </div>
+                     <div class="ph-profile-content-box ph-lower d-flex flex-wrap flex-grow-1  pt-0">
+                        <div class="ph-profile-content-details">
+                           <div class="ph-profile-details-box">
+                              <p>Screening Question</p>
+                              <h6>Mauris ut tellus, nisl nulla. Semper varius in eget et nisi, imperdiet egestas tortor et. Posuere maecenas duis faucibus rutrum id sed neque. Mi elementum lorem in risus semper. Orci et nisi, tortor phasellus venenatis. Aliquet lorem ut viverra convallis augue netus ultrices. Sed sed posuere dui arcu hendrerit a sit vel malesuada.</h6>
+                           </div>
+                           <div class="new-hr-separator"></div>
+                           <div class="ph-profile-details-box">
+                              <p>Resume</p>
+                              <div class="block-code-of-download-file d-flex align-items-center">
+                                 <div class="bcodf-file-icon">
+                                    <img src="include/images/bcodf-file.svg" alt="" />
+                                 </div>
+                                 <div class="bcodf-txt-box">
+                                    <h5>Filename</h5>
+                                    <ul class="bcodf-list d-flex flex-wrap">
+                                       <li>PDF</li>
+                                       <li>1.57MB</li>
+                                    </ul>
+                                 </div>
+                                 <div class="bcodf-download-icon">
+                                    <img src="include/images/bcodf-download-icon.svg" alt="" />
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="smart-goals-modal-wrapper">
+                           <div class="smart-goals-modal-row">
+                              <div class="sgmr-box position-relative">
+                                 <div class="sgmr-header d-flex align-items-center justify-content-between">
+                                    <h4>SMART Goal</h4>
+                                    <div class="sgmr-arrow-icon">
+                                       <img src="include/images/chevron-arrow-icon.svg" alt="" />
+                                    </div>
+                                 </div>
+                                 <div class="sgmr-text-box">
+                                    <p>Lorem ipsum dolor sit amet, consectetur acing elit. Varius accumsan massa fauibus comodo eu aliqu. Posuere pellentee in sociis non, diam nec ullamcorper in.</p>
+                                 </div>
+                              </div>
+                              <div class="sgmr-target-icon">
+                                 <img src="include/images/target-icon-1.png" alt="" />
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <!-- ============================= content container end =========================-->
+         <!-- ============================= Smart Goals popup start ============================ -->
+         <div class="smart-goals-modal ph-smart-goals-modal">
+            <div class="sgmr-box position-relative">
+               <div class="sgmr-header d-flex align-items-center justify-content-between">
+                  <h4>SMART Goal</h4>
+                  <div class="sgmr-arrow-icon">
+                     <img src="include/images/chevron-arrow-icon.svg" alt="" />
+                  </div>
+               </div>
+               <div class="sgmr-hidden-text-box">
+                  <div class="sgmr-quote-box position-relative">
+                     <div class="sgmr-quote-icon"><img src="include/images/quote-icon-01.svg" alt="" /></div>
+                     Lorem ipsum dolor sit amet, consectetur acing elit. Varius accumsan massa fauibus comodo eu aliqu. Posuere pellentee in sociis non, diam nec ullamcorper in.
+                  </div>
+                  <h6>Category</h6>
+                  <p>Health & Fitness</p>
+                  <h6>Priority</h6>
+                  <p>Viverra vestibulum id leo tempor quis lectus velit.</p>
+                  <h6>To achieve this goal, I will...</h6>
+                  <ul class="sgmr-number-list">
+                     <li><span>1.</span> Pellentesque accumsan.</li>
+                     <li><span>2.</span> Vitae vel ridiculus in feugiat.</li>
+                     <li><span>3.</span> Habitasse ridiculus viverra.</li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sgmr-target-icon">
+               <img src="include/images/target-icon-1.png" alt="" />
+            </div>
+         </div>
+         <!-- ============================= Smart Goals popup end ============================ -->
+      </main>
+      <!-- ============================= Footer start ====================== -->
+      <footer id="footer1">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="footer-upper d-md-flex align-items-md-center justify-content-md-between">
+                     <ul class="footer-nav d-md-flex align-items-md-center">
+                        <li><a href="#!">Dashboard</a></li>
+                        <li><a href="#!">SMART Goals</a></li>
+                        <li><a href="#!">Mentor Hub</a></li>
+                        <li><a href="#!">Project Hub</a></li>
+                        <li><a href="#!">Event Hub</a></li>
+                        <li><a href="#!">Chat</a></li>
+                     </ul>
+                     <ul class="footer-nav d-md-flex align-items-md-center">
+                        <li><a href="#!">For Individuals</a></li>
+                        <li><a href="#!">For Institutions</a></li>
+                     </ul>
+                  </div>
+                  <div class="footer-lower d-md-flex align-items-md-center justify-content-md-between">
+                     <div class="fl-right order-1">
+                        <ul class="footer-nav d-md-flex align-items-md-center">
+                           <li><a href="#!">Pricing</a></li>
+                           <li><a href="#!">Contact us</a></li>
+                           <li><a href="#!">Privacy policy</a></li>
+                           <li><a href="#!">Terms of use</a></li>
+                        </ul>
+                     </div>
+                     <div class="fl-left d-flex align-items-center order-0">
+                        <span class="copyright-text">&copy; 2022 Skilbi. All rights reserved.</span>
+                        <ul class="new-social-link d-flex align-items-center">
+                           <li><a href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                           <li><a href="#!"><i class="fab fa-twitter"></i></a></li>
+                           <li><a href="#!"><i class="fab fa-instagram"></i></a></li>
+                           <li><a href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                           <li><a href="#!"><i class="fab fa-tiktok"></i></a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         </footer>
+      <!-- ============================= Footer end =========================-->
+      <div class="smart-goal-overlay"></div>
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>     
+   </body>
+</html>

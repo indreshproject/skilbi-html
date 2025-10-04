@@ -1,0 +1,55 @@
+<svg width="304" height="190" viewBox="0 0 304 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="304" height="189.6" rx="16" fill="#FDF1D8"/>
+<rect x="10.0016" y="15.6031" width="82.4" height="159.2" rx="9.2" fill="black" fill-opacity="0.24"/>
+<rect x="16.4" y="22.0035" width="69.6" height="18.4" rx="6" fill="#FDF1D8"/>
+<rect x="16.4" y="22.0035" width="69.6" height="18.4" rx="6" stroke="black" stroke-width="0.8"/>
+<rect x="16.4" y="47.6031" width="69.6" height="18.4" rx="6" fill="#FDF1D8"/>
+<rect x="16.4" y="47.6031" width="69.6" height="18.4" rx="6" stroke="black" stroke-width="0.8"/>
+<rect x="16.4" y="73.2027" width="69.6" height="18.4" rx="6" fill="#FDF1D8"/>
+<rect x="16.4" y="73.2027" width="69.6" height="18.4" rx="6" stroke="black" stroke-width="0.8"/>
+<rect x="16.4" y="98.8033" width="69.6" height="18.4" rx="6" fill="#FDF1D8"/>
+<rect x="16.4" y="98.8033" width="69.6" height="18.4" rx="6" stroke="black" stroke-width="0.8"/>
+<rect x="16.4" y="124.403" width="69.6" height="18.4" rx="6" fill="#FDF1D8"/>
+<rect x="16.4" y="124.403" width="69.6" height="18.4" rx="6" stroke="black" stroke-width="0.8"/>
+<rect x="16.4" y="150.004" width="69.6" height="18.4" rx="6" fill="#FDF1D8"/>
+<rect x="16.4" y="150.004" width="69.6" height="18.4" rx="6" stroke="black" stroke-width="0.8"/>
+<rect x="10.0016" y="15.6031" width="82.4" height="159.2" rx="9.2" stroke="black" stroke-width="0.8"/>
+<g clip-path="url(#clip0_2936_194961)">
+<rect x="106.398" y="15.2031" width="86.4" height="59.2" rx="9.6" fill="#F0E0BD"/>
+<rect x="106.798" y="15.6031" width="85.6" height="19.2" fill="#A01F51"/>
+<rect x="106.798" y="15.6031" width="85.6" height="19.2" stroke="black" stroke-width="0.8"/>
+</g>
+<rect x="106.798" y="15.6031" width="85.6" height="58.4" rx="9.2" stroke="black" stroke-width="0.8"/>
+<g clip-path="url(#clip1_2936_194961)">
+<rect x="111" y="84" width="69.12" height="47.36" rx="7.68" fill="#F0E0BD"/>
+<rect x="111.32" y="84.32" width="68.68" height="15.36" fill="#1FA081"/>
+<rect x="111.32" y="84.32" width="68.68" height="15.36" stroke="black" stroke-width="0.64"/>
+</g>
+<rect x="111.32" y="84.32" width="68.48" height="46.72" rx="7.36" stroke="black" stroke-width="0.64"/>
+<g clip-path="url(#clip2_2936_194961)">
+<rect x="202.398" y="15.2031" width="69.12" height="47.36" rx="7.68" fill="#F0E0BD"/>
+<rect x="202.718" y="15.5231" width="68.68" height="15.36" fill="#045AE7"/>
+<rect x="202.718" y="15.5231" width="68.68" height="15.36" stroke="black" stroke-width="0.64"/>
+</g>
+<rect x="202.718" y="15.5231" width="68.48" height="46.72" rx="7.36" stroke="black" stroke-width="0.64"/>
+<g clip-path="url(#clip3_2936_194961)">
+<rect x="202.398" y="84" width="69.12" height="47.36" rx="7.68" fill="#F0E0BD"/>
+<rect x="202.718" y="84.32" width="68.68" height="15.36" fill="#8223FF"/>
+<rect x="202.718" y="84.32" width="68.68" height="15.36" stroke="black" stroke-width="0.64"/>
+</g>
+<rect x="202.718" y="84.32" width="68.48" height="46.72" rx="7.36" stroke="black" stroke-width="0.64"/>
+<defs>
+<clipPath id="clip0_2936_194961">
+<rect x="106.398" y="15.2031" width="86.4" height="59.2" rx="9.6" fill="white"/>
+</clipPath>
+<clipPath id="clip1_2936_194961">
+<rect x="111" y="84" width="69.12" height="47.36" rx="7.68" fill="white"/>
+</clipPath>
+<clipPath id="clip2_2936_194961">
+<rect x="202.398" y="15.2031" width="69.12" height="47.36" rx="7.68" fill="white"/>
+</clipPath>
+<clipPath id="clip3_2936_194961">
+<rect x="202.398" y="84" width="69.12" height="47.36" rx="7.68" fill="white"/>
+</clipPath>
+</defs>
+</svg>

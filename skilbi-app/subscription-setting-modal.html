@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />           
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>      
+   </head>
+   <style>
+
+    
+   </style>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header3">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation" id="mainMenu">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <a class="navbar-brand" href="#!"><img src="include/images/logo.svg" alt="" /></a>
+                  <div class="navbar-collapse collapse" id="mainNav">
+                     <div class="navbar-inside">
+                        <ul class="navbar-nav">
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Dashboard
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              SMART Goals
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Mentor Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Project Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              Event Hub
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                              <span class="chat-nav-link">Chat<span class="notify-count">0</span></span>
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="header-right d-flex align-items-center">
+                     <div class="header-help-icon dropdown">
+                        <a class="dropdown-toggle" href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img class="size-24x24" src="include/images/help-icircle.svg" alt="" />
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Onboarding</a>
+                           <a class="dropdown-item" href="#!">Tutorials</a>
+                        </div>
+                     </div>
+                     <div class="header-notification-dropdown dropdown">
+                        <div class="dropdown-toggle">
+                           <div class="dropdown-toggle-icon position-relative">
+                              <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                 <path
+                                    d="M15.7656 7C15.7656 5.4087 15.1335 3.88258 14.0083 2.75736C12.883 1.63214 11.3569 1 9.76562 1C8.17433 1 6.6482 1.63214 5.52298 2.75736C4.39777 3.88258 3.76563 5.4087 3.76562 7C3.76563 14 0.765625 16 0.765625 16H18.7656C18.7656 16 15.7656 14 15.7656 7Z"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    />
+                                 <path
+                                    d="M11.4952 20C11.3193 20.3031 11.067 20.5547 10.7634 20.7295C10.4598 20.9044 10.1155 20.9965 9.76516 20.9965C9.41478 20.9965 9.07055 20.9044 8.76693 20.7295C8.46331 20.5547 8.21097 20.3031 8.03516 20"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    />
+                              </svg>
+                              <span class="notify-count">0</span>
+                           </div>
+                        </div>
+                        <div class="dropdown-menu dropdown-menu-right notify-dropdrown-menu">
+                           <div class="notify-box h-100 d-flex flex-column">
+                              <div class="notify-header d-flex align-items-center">
+                                 <h4>Notifications</h4>
+                                 <div class="markall-text-btn ml-auto">Mark all as read</div>
+                              </div>
+                              <div class="notify-body" data-simplebar>
+                                 <div class="notify-user-row d-flex align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/Justin.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Justin Donin</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path
+                                                d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/tatiana.jpg" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Tatiana Botosh</h3>
+                                          <div class="notify-message">Sent you a coffee chat request</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path
+                                                d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/kaiya.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Kaiya Lubin</h3>
+                                          <div class="notify-message">Dictum aliquam vitae semper at blandit. Erat nulla urna eu neque pretium. Nulla aenean turpis donec sit egestas.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path
+                                                d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="dropdown-divider"></div>
+                                 <div class="notify-user-row d-flex align-items-start">
+                                    <div class="notify-user-column d-flex align-items-start">
+                                       <div class="notify-user-thumbnail">
+                                          <img src="include/images/abram.png" alt="" />
+                                       </div>
+                                       <div class="notify-user-details">
+                                          <h3 class="notify-title">Abram Gouse</h3>
+                                          <div class="notify-message">Sent you a coffee chat request.</div>
+                                          <div class="notify-time">5m ago</div>
+                                       </div>
+                                    </div>
+                                    <div class="notify-dropdown add-custom-dropdown-menu position-relative ml-auto">
+                                       <div class="dropdown-toggle" id="notifyTickAction" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path
+                                                d="M9.89518 10.7293C10.2979 10.7293 10.6243 10.4029 10.6243 10.0002C10.6243 9.59746 10.2979 9.271 9.89518 9.271C9.49247 9.271 9.16602 9.59746 9.16602 10.0002C9.16602 10.4029 9.49247 10.7293 9.89518 10.7293Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 5.62484C10.2979 5.62484 10.6243 5.29838 10.6243 4.89567C10.6243 4.49296 10.2979 4.1665 9.89518 4.1665C9.49247 4.1665 9.16602 4.49296 9.16602 4.89567C9.16602 5.29838 9.49247 5.62484 9.89518 5.62484Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                             <path
+                                                d="M9.89518 15.8333C10.2979 15.8333 10.6243 15.5069 10.6243 15.1042C10.6243 14.7015 10.2979 14.375 9.89518 14.375C9.49247 14.375 9.16602 14.7015 9.16602 15.1042C9.16602 15.5069 9.49247 15.8333 9.89518 15.8333Z"
+                                                stroke="currentColor"
+                                                stroke-width="1.75"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                />
+                                          </svg>
+                                       </div>
+                                       <div class="dropdown-menu dropdown-menu-right">
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M12.5 5L6.3125 11L3.5 8.27273" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Mark as read
+                                          </a>
+                                          <a class="dropdown-item" href="#!">
+                                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g opacity="0.8">
+                                                   <path d="M4 4L12 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                   <path d="M12 4L4 12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+                                                </g>
+                                             </svg>
+                                             Remove this notification
+                                          </a>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="loader-topbar"></div>
+                              </div>
+                              <div class="notify-footer mt-auto">
+                                 <a href="#!" class="viewall-notify-btn" data-toggle="modal" data-target="#notificationModal">View All Notifications</a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="header-profile-menu dropdown">
+                        <a class="dropdown-toggle" href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        <img src="include/images/profile-img.svg" width="30" height="30" class="rounded-circle" /><i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                           <a class="dropdown-item" href="#!">Edit Profile</a>
+                           <a class="dropdown-item" href="#!">Settings</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Become a Mentor</a>
+                           <a class="dropdown-item" href="#!">Become an Alumni</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item" href="#!">Help</a>
+                           <div class="dropdown-divider"></div>
+                           <a class="dropdown-item logout-item" href="#!">Logout</a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <main id="main" class="bg-white">
+         <!--============================== Header Start ==============================-->
+         <div class="outer-container">
+            <div class="content-container">
+               <div class="container-fluid">
+                  <div class="row">
+                     <div class="col-md-12">                        
+                        <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#subscriptionSettingModal2">Settings</a> 
+                        <!-- <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#EmptySettingModal2">Settings empty</a>  -->
+                        <!-- <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#cardInfoModal">Card Info</a>  -->                        
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>         
+         <!--============================== Setting Modal start ==============================-->
+         <!-- <div class="modal fade subscription-settings-modal" id="subscriptionSettingModal">
+            <div class="modal-dialog modal-dialog-scrollable">
+               <div class="modal-content">
+                  <div class="close-modal-btn" data-dismiss="modal">
+                     <svg data-dismiss="modal" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                     </svg>
+                  </div>
+                  <div class="ssm-row d-flex flex-wrap h-100">
+                     <div class="ssm-nav-box h-md-100">
+                        <div class="nav d-flex flex-md-column" role="tablist" aria-orientation="vertical">
+                           <a class="nav-link" id="v-tab-a" data-toggle="pill" href="#v-pane-a" role="tab" aria-controls="v-pane-a" aria-selected="true">Change Password</a>
+                           <a class="nav-link" id="v-tab-b" data-toggle="pill" href="#v-pane-b" role="tab" aria-controls="v-pane-b" aria-selected="false">Change Email</a>
+                           <a class="nav-link" id="v-tab-c" data-toggle="pill" href="#v-pane-c" role="tab" aria-controls="v-pane-c" aria-selected="false">Personal Info</a>
+                           <a class="nav-link  active" id="v-tab-d" data-toggle="pill" href="#v-pane-d" role="tab" aria-controls="v-pane-d" aria-selected="false">Transaction History</a>
+                           <a class="nav-link" id="v-tab-d" data-toggle="pill" href="#v-pane-e" role="tab" aria-controls="v-pane-e" aria-selected="false">Card Info</a>
+                        </div>
+                     </div>
+                     <div class="ssm-details-box h-100">
+                        <div class="tab-content h-100" id="v-tabContent">
+                           <div class="tab-pane fade  h-100" id="v-pane-a" role="tabpanel" aria-labelledby="v-tab-a">
+                              1
+                           </div>
+                           <div class="tab-pane fade h-100" id="v-pane-b" role="tabpanel" aria-labelledby="v-tab-b">
+                              2
+                           </div>
+                           <div class="tab-pane fade h-100" id="v-pane-c" role="tabpanel" aria-labelledby="v-tab-c">
+                              3
+                           </div>
+                           <div class="tab-pane fade show active h-100" id="v-pane-d" role="tabpanel" aria-labelledby="v-tab-d">
+                              <div class="ssm-details-inside">
+                                 <div class="sdi-head">
+                                    <h5>Transaction History</h5>
+                                    <div class="sdi-head-right">
+                                       <a href="" class="help-btn">Help</a>
+                                       <a href="#" class="membership-btn cmm-show-btn">Cancel Membership</a>
+                                    </div>
+                                 </div>
+                                 <div class="sdi-table">
+                                    <div class="table-responsive">
+                                       <table class="table align-middle">
+                                          <thead>
+                                             <tr>
+                                                <th style="width: 15%;">Order ID <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 30%;">Card Info <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 16.5%;">Amount <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 17.5%;">Status <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 21%;">Date <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                             </tr>
+                                          </thead>
+                                          <tbody>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-green td-fw-500">Paid</td>
+                                                <td class="td-fw-500">Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-fw-500 td-text-green">Paid</td>
+                                                <td class="td-fw-500">Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-red td-fw-500">Pending</td>
+                                                <td class="td-fw-500">Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-red td-fw-500">Pending</td>
+                                                <td class="td-fw-500">Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-green td-fw-500">Paid</td>
+                                                <td class="td-fw-500">Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                          </tbody>
+                                       </table>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tab-pane fade h-100" id="v-pane-e" role="tabpanel" aria-labelledby="v-tab-d">
+                              5
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="custom-membership-modal cmm-show d-none" >
+               <div class="cmm-inner">
+                  <div class="cmm-body">
+                     <div class="success-cancellation-content text-center">
+                        <div class="scc-img"><img src="include/images/success-icon.svg" alt="" /></div>
+                        <div class="scc-details">
+                           <h5>Successful Cancellation</h5>
+                           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Id ac consectetur in nec. Fermentum ante sodales ut sodales lacus, mauris lacus viverra adipiscing.</p>
+                           <a href="" class="btn btn-scc">Go to Project Dashbaord </a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="custom-membership-modal cmm-show d-none" >
+               <div class="cmm-inner">
+                  <div class="cmm-body">
+                     <div class="cmm-content">
+                        <h5>Cancel Membership</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Id ac consectetur in nec. Fermentum ante sodales ut sodales lacus, mauris lacus viverra adipiscing.</p>
+                        <div class="cmm-content-form">
+                           <div class="row">
+                              <div class="col-md-12 from-column">
+                                 <div class="form-group">
+                                    <label for="country">Reason for cancellation</label>
+                                    <select id="country">
+                                       <option>Not happy with user experience </option>
+                                       <option>Done with hiring</option>
+                                       <option>Pausing recruiting momentarily </option>
+                                       <option>Not enough qualified applicants</option>
+                                       <option>Not happy with user experience </option>
+                                       <option>Difficultly in managing applicants</option>
+                                       <option>Not enough customer support</option>
+                                    </select>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="row">
+                              <div class="col-md-12 from-column">
+                                 <div class="form-group">
+                                    <label for="number">Tell us more about it...</label>
+                                    <input type="text" class="form-control" id="number" />
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="cmm-btn">
+                        <a href="#" class="cmm-cancellation-btn btn">Continue with membership cancellation</a>
+                        <a href="#" class="cmm-close-btn btn">close</a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>  -->
+         <!--============================== Setting Modal End ==============================-->
+
+
+         <!--============================== Setting Transaction Modal start ==============================-->
+         <div class="modal fade subscription-settings-modal" id="subscriptionSettingModal2">
+            <div class="modal-dialog modal-dialog-scrollable">
+               <div class="modal-content">
+                  <div class="close-modal-btn" data-dismiss="modal">
+                     <svg data-dismiss="modal" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                     </svg>
+                  </div>
+                  <div class="ssm-row d-flex flex-wrap h-100">
+                     <div class="ssm-nav-box h-md-100">
+                        <div class="nav d-flex flex-md-column" role="tablist" aria-orientation="vertical">
+                           <a class="nav-link" id="v-tab-a" data-toggle="pill" href="#v-pane-a" role="tab" aria-controls="v-pane-a" aria-selected="true">Change Password</a>
+                           <a class="nav-link" id="v-tab-b" data-toggle="pill" href="#v-pane-b" role="tab" aria-controls="v-pane-b" aria-selected="false">Change Email</a>
+                           <a class="nav-link" id="v-tab-c" data-toggle="pill" href="#v-pane-c" role="tab" aria-controls="v-pane-c" aria-selected="false">Personal Info</a>
+                           <a class="nav-link  active" id="v-tab-d" data-toggle="pill" href="#v-pane-d" role="tab" aria-controls="v-pane-d" aria-selected="false">Transaction History</a>
+                           <a class="nav-link" id="v-tab-d" data-toggle="pill" href="#v-pane-e" role="tab" aria-controls="v-pane-e" aria-selected="false">Card and Billing Info</a>
+                        </div>
+                     </div>
+                     <div class="ssm-details-box h-100">
+                        <div class="tab-content h-100" id="v-tabContent">
+                           <div class="tab-pane fade  h-100" id="v-pane-a" role="tabpanel" aria-labelledby="v-tab-a">
+                              <div class="ssm-details-inside" data-simplebar>
+                                 <h6><small>Change Password</small></h6>
+                              </div> 
+                           </div>
+                           <div class="tab-pane fade h-100" id="v-pane-b" role="tabpanel" aria-labelledby="v-tab-b">
+                              <div class="ssm-details-inside">
+                                 <h6><small>Change Email</small></h6>
+                              </div>
+                           </div>
+                           <div class="tab-pane fade h-100" id="v-pane-c" role="tabpanel" aria-labelledby="v-tab-c">
+                              <div class="ssm-details-inside" data-simplebar>
+                                 <h6><small>Personal Info</small></h6>
+                              </div>
+                           </div>
+                           <div class="tab-pane fade show active h-100" id="v-pane-d" role="tabpanel" aria-labelledby="v-tab-d">
+                              <div class="ssm-details-inside" data-simplebar>
+                                 <div class="sdi-head">
+                                    <h5>Transaction History</h5>
+                                    <div class="sdi-head-right">
+                                       <a href="#!" class="help-btn">Help</a>
+                                       <a data-toggle="modal" href="#myModal2"  class="membership-btn">Cancel Membership</a>
+                                    </div>
+                                 </div>
+                                 <div class="sdi-table">
+                                    <div class="table-responsive">
+                                       <table class="table align-middle">
+                                          <thead class="table-bg-dark">
+                                             <tr>
+                                                <th style="width: 15%;">Order ID <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 30%;">Card Info <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 16.5%;">Amount <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 17.5%;">Status <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                                <th style="width: 21%;">Date <img src="include/images/up-down-arrow.svg" class="th-icon" alt="icon" /></th>
+                                             </tr>
+                                          </thead>
+                                          <tbody>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-green">Paid</td>
+                                                <td>Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-green">Paid</td>
+                                                <td>Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-red">Pending</td>
+                                                <td>Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-red">Pending</td>
+                                                <td>Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                             <tr>
+                                                <td>2343567</td>
+                                                <td>XXXX - XXXX - XXXX - 1111</td>
+                                                <td>$200</td>
+                                                <td class="td-text-green">Paid</td>
+                                                <td>Oct 25, 2022 <span class="td-text-grey">12:00 PM</span></td>
+                                             </tr>
+                                          </tbody>
+                                       </table>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="tab-pane fade h-100" id="v-pane-e" role="tabpanel" aria-labelledby="v-tab-d">
+                              <div class="ssm-details-inside" data-simplebar>
+                                 <div class="sdi-head"><h5>Card Info</h5> </div>
+                                 <div class="sdi-card-upper">
+                                    <div class="sdi-orm-head">Card number</div>
+                                       <div class="sdi-card-details d-flex flex-wrap">
+                                          <div class="sdi-card-inner d-flex flex-wrap">
+                                             <div class="form-group sdi-number-input">
+                                                   <input type="name" class="form-control" id="firstName" placeholder="XXXX - XXXX - XXXX - XXXX">
+                                                   
+                                             </div>
+                                             <div class="form-group sdi-expiry-input">
+                                                   <input type="name" class="form-control" id="firstName" placeholder="MM / YYYY">
+                                             </div>
+                                             <div class="form-group sdi-cvc-input">
+                                                   <input type="name" class="form-control" id="firstName" placeholder="CVC">
+                                             </div>
+                                          </div>
+                                          <button type="submit" class="btn btn-sdi-form is-disabled">Save</button>
+                                       </div>
+                                    </div>
+                                    <div class="sdi-card-lower">
+                                       
+                                       <div class="card-info-table">
+                                          <div class="table-responsive">
+                                             <table class="table align-middle">
+                                                   <thead>
+                                                      <tr>
+                                                         <th style="width: 48%;">Card No.</th>                                                        
+                                                         <th style="width: 21%;">Expiry</th>
+                                                         <th style="width: 20%;">Card Type</th> 
+                                                         <th style="width: 11%;">Action</th>
+                                                      </tr>
+                                                   </thead>
+                                                   <tbody>
+                                                      <tr class="td-empty d-none"><td colspan="4" class="text-center">No Card Found!</td></tr>
+                                                      <tr>
+                                                         <td>XXXX - XXXX - XXXX - 1111</td>
+                                                         <td>11/2022</td>
+                                                         <td>Visa</td>
+                                                         <td><img src="include/images/edit.svg"><img data-toggle="modal" href="#myModal4" class="cmm-show-btn" src="include/images/trash-red.svg"></td> 
+                                                      </tr> 
+                                                   </tbody>
+                                             </table>
+                                          </div>
+                                          <div class="billing-form-row">
+                                             <div class="td-dividor"></div>
+                                             <h5>Billing Address</h5>
+                                             <div class="billing-intro-txt">Ultricies sed lobortis sed ornare id mattis. Id sagittis faucibus ultrices rhoncus faucibus tellus. Purus est fermentum velit id maecenas mattis massa. Cursus arcu.</div>
+                                             <div class="billing-form-group d-flex flex-wrap">
+                                                <div class="bfg-item">
+                                                   <label for="firstName">First name</label>
+                                                   <input type="text" class="form-control" />
+                                                </div>
+                                                <div class="bfg-item">
+                                                   <label for="lastName">Last name</label>
+                                                   <input type="text" class="form-control" />
+                                                </div>
+                                             </div>
+                                             <div class="form-group">
+                                                <label for="address">Address</label>
+                                                <input type="email" class="form-control" />
+                                             </div>
+                                             <div class="billing-form-group d-flex flex-wrap">
+                                                <div class="bfg-item">
+                                                   <label for="city">City</label>
+                                                   <select class="form-control">
+                                                      <option>1</option>
+                                                      <option>2</option>
+                                                      <option>3</option>
+                                                      <option>4</option>
+                                                      <option>5</option>
+                                                    </select>
+                                                </div>
+                                                <div class="bfg-item">
+                                                   <label for="State">State</label>
+                                                   <select class="form-control">
+                                                      <option>1</option>
+                                                      <option>2</option>
+                                                      <option>3</option>
+                                                      <option>4</option>
+                                                      <option>5</option>
+                                                    </select>
+                                                </div>
+                                             </div>
+                                             <div class="form-group">
+                                                <label for="country">Country</label>
+                                                <select class="form-control">
+                                                   <option>1</option>
+                                                   <option>2</option>
+                                                   <option>3</option>
+                                                   <option>4</option>
+                                                   <option>5</option>
+                                                   </select>
+                                             </div>
+                                             <div class="form-group">
+                                                <label for="phone">Phone number</label>
+                                                <input type="tel" class="form-control" />
+                                             </div>
+                                             <div class="billing-action-btn text-right">
+                                                <a href="#!" class="btn4 btn-md btn-blue">Save</a>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>                                 
+                             </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>  
+         <div class="modal fade modal-insider" id="myModal2" data-backdrop="static">
+            <div class="modal-dialog modal-dialog-centered">
+               <div class="modal-content">
+                  <div class="cmm-body">
+                     <div class="cmm-content">
+                        <h5>Cancel Membership</h5>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Id ac consectetur in nec. Fermentum ante sodales ut sodales lacus, mauris lacus viverra adipiscing.</p>
+                        <div class="cmm-content-form">
+                           <div class="row">
+                              <div class="col-md-12 from-column">
+                                 <div class="form-group">
+                                    <label for="country">Reason for cancellation</label>
+                                    <div class="mutiselect-wrapper position-relative">
+                                       <select class="ignore" id="multiselect" multiple="multiple">
+                                          <option>Not happy with user experience </option>
+                                          <option>Done with hiring</option>
+                                          <option>Pausing recruiting momentarily </option>
+                                          <option>Not enough qualified applicants</option>
+                                          <option>Not happy with user experience </option>
+                                          <option>Difficultly in managing applicants</option>
+                                          <option>Not enough customer support</option>
+                                       </select>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="row">
+                              <div class="col-md-12 from-column">
+                                 <div class="form-group">
+                                    <label for="number">Tell us more about it...</label>
+                                    <input type="text" class="form-control" id="number" />
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="cmm-btn">
+                        <a  data-toggle="modal" href="#myModal3" class="cmm-cancellation-btn btn">Continue with membership cancellation</a>
+                        <a href="#" data-dismiss="modal" class="btn">close</a>
+                     </div>
+                  </div>                  
+               </div>
+             </div>
+         </div>
+         <div class="modal fade modal-insider" id="myModal3" data-backdrop="static">
+            <div class="modal-dialog modal-dialog-centered">
+               <div class="modal-content">
+                  <div class="cmm-body">
+                     <div class="success-cancellation-content text-center">
+                        <div class="scc-img"><img src="include/images/success-icon.svg" alt="" /></div>
+                        <div class="scc-details">
+                           <h5>Successful Cancellation</h5>
+                           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Id ac consectetur in nec. Fermentum ante sodales ut sodales lacus, mauris lacus viverra adipiscing.</p>
+                           <a href="#" data-dismiss="modal" class="btn btn-scc">Go to Project Dashbaord </a>
+                        </div>
+                     </div>
+                  </div>                 
+               </div>
+             </div>
+         </div> 
+         <div class="modal fade modal-insider" id="myModal4" data-backdrop="static">
+            <div class="modal-dialog modal-dialog-centered">
+               <div class="modal-content">
+                  <div class="cmm-body">
+                     <div class="cmm-content">
+                           <h5>Delete this card</h5>
+                           <p>Your membership will be cancelled automatically once you delete your card. Are you sure you want to delete the card?</p>                         
+                     </div>
+                     <div class="cmm-btn">
+                           <a href="#" class="cmm-cancellation-btn btn">Yes, delete card</a>
+                           <a href="#" data-dismiss="modal" class="cmm-close-btn btn">close</a>
+                     </div>
+                  </div>                 
+               </div>
+             </div>
+         </div>   
+         <!--============================== Setting Transaction Modal End ==============================-->
+
+         <!--============================== Setting Modal start ==============================-->
+         <!-- <div class="modal fade subscription-settings-modal" id="cardInfoModal">
+            <div class="modal-dialog modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="close-modal-btn" data-dismiss="modal">
+                        <svg data-dismiss="modal" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="ssm-row d-flex flex-wrap h-100">
+                        <div class="ssm-nav-box h-md-100">
+                            <div class="nav d-flex flex-md-column" role="tablist" aria-orientation="vertical">
+                                <a class="nav-link active" id="v-tab-a" data-toggle="pill" href="#v-Card-a" role="tab" aria-controls="v-Card-a" aria-selected="true">Card Info</a>
+                                <a class="nav-link" id="v-tab-b" data-toggle="pill" href="#v-Card-b" role="tab" aria-controls="v-Card-b" aria-selected="false">Card Info Empty</a> 
+                                <a class="nav-link" id="v-tab-b" data-toggle="pill" href="#v-Card-c" role="tab" aria-controls="v-Card-b" aria-selected="false">Card input full width</a> 
+                            </div>
+                        </div>
+                        <div class="ssm-details-box ssm-card-info h-100">
+                            <div class="tab-content h-100" id="v-tabContent">
+                                <div class="tab-pane fade show active h-100" id="v-Card-a" role="tabpanel" aria-labelledby="v-tab-a">
+                                    <div class="ssm-details-inside">
+                                        <div class="sdi-head">
+                                            <h5>Card Info</h5> 
+                                        </div>
+                                        <div class="sdi-orm-head">Card number</div>
+                                        <div class="sdi-card-details d-flex flex-wrap">
+                                            <div class="sdi-card-inner d-flex flex-wrap">
+                                                <div class="form-group sdi-number-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="XXXX - XXXX - XXXX - XXXX">
+                                                    
+                                                </div>
+                                                <div class="form-group sdi-expiry-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="MM / YYYY">
+                                                </div>
+                                                <div class="form-group sdi-cvc-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="CVC">
+                                                </div>
+                                            </div>
+                                            <button type="submit" class="btn btn-sdi-form is-disabled">Save</button>
+                                        </div>
+                                        <div class="sdi-separator"></div>
+                                        <div class="card-info-table">
+                                            <div class="table-responsive">
+                                                <table class="table align-middle">
+                                                    <thead>
+                                                        <tr>
+                                                            <th style="width: 48%;">Card No.</th>                                                        
+                                                            <th style="width: 21%;">Expiry</th>
+                                                            <th style="width: 20%;">Card Type</th> 
+                                                            <th style="width: 11%;">Action</th>
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                        <tr>
+                                                            <td>XXXX - XXXX - XXXX - 1111</td>
+                                                            <td>11/2022</td>
+                                                            <td>Visa</td>
+                                                            <td><img src="include/images/edit.svg"><img class="cmm-show-btn" src="include/images/trash-red.svg"></td> 
+                                                        </tr> 
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="tab-pane fade h-100" id="v-Card-b" role="tabpanel" aria-labelledby="v-tab-b">
+                                    <div class="ssm-details-inside">
+                                        <div class="sdi-head">
+                                            <h5>Card Info</h5> 
+                                        </div>
+                                        <div class="sdi-orm-head">Card number</div>
+                                        <div class="sdi-card-details d-flex flex-wrap">
+                                            <div class="sdi-card-inner d-flex flex-wrap">
+                                                <div class="form-group sdi-number-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="XXXX - XXXX - XXXX - XXXX">
+                                                    
+                                                </div>
+                                                <div class="form-group sdi-expiry-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="MM / YYYY">
+                                                </div>
+                                                <div class="form-group sdi-cvc-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="CVC">
+                                                </div>
+                                            </div>
+                                            <button type="submit" class="btn btn-sdi-form is-disabled">Save</button>
+                                        </div>
+                                        <div class="sdi-separator"></div>
+                                        <div class="card-info-table">
+                                            <div class="table-responsive">
+                                                <table class="table align-middle">
+                                                    <thead>
+                                                        <tr>
+                                                            <th style="width: 48%;">Card No.</th>                                                        
+                                                            <th style="width: 21%;">Expiry</th>
+                                                            <th style="width: 20%;">Card Type</th> 
+                                                            <th style="width: 11%;">Action</th>
+                                                        </tr>
+                                                    </thead> 
+                                                </table>
+                                            </div>
+                                        </div>
+                                        <div class="empty-card-details text-center">No Card Found! </div>
+                                    </div>
+                                </div> 
+                                <div class="tab-pane fade h-100" id="v-Card-c" role="tabpanel" aria-labelledby="v-tab-b">
+                                    <div class="ssm-details-inside">
+                                        <div class="sdi-head">
+                                            <h5>Card Info</h5> 
+                                        </div> 
+                                        <div class="sdi-card-details sdi-full-width d-flex flex-wrap">
+                                            <div class="sdi-card-inner d-flex flex-wrap">
+                                                <div class="form-group sdi-number-input card-icon-input ">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="Card Number">
+                                                    <img src="include/images/card-input.svg" class="card-input-icon" alt="">
+                                                </div>
+                                                <div class="form-group sdi-expiry-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="MM / YYYY">
+                                                </div>
+                                                <div class="form-group sdi-cvc-input">
+                                                    <input type="name" class="form-control" id="firstName" placeholder="CVC">
+                                                </div>
+                                            </div>
+                                            <button type="submit" class="btn btn-sdi-form is-disabled">Save</button>
+                                        </div>
+                                        <div class="sdi-separator"></div>
+                                        <div class="card-info-table">
+                                            <div class="table-responsive">
+                                                <table class="table align-middle">
+                                                    <thead>
+                                                        <tr>
+                                                            <th style="width: 48%;">Card No.</th>                                                        
+                                                            <th style="width: 21%;">Expiry</th>
+                                                            <th style="width: 20%;">Card Type</th> 
+                                                            <th style="width: 11%;">Action</th>
+                                                        </tr>
+                                                    </thead>  
+                                                    <tbody>
+                                                        <tr>
+                                                            <td>XXXX - XXXX - XXXX - 1111</td>
+                                                            <td>11/2022</td>
+                                                            <td>Visa</td>
+                                                            <td><img src="include/images/edit.svg"><img class="cmm-show-btn" src="include/images/trash-red.svg"></td> 
+                                                        </tr> 
+                                                    </tbody>
+                                                </table>
+                                            </div>
+                                        </div> 
+                                    </div>
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>        
+            <div class="custom-membership-modal cmm-show d-none">
+                <div class="cmm-inner">
+                    <div class="cmm-body">
+                        <div class="cmm-content">
+                            <h5>Delete this card</h5>
+                            <p>Your membership will be cancelled automatically once you delete your card. Are you sure you want to delete the card?</p>                         
+                        </div>
+                        <div class="cmm-btn">
+                            <a href="#" class="cmm-cancellation-btn btn">Yes, delete card</a>
+                            <a href="#" class="cmm-close-btn btn">close</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+         <!--============================== Setting Modal End ==============================-->
+
+   
+
+      </main>
+      <div class="smart-goal-overlay"></div>
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>      
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>skilbi</title>
+   <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet">
+   <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+   <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+   <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+   <!-- ============================ Modal Button Container start here ============================ -->
+   <div class="w-100 vh-100 d-flex align-items-center justify-content-center">
+      <button type="button" class="btn btn-default" data-toggle="modal" data-target="#storyBoard">
+         Open Story Board
+      </button>
+      <button type="button" class="btn btn-default" data-toggle="modal" data-target="#guidelinesModal">
+         Open Guidelines
+      </button>
+   </div>
+   <!-- ============================ Modal Button Container end here ============================ -->
+   <!-- ============================ Modal start here ============================ -->
+   <div class="modal fade story-board-modal-container font-family-plus-jakarta-sans" id="storyBoard">
+      <div class="modal-dialog">
+         <div class="modal-content">
+            <div class="container">
+               <div class="story-board-content-box w-100 d-flex flex-column align-items-center">
+                  <div class="story-board-head w-100 d-flex flex-nowrap align-items-center justify-content-between">
+                     <div class="story-board-title">Story board</div>
+                     <button type="button"
+                        class="story-board-close-icon story-board-modal-close d-flex align-items-center justify-content-center"
+                        data-dismiss="modal">
+                        <img src="include/images/modal-close-icon.svg">
+                     </button>
+                  </div>
+                  <div class="story-board-body">
+                     <div class="story-board-row">
+                        <div class="story-board-profile-box d-flex flex-wrap align-items-center justify-content-center">
+                           <div class="sb-profile-img rounded-circle overflow-hidden">
+                              <img src="include/images/story-board-profile-img.png" alt="profile image">
+                           </div>
+                           <div class="sb-profile-text">
+                              <h6>Cameron Williamson</h6>
+                              <p>University_name • California</p>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="story-board-row d-flex">
+                        <div class="text-block-box w-50">
+                           <h5>Problem statement</h5>
+                           <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+                              consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet
+                              minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+                              consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                        </div>
+                        <div class="text-block-box w-50">
+                           <h5>Your main idea</h5>
+                           <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+                              consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet
+                              minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+                              consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                        </div>
+                     </div>
+                     <div class="story-board-row">
+                        <div class="image-text-card-wrapper position-relative">
+                           <div class="itc-title d-flex align-items-center" for="twTextarea">Your storyboard
+                              <div class="position-relative">
+                                 <button type="button"
+                                    class="ui-tooltip-btn d-flex align-items-center justify-content-center" tabindex="0"
+                                    data-popover-content="#ui-popover-1" data-trigger="focus"
+                                    data-toggle="blue-sm-popover" data-placement="bottom">
+                                    <img src="include/images/ui_blue-info.svg" alt="">
+                                 </button>
+                                 <div id="ui-popover-1" style="display:none;">
+                                    <div class="popover-body">
+                                       <div class="d-flex-popover d-flex align-items-center justify-content-between">
+                                          <h4>Note</h4>
+                                          <div class="d-flex-popover-btn"><img src="include/images/close_big-24x24.svg"
+                                                alt=""></div>
+                                       </div>
+                                       <div class="d-flex-body">
+                                          <p>You can add a min of 6 and a max of 9 cards</p>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="itc-list d-flex flex-wrap">
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-1.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">1
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-2.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">2
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-3.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">3
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-4.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">4
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-5.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">5
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-6.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">6
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-7.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">7
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-8.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">8
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="itc-item uploaded">
+                                 <div class="itc-box">
+                                    <div class="itc-img-box">
+                                       <img src="include/images/itc-img-9.svg" alt="itc img">
+                                    </div>
+                                    <div class="itc-text-box d-flex align-items-center">
+                                       <div class="itc-point d-flex align-items-center justify-content-center">9
+                                       </div>
+                                       <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ============================ Modal end here ============================ -->
+   <!-- ============================ Modal start here ============================ -->
+   <div class="modal fade guidelines-modal-container font-family-comi-sans-ms" id="guidelinesModal">
+      <div class="modal-dialog">
+         <div class="modal-content">
+            <div class="guidelines-content-box w-100 h-100 d-flex flex-column align-items-center">
+               <div class="guidelines-head w-100 d-flex flex-nowrap align-items-center justify-content-between">
+                  <div class="guidelines-title">Guidelines</div>
+                  <button type="button"
+                     class="guidelines-close-icon guidelines-modal-close d-flex align-items-center justify-content-center"
+                     data-dismiss="modal">
+                     <img src="include/images/modal-close-icon.svg">
+                  </button>
+               </div>
+               <div class="guidelines-body">
+                  <div class="guidelines-row">
+                     <div class="guidelines-text-box">
+                        <h6>Align with Objectives</h6>
+                        <div class="guidelines-text-para">Ensure that the solution you're considering aligns well with
+                           your primary objectives or the problem statement you're aiming to solve.</div>
+                     </div>
+                  </div>
+                  <div class="guidelines-row">
+                     <div class="guidelines-text-box">
+                        <h6>User-Centric</h6>
+                        <div class="guidelines-text-para">Think from the end-user's perspective. Will the solution meet
+                           their needs and expectations?</div>
+                     </div>
+                  </div>
+                  <div class="guidelines-row">
+                     <div class="guidelines-text-box">
+                        <h6>Use Keywords</h6>
+                        <div class="guidelines-text-para">Use key words that accurately represent your concept or theme.
+                           Long phrases can cause confusion making memorization difficult.</div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="ptcr-lower d-flex flex-nowrap align-items-center justify-content-center">
+               <div class="ptcr-text-click">Click</div>
+               <a href="new-stage-2-2.html"
+                  class="ptcr-btn-box d-flex align-items-center justify-content-center">Enter</a>
+               <div class="ptcr-text-continue">to continue</div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ============================ Modal end here ============================ -->
+
+   <script src="include/js/jquery-2.2.2.min.js"></script>
+   <script src="include/js/bootstrap.min.js"></script>
+   <script src="include/js/main.js"></script>
+   <script src="include/js/custom.js"></script>
+</body>
+
+</html>

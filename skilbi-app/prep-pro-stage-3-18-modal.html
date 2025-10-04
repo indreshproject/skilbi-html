@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+         rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/prep-pro.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body class="bg-dark">
+
+    <!-- ================================ PAGE MODAL WRAPPER START ============================ -->
+    <div class="p-5">
+        <div class="container container4">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="d-flex flex-wrap">
+                        <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#shareInterviewKit">Share interview kit</button> 
+                        <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#confirmYourDetails">Confirm your details</button> 
+                        <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#shareInterviewKit2">Share interview kit 2</button> 
+                        <button type="button" class="btn btn-danger" data-toggle="modal" data-target="#referralsModal">My referrals</button>
+                    </div> 
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ================================ PAGE MODAL WRAPPER END ============================ -->
+    <!-- ================================ Modal content start here =========================-->
+    <div class="modal fade pp__custom-modal font-family-plus-jakarta-sans" id="confirmYourDetails">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <img class="pp-modal-bg" src="include/images/pp-modal-img.svg" alt="">
+                <div class="pp-modal-head">
+                    <button type="button" class="pp-modal-close-btn" data-dismiss="modal">
+                        <img src="include/images/pp-close-icon.svg" alt="">
+                    </button>
+                    <h5>Confirm your details</h5>
+                </div>
+                <div class="pp-modal-body">
+                    <form>
+                        <div class="modal-form-row d-flex flex-wrap">
+                            <div class="modal-form-group-item">
+                                <label for="firstName">First name</label>
+                                <input type="text" value="Cameron" />
+                            </div>
+                            <div class="modal-form-group-item">
+                                <label for="lastName">Last name</label>
+                                <input type="text" value="Williamson" />
+                            </div>
+                            <div class="modal-form-group-item">
+                                <label for="lastName">Email address</label>
+                                <input type="email" value="cameronwilliamson@gmail.com" />
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="pp-modal-footer d-flex justify-content-end mt-4">
+                    <button type="button" class="pp-btn pp-btn-default">Continue</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ================================ Modal content end here =========================-->
+    <!-- ================================ Modal content start here =========================-->
+    <div class="modal fade pp__custom-modal font-family-plus-jakarta-sans" id="shareInterviewKit">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <img class="pp-modal-bg" src="include/images/pp-modal-img.svg" alt="">
+                <div class="pp-modal-head">
+                    <button type="button" class="pp-modal-close-btn" data-dismiss="modal">
+                        <img src="include/images/pp-close-icon.svg" alt="">
+                    </button>
+                    <h5>Share interview kit</h5>
+                </div>
+                <div class="pp-modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="tagInput">Email, comma separated</label>
+                            <div class="bs-tag-input">
+                                <span class="tag label-info">johndoe@gmail.com<span data-role="remove"></span></span>
+                                <input type="text" id="#inputTag" data-role="tagsinput">
+                            </div>                                
+                        </div>
+                    </form>
+                </div>
+                <div class="pp-modal-footer d-flex justify-content-end">
+                    <button type="button" class="pp-btn pp-btn-default">Share</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ================================ Modal content end here =========================-->
+    <!-- ================================ Modal content start here =========================-->
+    <div class="modal fade pp__custom-modal font-family-plus-jakarta-sans" id="shareInterviewKit2">
+      <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+              <img class="pp-modal-bg" src="include/images/pp-modal-img.svg" alt="">
+              <div class="pp-modal-head">
+                  <button type="button" class="pp-modal-close-btn" data-dismiss="modal">
+                      <img src="include/images/pp-close-icon.svg" alt="">
+                  </button>
+                  <h5>Share interview kit</h5>
+              </div>
+              <div class="pp-modal-body">
+                  <form>
+                      <div class="form-group">
+                          <label for="tagInput">Email, comma separated</label>
+                          <div class="bs-tag-input">
+                              <span class="tag label-info">johndoe@gmail.com<span data-role="remove"></span></span>
+                              <span class="tag label-info">johndoe@gmail.com<span data-role="remove"></span></span>
+                              <span class="tag label-info">johndoe@gmail.com<span data-role="remove"></span></span>
+                              <span class="tag label-info">johndoe@gmail.com<span data-role="remove"></span></span>
+                              <input type="text" id="#inputTag" data-role="tagsinput">
+                          </div>                                
+                      </div>
+                  </form>
+              </div>
+              <div class="pp-modal-footer d-flex justify-content-end">
+                  <button type="button" class="pp-btn pp-btn-default">Share</button>
+              </div>
+          </div>
+      </div>
+  </div>
+  <!-- ================================ Modal content end here =========================-->
+    <!-- ================================ PAGE MODAL WRAPPER END ============================ -->
+    <div class="modal pp__right-collapse fade font-family-plus-jakarta-sans" id="referralsModal">
+        <div class="modal-dialog ">
+            <div class="modal-content">
+                <div class="pp__modal-header">
+                    <button type="button" class="pp-modal-close-btn" data-dismiss="modal">
+                        <img src="include/images/pp-close-icon.svg" alt="">
+                    </button>
+                </div>
+                <div class="pp__modal-body flex-grow-1  add-page-custom-scroll">
+                    <div class="pp__mb-content">
+                        <h4>My referrals</h4>
+                        <p>Get a free interview kit for every 3 users that you invite to Skilbi</p>
+                    </div> 
+                    <div class="pp__mb-referrals d-flex justify-content-between align-items-center">
+                        <div class="pp__mbr-badge pp-modal-text-blue pp-modal-bg-grey">12 referrals</div>
+                        <div class="pp__mbr-badge pp-modal-text-lightgreen pp-modal-bg-green">04  kits unlocked</div>
+                    </div> 
+                    <div class="pp-ip-feedback-list d-flex flex-wrap">
+                        <div class="pp-ip-feedback-item">
+                           <div class="pp-ip-feedback-box w-100 h-100 d-flex">
+                              <div class="pp-ip-feedback-img"><img src="include/images/pp-ip-feedback-img.jpg" alt=""></div>
+                              <div class="pp-ip-feedback-details flex-grow-1 d-flex justify-content-between">
+                                 <div class="pp-ipfd-left">
+                                    <h6>Cameron Williamson</h6>
+                                    <p>Product design role</p>
+                                 </div>
+                                 <div class="pp-ipfd-right">
+                                    <h6>Mock interview</h6>
+                                    <p>April 12,2024</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="pp-ip-feedback-item">
+                           <div class="pp-ip-feedback-box w-100 h-100 d-flex">
+                              <div class="pp-ip-feedback-img"><img src="include/images/pp-ip-feedback-img.jpg" alt=""></div>
+                              <div class="pp-ip-feedback-details flex-grow-1 d-flex justify-content-between">
+                                 <div class="pp-ipfd-left">
+                                    <h6>Cameron Williamson</h6>
+                                    <p>Product design role</p>
+                                 </div>
+                                 <div class="pp-ipfd-right">
+                                    <h6>Mock interview</h6>
+                                    <p>April 12,2024</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="pp-ip-feedback-item">
+                           <div class="pp-ip-feedback-box w-100 h-100 d-flex">
+                              <div class="pp-ip-feedback-img"><img src="include/images/pp-ip-feedback-img.jpg" alt=""></div>
+                              <div class="pp-ip-feedback-details flex-grow-1 d-flex justify-content-between">
+                                 <div class="pp-ipfd-left">
+                                    <h6>Cameron Williamson</h6>
+                                    <p>Product design role</p>
+                                 </div>
+                                 <div class="pp-ipfd-right">
+                                    <h6>Mock interview</h6>
+                                    <p>April 12,2024</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="pp-ip-feedback-item">
+                           <div class="pp-ip-feedback-box w-100 h-100 d-flex">
+                              <div class="pp-ip-feedback-img"><img src="include/images/pp-ip-feedback-img.jpg" alt=""></div>
+                              <div class="pp-ip-feedback-details flex-grow-1 d-flex justify-content-between">
+                                 <div class="pp-ipfd-left">
+                                    <h6>Cameron Williamson</h6>
+                                    <p>Product design role</p>
+                                 </div>
+                                 <div class="pp-ipfd-right">
+                                    <h6>Mock interview</h6>
+                                    <p>April 12,2024</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="pp-ip-feedback-item">
+                           <div class="pp-ip-feedback-box w-100 h-100 d-flex">
+                              <div class="pp-ip-feedback-img"><img src="include/images/pp-ip-feedback-img.jpg" alt=""></div>
+                              <div class="pp-ip-feedback-details flex-grow-1 d-flex justify-content-between">
+                                 <div class="pp-ipfd-left">
+                                    <h6>Cameron Williamson</h6>
+                                    <p>Product design role</p>
+                                 </div>
+                                 <div class="pp-ipfd-right">
+                                    <h6>Mock interview</h6>
+                                    <p>April 12,2024</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>                                           
+                </div>
+                <!-- <div class="pp__modal-footer mt-auto" style="width: 100%; height: 60px; background-color: red;"></div> -->
+            </div>
+        </div>
+    </div>
+    <!-- ================================ Modal content end here =========================-->
+
+    <script src="include/js/jquery-2.2.2.min.js"></script>
+    <script src="include/js/bootstrap.min.js"></script>
+    <script src="include/js/main.js"></script>
+    <script src="include/js/custom.js"></script>
+ </body>
+</html>

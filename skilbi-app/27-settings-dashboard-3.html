@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+     
+      <!-- ============================== ADMIN PANNEL START HERE ================================== -->
+      <div class="admin-pannel-wrapper settings-pannel-wrapper has-gray-bg min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+        <div class="admin-sidebar-pannel white-bg d-flex flex-column h-100">
+            <div class="admin-sidebar-pannel-head">
+                <button type="button" class="pannel-back-button text-uppercase d-flex align-items-center justify-content-center rounded-pill"><img src="include/images/arrow-left-2.svg" alt="">BACK</button>
+                <h1 class="admin-page-title mb-0 text-capitalize">Settings</h1>
+            </div>
+            <div class="admin-sidebar-pannel-body flex-grow-1 add-custom-scroll">
+                <ul class="menu">
+                    <li class="menu-header"><span>my Account</span></li>
+                    <li class="menu-item"><a href="#!">Personal info</a></li>
+                    <li class="menu-item"><a href="#!">Mentorship</a></li>
+                    <li class="menu-item active"><a href="#!">Security</a></li>
+                    <li class="menu-item"><a href="#!">Transaction history</a></li>
+                    <li class="menu-item"><a href="#!">Card and Billing Info</a></li>
+                    <li class="menu-item"><a href="#!">Integrations</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="admin-main-pannel">
+            <div class="admin-main-pannel-box white-bg w-100 h-100 d-flex flex-column">
+                <div class="ampb-header d-flex align-items-center justify-content-between">
+                    <div class="align-self-center">
+                        <h2>Security</h2>
+                    </div>
+                </div>
+                <div class="ampb-body flex-grow-1">
+                    <div class="fieldset-row">
+                        <div class="fr-title">Change email</div>
+                        <div class="nd-form-group">
+                            <label for="email" class="nd-form-label d-flex align-items-center">Email address</label>
+                            <input type="email" class="nd-form-control" id="email" />
+                        </div>
+                        <div class="fr-button-row d-flex justify-content-end">
+                            <button type="button" class="green-buttun-green d-flex align-items-center justify-content-center">Save</button>
+                        </div>
+                    </div>
+                    <div class="fieldset-row">
+                        <div class="fr-title">Change password</div>
+                        <div class="nd-form-group">
+                            <label for="email" class="nd-form-label d-flex align-items-center">Current password</label>
+                            <input type="email" class="nd-form-control" id="email" />
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="email" class="nd-form-label d-flex align-items-center">New password</label>
+                            <input type="email" class="nd-form-control" id="email" />
+                        </div>
+                        <div class="fr-button-row d-flex justify-content-end">
+                            <button type="button" class="green-buttun-green d-flex align-items-center justify-content-center">Save</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+      <!-- ============================== ADMIN PANNEL END HERE ==================================== -->
+
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

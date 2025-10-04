@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>skilbi</title>
+    <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+    <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- ============================== ADMIN PANNEL START HERE ================================== -->
+    <div
+        class="admin-pannel-wrapper settings-pannel-wrapper has-gray-bg min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+        <div class="admin-sidebar-pannel white-bg d-flex flex-column h-100">
+            <div class="admin-sidebar-pannel-head">
+                <button type="button"
+                    class="pannel-back-button text-uppercase d-flex align-items-center justify-content-center rounded-pill"><img
+                        src="include/images/arrow-left-2.svg" alt="">BACK</button>
+                <h1 class="admin-page-title mb-0 text-capitalize">Settings</h1>
+            </div>
+            <div class="admin-sidebar-pannel-body flex-grow-1 add-custom-scroll">
+                <ul class="menu">
+                    <li class="menu-header"><span>my Account</span></li>
+                    <li class="menu-item"><a href="#!">Personal info</a></li>
+                    <li class="menu-item active"><a href="#!">Mentorship</a></li>
+                    <li class="menu-item"><a href="#!">Security</a></li>
+                    <li class="menu-item"><a href="#!">Transaction history</a></li>
+                    <li class="menu-item"><a href="#!">Card and Billing Info</a></li>
+                    <li class="menu-item"><a href="#!">Integrations</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="admin-main-pannel">
+            <div class="admin-main-pannel-box white-bg w-100 h-100 d-flex flex-column">
+                <div class="ampb-header d-flex align-items-center justify-content-between">
+                    <div class="align-self-center">
+                        <h2>Mentorship</h2>
+                    </div>
+                    <button type="button"
+                        class="green-buttun-green d-flex align-items-center justify-content-center">Save</button>
+                </div>
+                <div class="ampb-body flex-grow-1">
+                    <div class="widget-16-box">
+                        <div class="fr-title">Mentorship</div>
+                        <div class="nd-form-group">
+                            <label for="select1" class="nd-form-label d-flex align-items-center">Highest level of
+                                education</label>
+                            <select name="" id="select1" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected focus">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="page-radio-item nd-form-group">
+                            <label class="group-radios-label">What would you like to help a student with?</label>
+                            <div class="group-radios-group d-flex flex-wrap align-items-center">
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheck" id="groupCheck1" checked="">
+                                        <label for="groupCheck1" class="group-radio-label">Resume feedback</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck2">
+                                        <label for="groupCheck2" class="group-radio-label">Portfolio feedback</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck3">
+                                        <label for="groupCheck3" class="group-radio-label">Networking
+                                            opportunities</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck4">
+                                        <label for="groupCheck4" class="group-radio-label">Breaking into tech</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck5">
+                                        <label for="groupCheck5" class="group-radio-label">Navigating careers</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck6">
+                                        <label for="groupCheck6" class="group-radio-label">Leadership
+                                            development</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck7">
+                                        <label for="groupCheck7" class="group-radio-label">Interview coaching</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck8">
+                                        <label for="groupCheck8" class="group-radio-label">Public Speaking</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <button class="group-radio-btn">See more</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="widget-16-box">
+                        <div class="fr-title d-flex align-items-center">Mentorship verification 
+                            <div class="lock-icon d-flex align-items-center justify-content-center">
+                                <img src="include/images/lock-2.svg" alt="">
+                            </div>
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="select2" class="nd-form-label d-flex align-items-center">Have you been a mentor
+                                before?</label>
+                            <select name="" id="select2" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected focus">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="textarea1" class="nd-form-label d-flex align-items-center">Why do you want to be a
+                                mentor?</label>
+                            <div contentEditable="true" class="nd-textarea-box" id="textarea1">
+                                <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit
+                                    officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud
+                                    amet.Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit
+                                    officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud
+                                    amet.</p>
+                            </div>
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="select3" class="nd-form-label d-flex align-items-center">Add your Linkedin profile
+                            </label>
+                            <select name="" id="select3" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="select4" class="nd-form-label d-flex align-items-center">Select partner
+                                organization (optional)</label>
+                            <select name="" id="select4" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="page-radio-item nd-form-group">
+                            <label class="group-radios-label">Mentorship level</label>
+                            <div class="group-radios-group d-flex align-items-center">
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="radio" name="groupRadio" id="groupRadio1" checked="">
+                                        <label for="groupRadio1" class="group-radio-label">Skilbi</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="radio" name="groupRadio" id="groupRadio2">
+                                        <label for="groupRadio2" class="group-radio-label">Enterprise</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="radio" name="groupRadio" id="groupRadio3">
+                                        <label for="groupRadio3" class="group-radio-label">Both</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="select5" class="nd-form-label d-flex align-items-center">Enterprise</label>
+                            <select name="" id="select5" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="widget-16-box">
+                        <div class="fr-title">Coffee chats</div>
+                        <div class="nd-form-group">
+                            <label for="select6" class="nd-form-label d-flex align-items-center">How many coffee chats
+                                would you like to have a month?</label>
+                            <select name="" id="select6" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected focus">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="select7" class="nd-form-label d-flex align-items-center">How would you like to
+                                interact with students?</label>
+                            <select name="" id="select7" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="nd-form-group">
+                            <label for="select8" class="nd-form-label d-flex align-items-center">What is your preferred
+                                length for a coffee chat?</label>
+                            <select name="" id="select8" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ============================== ADMIN PANNEL END HERE ==================================== -->
+
+    <script src="include/js/jquery-2.2.2.min.js"></script>
+    <script src="include/js/bootstrap.min.js"></script>
+    <script src="include/js/main.js"></script>
+    <script src="include/js/custom.js"></script>
+</body>
+
+</html>

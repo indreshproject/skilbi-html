@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+    <div class="page-preview-wrapper font-family-plus-jakarta-sans">
+
+        <!-- !! --=========================================== Header start here ==================================-- !! -->
+        <header id="pageHeader">
+            <nav class="navbar">
+                <div class="container container2">
+                    <div class="nav-inside d-flex align-items-end justify-content-between">
+                        <div class="nav-inside-left">
+                            <div class="nav-inside-button  d-flex align-items-center">
+                                <button type="button" class="custom-button-arrow custom-button-arrow-prev rounded-circle d-flex align-items-center justify-content-center">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path id="Vector" d="M9.92969 12.9378L5.86527 8.87335C5.38527 8.39335 5.38527 7.60789 5.86527 7.12789L9.92969 3.06348" stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>                    
+                                </button>
+                                <button type="button" class="custom-button-arrow custom-button-arrow-next rounded-circle d-flex align-items-center justify-content-center">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path id="Vector" d="M9.92969 12.9378L5.86527 8.87335C5.38527 8.39335 5.38527 7.60789 5.86527 7.12789L9.92969 3.06348" stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>                    
+                                </button>
+                            </div>
+                            <h1>Challenge preview</h1>
+                        </div>
+
+                        <div class="nav-inside-right d-flex align-items-center">                            
+                            <div class="dropdown enterprise-dropdown-menu">
+                                <button class="d-btn-transparent dropdown-toggle d-flex align-items-center justify-content-center" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    More
+                                <img class="carret-drop-icon" src="include/images/chevron-carret-icon.svg" alt="">
+                                </button>
+                                <div class="dropdown-menu dropdown-menu-right">
+                                   <a class="dropdown-item" href="#">Share challenge</a>
+                                   <a class="dropdown-item" href="#">Remove from portfolio</a>
+                                </div>
+                             </div>
+                            <div class="dropdown enterprise-dropdown-menu">
+                                <button class="d-btn-default dropdown-toggle d-flex align-items-center justify-content-center" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Edit
+                                <img class="carret-drop-icon" src="include/images/chevron-edit-icon-white.svg" alt="">
+                                </button>
+                                <div class="dropdown-menu dropdown-menu-right">
+                                   <a class="dropdown-item" href="#">Option 1</a>
+                                   <a class="dropdown-item" href="#">Option 2</a>
+                                   <a class="dropdown-item" href="#">Option 3</a>
+                                </div>
+                             </div>
+                        </div>
+                        <!-- <div class="nav-inside-right d-flex align-items-center">
+                            <a href="#" class="skilbi-icon-btn d-flex align-items-center justify-content-center">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11.75 5.5C12.7855 5.5 13.625 4.66053 13.625 3.625C13.625 2.58947 12.7855 1.75 11.75 1.75C10.7145 1.75 9.875 2.58947 9.875 3.625C9.875 4.66053 10.7145 5.5 11.75 5.5Z" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M4.25 9.875C5.28553 9.875 6.125 9.03553 6.125 8C6.125 6.96447 5.28553 6.125 4.25 6.125C3.21447 6.125 2.375 6.96447 2.375 8C2.375 9.03553 3.21447 9.875 4.25 9.875Z" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M11.75 14.25C12.7855 14.25 13.625 13.4105 13.625 12.375C13.625 11.3395 12.7855 10.5 11.75 10.5C10.7145 10.5 9.875 11.3395 9.875 12.375C9.875 13.4105 10.7145 14.25 11.75 14.25Z" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M5.86719 8.94336L10.1359 11.4309" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M10.1297 4.57031L5.86719 7.05781" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>                                    
+                            </a>
+                            <a href="#" class="skilbi-outline-btn d-flex align-items-center justify-content-center">Add to profile 
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.15522 2.34074L10.3286 4.68741C10.4886 5.01407 10.9152 5.32741 11.2752 5.38741L13.4019 5.74074C14.7619 5.96741 15.0819 6.95407 14.1019 7.92741L12.4486 9.58074C12.1686 9.86074 12.0152 10.4007 12.1019 10.7874L12.5752 12.8341C12.9486 14.4541 12.0886 15.0807 10.6552 14.2341L8.66189 13.0541C8.30189 12.8407 7.70856 12.8407 7.34189 13.0541L5.34856 14.2341C3.92189 15.0807 3.05523 14.4474 3.42856 12.8341L3.90189 10.7874C3.98856 10.4007 3.83523 9.86074 3.55523 9.58074L1.90189 7.92741C0.928559 6.95407 1.24189 5.96741 2.60189 5.74074L4.72856 5.38741C5.08189 5.32741 5.50856 5.01407 5.66856 4.68741L6.84189 2.34074C7.48189 1.06741 8.52189 1.06741 9.15522 2.34074Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div> -->
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <!-- !! --=========================================== Header end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container pw-right-image-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="pwr-content d-flex flex-wrap">
+                            <div class="pwr-text-box">
+                                <div class="pwr-icon-box d-flex align-items-center justify-content-center"><img src="include/images/pwr-note-icon.svg" alt=""></div>
+                                <h5>Design Deck Quest: The Interactive Card Sorting Challenge</h5>
+                                <div class="presented-by-block d-flex flex-column align-items-start">
+                                    <div class="presented-by-label">presented by</div>
+                                    
+                                    <div class="presented-by-member rounded-pill d-flex flex-wrap align-items-center justify-content-center">
+                                        <div class="p-b-img-box rounded-circle overflow-hidden">
+                                            <img src="include/images/ojas.png" alt="ojas image">
+                                        </div> 
+                                        <div class="p-b-text-box">Peter Olasupo</div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="pwr-img-box"><img src="include/images/pwr-image-1.png" alt="pwr image"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container p-w-card-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="p-w-card-content-box d-flex flex-wrap">
+                           <div class="p-w-card-content-left">
+                                <div class="p-w-card-upper">
+                                    <div class="p-w-card-text">
+                                        <h6>Problem Statement</h6>
+                                        <p>Gen Zs often struggle to build and maintain meaningful real-life connections due to the prevalence of digital communication and social media. This leads to feelings of isolation, loneliness, and a lack of authentic interpersonal relationships.</p>
+                                    </div>
+                                </div>
+                                <div class="p-w-card-image">
+                                    <div class="p-w-card-img">
+                                        <img src="include/images/p-w-image-0.svg" alt="">
+                                    </div>
+                                </div>
+                                <div class="p-w-card-lower">
+                                    <div class="p-w-card-text">
+                                        <h6>MY mission 🕵🏽‍♀️</h6>
+                                        <p>Your mission is to categorize the cards in a way that establishes the most logical website structure for ConnectReal users. This structure should offer an intuitive, user-friendly experience, tailored for Gen Z users.</p>
+                                    </div>
+                                </div>                                
+                           </div> 
+                           <div class="p-w-card-content-right d-flex flex-column position-relative">     
+                                <div class="p-w-card-img-01"><img src="include/images/p-w-icon-3.svg" alt=""></div>     
+                               <div class="p-w-card-r-upper mt-auto">
+                                    <div class="p-w-card-text">
+                                        <h6>Solution overview</h6>
+                                        <p>Introducing “ConnectReal,” a unique social networking platform designed to bridge the gap between digital interactions and real-life connections for Gen Z users. This platform leverages technology to facilitate meaningful in-person meetups, shared experiences, and the cultivation of authentic relationships.</p>
+                                    </div>
+                               </div>
+                                <div class="p-w-card-group-icon position-relative">
+                                    <div class="p-w-card-img-02"><img src="include/images/p-w-icon-4.svg" alt=""></div>
+                                    <img src="include/images/start-g-icon.svg" alt="">
+                                </div>
+                           </div>
+                        </div>
+                    </div> 
+                </div>
+            </div> 
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container pw-gray-bg p-w-grid-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                       <div class="p-w-grid-head"><h5>Categories (15)</h5></div> 
+                       <div class="p-w-cate-list p-w-cate-slider pb-0">
+                            <div class="p-w-cate-item">
+                                <div class="widget___box">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-7">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-2">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-3">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-4">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-8">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-5">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-6">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-8">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-9">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-10">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-11">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-7">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-2">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-3">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-4">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-8">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-5">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-6">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-8">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-9">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-10">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                            </div>
+                            <div class="p-w-cate-item">
+                                <div class="widget___box widget-color-11">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Booking & reservation</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body"></div>
+                                </div>
+                                
+                            </div>
+                       </div>
+                       <div class="p-w-card-arrow d-flex align-items-center justify-content-end">
+                            <button type="button" class="p-w-card-btn rounded-circle d-flex align-items-center justify-content-center btn-prev1">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path id="Vector" d="M6.07031 12.9358L10.1347 8.87139C10.6147 8.39139 10.6147 7.60594 10.1347 7.12594L6.07031 3.06152" stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>                                        
+                            </button>
+                            <button type="button" class="p-w-card-btn rounded-circle d-flex align-items-center justify-content-center btn-next1">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path id="Vector" d="M6.07031 12.9358L10.1347 8.87139C10.6147 8.39139 10.6147 7.60594 10.1347 7.12594L6.07031 3.06152" stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>                                        
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container p-w-grid-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                       <div class="p-w-grid-head"><h5>Cards (35)</h5></div> 
+
+                       <div class="p-w-cards-wrapper">
+                            <div class="p-w-cards-list p-w-cards-slider pb-0">
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">City Adventures</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cooking and Food</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Music and Events</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Tech and Gaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Sports and Fitness</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Local Gatherings</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Learning Workshops</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cultural Festivals</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Art and Creativity</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">City Adventures</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cooking and Food</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Music and Events</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Tech and Gaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Sports and Fitness</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Local Gatherings</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Learning Workshops</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Art and Creativity</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">City Adventures</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cooking and Food</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Music and Events</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Tech and Gaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Sports and Fitness</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Local Gatherings</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">City Adventures</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cooking and Food</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Music and Events</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Tech and Gaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Sports and Fitness</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Local Gatherings</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Learning Workshops</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cultural Festivals</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Art and Creativity</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">City Adventures</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cooking and Food</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Music and Events</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Tech and Gaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Sports and Fitness</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Local Gatherings</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Learning Workshops</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Art and Creativity</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">City Adventures</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Cooking and Food</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Music and Events</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Tech and Gaming</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Sports and Fitness</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-w-cards-item">
+                                    <div class="p-w-cards-box">                                        
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Local Gatherings</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-w-card-arrow d-flex align-items-center justify-content-end">
+                                <button type="button" class="p-w-card-btn rounded-circle d-flex align-items-center justify-content-center btn-prev">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path id="Vector" d="M6.07031 12.9358L10.1347 8.87139C10.6147 8.39139 10.6147 7.60594 10.1347 7.12594L6.07031 3.06152" stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>                                        
+                                </button>
+                                <button type="button" class="p-w-card-btn rounded-circle d-flex align-items-center justify-content-center btn-next">
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path id="Vector" d="M6.07031 12.9358L10.1347 8.87139C10.6147 8.39139 10.6147 7.60594 10.1347 7.12594L6.07031 3.06152" stroke="currentColor" stroke-width="1.4026" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>                                        
+                                </button>
+                            </div>
+                       </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container pw-gray-bg p-w-grid-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                       <div class="p-w-grid-head"><h5>My final card sort architecture</h5></div> 
+                       <div class="p-w-grid w-100">
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Reservations</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>  
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">4 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box widget-color-7">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Travel services</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>  
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">3 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box widget-color-2">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Travel guidance & Info</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>   
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">2 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box widget-color-3">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Activities </div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>  
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">4 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box widget-color-4">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Travel services</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>  
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">1 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box widget-color-8">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Community & reviews</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div>  
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">3 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box widget-color-5">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Community & reviews</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">2 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                            <div class="p-w-grid-item"> 
+                                <div class="widget___box widget-color-6">
+                                    <div class="widget___head d-flex flex-nowrap align-items-center justify-content-between">
+                                        <div class="widget___label">Travel help</div>
+                                        <div class="widget___dropdown dropdown">
+                                            <div class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/widget__toggle__icon.svg" alt=""></div>
+                                            <div class="dropdown-menu  dropdown-menu-right">
+                                                <a class="dropdown-item" href="#">Action</a>
+                                                <a class="dropdown-item" href="#">Another action</a>
+                                                <a class="dropdown-item" href="#">Something else here</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="widget___body">
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                        <div class="w__s__row d-flex flex-wrap align-items-center">
+                                            <div class="w__s__row__icon d-flex align-items-center justify-content-center">
+                                                <img src="include/images/v-menu.svg" alt="">
+                                            </div>
+                                            <div class="w__s__row__label">Label / item</div>
+                                        </div> 
+                                         <div class="widget__badge-btn">
+                                            <button type="button" class="w__s__badge d-flex align-items-center justify-content-center">4 cards</button>
+                                         </div>
+                                    </div>
+                                </div>                               
+                            </div>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container sorting-container">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="s-c-head">
+                            <h5>How i think about card sorting - Q&A</h5>
+                        </div>
+                        <div class="s-c-widget">
+                            <div class="s-c-header">
+                                <h6>QUESTION</h6>
+                                <h3>Thinking about the user experience on a platform like ConnectReal, how do you think your groupings would enhance navigation and content discovery?</h3>
+                                <div class="s-c-widget-box">
+                                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="s-c-widget">
+                            <div class="s-c-header">
+                                <h6>QUESTION</h6>
+                                <h3>What thoughts do you have about the items left unsorted (if any)?</h3>
+                                <div class="s-c-widget-box">
+                                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="s-c-widget">
+                            <div class="s-c-header">
+                                <h6>QUESTION</h6>
+                                <h3>Thinking about the user experience on a platform like ConnectReal, how do you think your groupings would enhance navigation and content discovery?</h3>
+                                <div class="s-c-widget-box">
+                                    <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+        
+        <!-- !! --=========================================== Content Container start here ==================================-- !! -->
+        <div class="p-w-content-container p-w-grid-container pt-0">
+            <div class="container container2">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="p-w-grid-head"><h5>Skills learned</h5></div> 
+                        <div class="j-badge-list d-flex flex-wrap">
+                            <div class="j-badge-item"><div class="j-badge d-flex flex-wrap align-items-center justify-content-center">Empathy</div></div>
+                            <div class="j-badge-item"><div class="j-badge d-flex flex-wrap align-items-center justify-content-center">User Research </div></div>
+                            <div class="j-badge-item"><div class="j-badge d-flex flex-wrap align-items-center justify-content-center">Information Architecture </div></div>
+                            <div class="j-badge-item"><div class="j-badge d-flex flex-wrap align-items-center justify-content-center">Analytical Thinking</div></div>
+                            <div class="j-badge-item"><div class="j-badge d-flex flex-wrap align-items-center justify-content-center">Card Sorting</div></div>
+                        </div>
+                        <div class="j-btn-row text-right">
+                            <a href="learning-hub-stage-all-done.html" class="btn-mentor btn-default-green text-center fw-semibold">Continue</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- !! --=========================================== Content Container end here ==================================-- !! -->
+
+    </div>
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

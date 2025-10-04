@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:ital,wght@0,400;0,500;0,700;1,300&display=swap" rel="stylesheet" />
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/modal.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+      <!--============================== Header Start ==============================-->
+      <header id="header">
+         <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+               <div class="nav-inside d-flex align-items-center justify-content-between">
+                  <a class="navbar-brand" href="#!">
+                  <img src="include/images/logo.svg" alt="" />
+                  </a>
+                  <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="navbar-collapse collapse" id="mainNav">
+                     <div class="navbar-inside ml-auto">
+                        <ul class="navbar-nav">
+                           <li class="nav-item active">
+                              <a class="nav-link" href="#!">
+                                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11 21C16.5228 21 21 16.5228 21 11C21 5.47715 16.5228 1 11 1C5.47715 1 1 5.47715 1 11C1 16.5228 5.47715 21 11 21Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M15.2398 6.75977L13.1198 13.1198L6.75977 15.2398L8.87977 8.87977L15.2398 6.75977Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 </svg>
+                                 Dashboard 
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10.9863 11.0038L20.9901 1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M14.5227 7.46679C13.7347 6.67927 12.7064 6.17742 11.6007 6.04087C10.4951 5.90432 9.37552 6.14088 8.41964 6.71302C7.46375 7.28516 6.72629 8.16012 6.32426 9.19908C5.92223 10.238 5.87865 11.3815 6.20044 12.448C6.52223 13.5146 7.19095 14.4431 8.10051 15.0864C9.01008 15.7296 10.1084 16.0507 11.2212 15.9987C12.334 15.9467 13.3976 15.5246 14.2432 14.7993C15.0888 14.0741 15.6681 13.0872 15.889 11.9953M18.0595 3.92992C16.3149 2.18787 13.988 1.15201 11.526 1.02138C9.06402 0.89074 6.64059 1.67454 4.72139 3.22218C2.80219 4.76982 1.52262 6.97211 1.12855 9.40587C0.734473 11.8396 1.2537 14.3332 2.58645 16.4074C3.91921 18.4816 5.97147 19.9901 8.3489 20.643C10.7263 21.296 13.2612 21.0473 15.4664 19.9449C17.6716 18.8424 19.3917 16.9638 20.296 14.6702C21.2003 12.3766 21.2251 9.82967 20.3656 7.51887" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 </svg>
+                                 SMART Goals 
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                                 <svg width="22" height="19" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M15.5455 17.3637V15.5455C15.5455 14.5811 15.1623 13.6562 14.4804 12.9742C13.7984 12.2923 12.8735 11.9092 11.9091 11.9092H4.63636C3.67194 11.9092 2.74702 12.2923 2.06507 12.9742C1.38312 13.6562 1 14.5811 1 15.5455V17.3637" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M8.27272 8.27273C10.281 8.27273 11.9091 6.64467 11.9091 4.63636C11.9091 2.62806 10.281 1 8.27272 1C6.26441 1 4.63635 2.62806 4.63635 4.63636C4.63635 6.64467 6.26441 8.27273 8.27272 8.27273Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M21 17.3637V15.5455C20.9994 14.7398 20.7312 13.9571 20.2376 13.3204C19.744 12.6836 19.0528 12.2288 18.2727 12.0273" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M14.6364 1.11816C15.4185 1.31844 16.1118 1.77335 16.6069 2.41117C17.102 3.049 17.3708 3.83346 17.3708 4.64089C17.3708 5.44832 17.102 6.23278 16.6069 6.87061C16.1118 7.50844 15.4185 7.96334 14.6364 8.16362" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 </svg>
+                                 Mentor Hub 
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20.2104 14.8901C19.5742 16.3946 18.5792 17.7203 17.3123 18.7514C16.0454 19.7825 14.5452 20.4875 12.9428 20.8049C11.3405 21.1222 9.68483 21.0422 8.12055 20.5719C6.55627 20.1015 5.13103 19.2551 3.96942 18.1067C2.80782 16.9583 1.94522 15.5428 1.45704 13.984C0.968859 12.4252 0.869965 10.7706 1.169 9.16471C1.46804 7.55886 2.1559 6.05071 3.17245 4.77211C4.189 3.49351 5.50329 2.4834 7.0004 1.83008" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M21.0005 11C21.0005 9.68678 20.7418 8.38642 20.2393 7.17317C19.7367 5.95991 19.0001 4.85752 18.0716 3.92893C17.143 3.00035 16.0406 2.26375 14.8273 1.7612C13.6141 1.25866 12.3137 1 11.0005 1V11H21.0005Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 </svg>
+                                 Project Hub 
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                                 <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 3H3C1.89543 3 1 3.89543 1 5V19C1 20.1046 1.89543 21 3 21H17C18.1046 21 19 20.1046 19 19V5C19 3.89543 18.1046 3 17 3Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M14 1V5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M6 1V5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    <path d="M1 9H19" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 </svg>
+                                 Event Hub 
+                              </a>
+                           </li>
+                           <li class="nav-item">
+                              <a class="nav-link" href="#!">
+                                 <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 10.4445C21.0038 11.911 20.6612 13.3577 20 14.6667C19.216 16.2353 18.0108 17.5546 16.5194 18.477C15.0279 19.3993 13.3091 19.8882 11.5555 19.8889C10.089 19.8927 8.64234 19.5501 7.33332 18.8889L1 21L3.11111 14.6667C2.44992 13.3577 2.10729 11.911 2.11111 10.4445C2.11179 8.69086 2.60068 6.97208 3.52302 5.48064C4.44536 3.98919 5.76472 2.78399 7.33332 2.00003C8.64234 1.33884 10.089 0.996208 11.5555 1.00003H12.1111C14.427 1.1278 16.6145 2.10532 18.2546 3.74543C19.8947 5.38553 20.8722 7.57297 21 9.88891V10.4445Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                 </svg>
+                                 Chat 
+                              </a>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="header-right dropdown">
+                     <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                     <img src="include/images/profile-img.svg" width="30" height="30" class="rounded-circle">
+                     <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                     </a>
+                     <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink">
+                        <a class="dropdown-item" href="#!">Profile</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#!">Become a Mentor</a>
+                        <a class="dropdown-item" href="#!">Become an Alumni</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#!">Logout</a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </nav>
+      </header>
+      <!--============================== Header End ==============================-->
+      <div class="outer-container">
+         <div class="content-container">
+            <div class="container-fluid">
+               <div class="row"> 
+                  <div class="col-md-2 btn-w">
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#schedulemeetingModal">Schedule a Meeting</a>
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#schedulemeetingSideModal"> Side panel</a>
+                  </div>
+                  <div class="col-md-2 btn-w">
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addfilesModal">Add files / documents</a>
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addfilesSideModal"> Side panel</a>
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addfilesSideModal2"> Side panel 2</a>
+                  </div>
+                  <div class="col-md-2 btn-w"> 
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addresourcesModal">Add Resources</a>
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addresourcesSidemodal">Side panel</a>
+                  </div>
+                  <div class="col-md-2 btn-w">
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addtaskModal"> Add Task details</a>
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addtaskSidemodal">Side panel</a>
+                  </div>
+                  <div class="col-md-2 btn-w">
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addgoalModal2"> Add Task Goal 2</a> 
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addgoalModal3"> Add Task Goal 3</a> 
+                     <a href="#!" class="btn btn-default" data-toggle="modal" data-target="#addgoalModal4"> Add Task Goal 4</a> 
+                  </div>
+                  <div class="col-md-2 btn-w">
+                  </div>
+               </div>
+            </div> 
+         </div>
+      </div> 
+ 
+
+      <!--============================== Schedule a Meeting start ==================-->
+      <div class="modal fade skilbi-custom-modal" id="schedulemeetingModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+               </div>
+               <div class="scm-content-box">
+                  <h4 class="skilbi-title skilbi-title-mb">Schedule a Meeting</h4>                   
+                  <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div>
+                  <div class="form-group">
+                     <label>Location Type</label>
+                     <!-- <input type="email" class="form-control" placeholder="Select SMART Goal" />                    -->
+                     <select>
+                        <option> </option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                     </select>
+                  </div>                  
+                  <div class="row align-items-end">
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <label for="">Date & Time</label>
+                           <select id="selectMonth">
+                              <option>Select Date</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <select id="selectMonth">
+                              <option>Select Time</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="form-group">
+                     <label for="textarea">Description</label>
+                     <textarea class="form-control"  placeholder="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ac adipiscing enim eleifend vulputate dolor tellus. Volutpat purus aliquam, nisl at odio arcu ornare ultrices adipiscing. Non ut mauris mi sit dui adipiscing elit non. Felis, massa tortor arcu cursus volutpat pellentesque amet dolor vitae. Felis lobortis elit, suspendisse vitae pharetra. Amet suspendisse a, odio non, nunc."></textarea>
+                  </div>
+                  <div class="form-btn text-right">
+                     <a href="#!" class="btn btn-xxl btn-blue">Submit</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div> 
+      <!--============================== Schedule a Meeting End ====================--> 
+
+
+      <!--============================== Add Document start ========================-->
+      <div class="modal fade skilbi-custom-modal" id="addfilesModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+               </div>
+               <div class="scm-content-box">
+                  <h4 class="skilbi-title skilbi-title-mb">Add Document</h4>                   
+                  <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div>                    
+                  <div class="form-group">
+                     <label>Browse file</label>
+                      <div class="upload-files-box">
+                         <input type="file" class="upload-file-input" id="uploadImg" required="">
+                         <label class="upload-file-label" for="uploadImg">
+                           <img src="include/images/plus-icn.svg">
+                           <p>Drag and drop or click to upload documents</p>
+                        </label>
+                      </div>                      
+                  </div>  
+                  <div class="form-group"> 
+                     <ul class="supporting-doc-container d-flex">
+                        <li>
+                           <div class="delete-doc-box">
+                              <div class="delete-doc-img">
+                                 <img src="include/images/Rectangle 48.png"alt=""/>
+                              </div>
+                              <div class="placeholder-file-box">
+                                 <img src="include/images/file.svg">
+                              </div>
+                              <div class="delete-img">
+                                 <img src="include/images/delete1.svg"alt=""/>
+                              </div>
+                           </div>
+                           <p class="file-text">file....jpeg</p>
+                        </li> 
+                     </ul>
+                  </div>
+                  <div class="form-btn text-right">
+                     <a href="#!" class="btn btn-xxl btn-blue">Submit</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div> 
+      <!--============================== Add Document End ==========================-->
+
+
+      <!--============================== Add Document start ========================-->
+      <div class="modal fade skilbi-custom-modal" id="addresourcesModal">
+         <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+               </div>
+               <div class="scm-content-box">
+                  <h4 class="skilbi-title skilbi-title-mb">Add Document</h4>                   
+                  <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div>                   
+                  <div class="form-group">
+                     <label>Link</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div>  
+                  <div class="form-btn text-right">
+                     <a href="#!" class="btn btn-xxl btn-blue">Submit</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div> 
+      <!--============================== Add Document End ==========================-->
+
+
+      <!--============================== Add Task start ============================-->
+      <div class="modal fade skilbi-custom-modal" id="addtaskModal">
+         <div class="modal-dialog modal-dialog-xl modal-dialog-centered">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+               </div>
+               <div class="scm-content-box">
+                  <h4 class="skilbi-title skilbi-title-mb">Add a Task</h4>                   
+                  <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder="Coding" />                      
+                  </div>                  
+                  <div class="row align-items-end">
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <label for="">Start Date</label>
+                           <select id="selectMonth">
+                              <option>Select Date</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <label for="">End Date</label>                           
+                           <select id="selectMonth">
+                              <option>Select Time</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                  </div>                    
+                  <div class="form-group">
+                     <label for="textarea">Description</label>
+                     <textarea class="form-control"  placeholder="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ac adipiscing enim eleifend vulputate dolor tellus. Volutpat purus aliquam, nisl at odio arcu ornare ultrices adipiscing. Non ut mauris mi sit dui adipiscing elit non. Felis, massa tortor arcu cursus volutpat pellentesque amet dolor vitae. Felis lobortis elit, suspendisse vitae pharetra. Amet suspendisse a, odio non, nunc."></textarea>
+                  </div>                    
+                  <div class="form-group">
+                     <label for="textarea">Assigned To</label>
+                      <div class="form-check-row d-flex flex-wrap align-items-center">
+                     <div class="fcr-column margin-fcr-column">
+                        <div class="form-check circle-type">
+                           <input class="form-check-input" type="radio" name="radio" id="profile1" value="profile1" checked />
+                           <label class="form-check-label" for="profile1">
+                              <div class="radio-profile-box d-flex align-items-center">
+                                 <div class="radio-profile-img"> <img src="include/images/profile1.svg" alt=""/></div>
+                                 <div class="radio-profile-text">
+                                    <p>Craig Lipshutz</p>
+                                    <p class="profile-grey-txt">Founder & CEO, Skilbi</p>
+                                 </div>
+                              </div>
+                           </label>
+                        </div>
+                     </div>
+                     <div class="fcr-column margin-fcr-column">
+                        <div class="form-check circle-type">
+                           <input class="form-check-input" type="radio" name="radio" id="profile2" value="profile2" />
+                           <label class="form-check-label" for="profile2">
+                              <div class="radio-profile-box d-flex align-items-center">
+                                 <div class="radio-profile-img"> <img src="include/images/profile2.svg" alt=""/></div>
+                                 <div class="radio-profile-text">
+                                    <p>Terry Bator</p>
+                                    <p class="profile-grey-txt">Founder & CEO, Skilbi</p>
+                                 </div>
+                              </div>
+                           </label>
+                        </div>
+                     </div>
+                  </div>
+                  </div>      
+                  <div class="form-group">
+                     <label>Supporting Docs</label>
+                      <div class="upload-files-box">
+                         <input type="file" class="upload-file-input" id="uploadImg" required="">
+                         <label class="upload-file-label" for="uploadImg">
+                           <img src="include/images/plus-icn.svg">
+                           <p>Drag and drop or click to upload documents</p>
+                        </label>
+                      </div>                      
+                  </div>
+                  <div class="form-group"> 
+                     <ul class="supporting-doc-container d-flex">
+                        <li>
+                           <div class="delete-doc-box">
+                              <div class="delete-doc-img">
+                                 <img src="include/images/Rectangle 48.png" alt="">
+                              </div>
+                              <div class="placeholder-file-box">
+                                 <img src="include/images/file.svg">
+                              </div>
+                              <div class="delete-img">
+                                 <img src="include/images/delete1.svg" alt="">
+                              </div>
+                           </div>
+                           <p class="file-text">file....jpeg</p>
+                        </li> 
+                     </ul>
+                  </div>               
+                  <div class="form-btn text-right">
+                     <a href="#!" class="btn btn-xxl btn-blue">Submit</a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div> 
+      <!--============================== Add Task End ==============================-->
+
+
+      <!--============================== Add task Goal 2 start =====================-->
+         <div class="modal fade skilbi-custom-modal" id="addgoalModal2">
+             <div class="modal-dialog-full modal-dialog modal-dialog-centered">
+                 <div class="modal-content">
+                     <div class="close-modal-btn" data-dismiss="modal">
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                             <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                             <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                         </svg>
+                     </div>
+                     <div class="scm-content-box">
+                         <div class="breadcrumb-modal"><a href="#">Tasks</a> <a href="#">Coding</a></div>
+                         <div class="modal-row">
+                             <div class="modal-col-left">
+                                 <h4 class="skilbi-title">Coding</h4>
+                                 <p>
+                                     Neque, leo morbi odio nulla. Et placerat nullam nec scelerisque nec molestie cras urna aliquam. Non, eget ut sit fermentum molestie bibendum. Scelerisque et proin sed elementum mauris, odio senectus. Et vitae
+                                     pulvinar ornare vestibulum id consequat quis in. Diam dui morbi iaculis sit. Neque viverra felis a netus in volutpat duis vitae ut. Fermentum amet risus proin viverra enim. Elementum sodales egestas non
+                                     adipiscing.
+                                 </p>
+                                 <div class="form-group modal-form-group">
+                                     <label>Milestones</label>
+                                     <div class="upload-files-box-modal">
+                                         <input type="file" class="upload-modal-input" id="uploadImg" required="" />
+                                         <label class="upload-modal-label" for="uploadImg">
+                                             <p>+ Add a Milestone</p>
+                                         </label>
+                                     </div>
+                                 </div>
+                                 <div class="form-group modal-form-group">
+                                     <label>Notes</label>
+                                     <div class="add-note d-flex justify-content-between align-items-center">
+                                         <div class="add-note-img"><img src="include/images/profile1.svg" alt="" /></div>
+                                         <div class="add-note-input position-relative">
+                                             <input type="text" class="form-control" placeholder="Type your notes" />
+                                             <a href="#!"><img src="include/images/emoji.svg" alt="" /></a>
+                                         </div>
+                                     </div>
+                                 </div>
+                             </div>
+                             <div class="modal-col-right">
+                                 <div class="mcr-header d-flex justify-content-between align-items-center">
+                                     <select>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                     </select>
+                                     <div class="delete-icn">
+                                         <a href="#"><img src="include/images/dlt.svg" alt="" /></a>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-mid-details">
+                                     <ul class="mcr-detail-box d-flex flex-wrap">
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Start Date</p>
+                                                 <h6>May 24, 2022</h6>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>End Date</p>
+                                                 <h6>June 24, 2022</h6>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Assigned To</p>
+                                                 <div class="profile-mid">
+                                                     <img src="include/images/profile-sml.png" />
+                                                     <h6>Craig Lipshutz</h6>
+                                                 </div>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Assigned By</p>
+                                                 <div class="profile-mid">
+                                                     <img src="include/images/profile-sml.png" />
+                                                     <h6>Gustavo Press</h6>
+                                                 </div>
+                                             </div>
+                                         </li>
+                                     </ul>
+                                 </div>
+                                 <div class="mcr-upload">
+                                     <input type="file" id="uploadImg" required="" />
+                                     <label for="uploadImg">
+                                         <p>+Add or Drag & Drop files here</p>
+                                     </label>
+                                 </div>
+                                 <div class="mcr-footer">
+                                     <p>Created on 22 May 2022</p>
+                                     <p class="mcr-text-light">Updated 2 mins ago</p>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+      <!--============================== Add task Goal 2 End =======================-->
+
+
+
+      <!--============================== Add task Goal 3 start =====================-->
+         <div class="modal fade skilbi-custom-modal" id="addgoalModal3">
+             <div class="modal-dialog-full modal-dialog modal-dialog-centered">
+                 <div class="modal-content">
+                     <div class="close-modal-btn" data-dismiss="modal">
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                             <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                             <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                         </svg>
+                     </div>
+                     <div class="scm-content-box">
+                         <div class="breadcrumb-modal"><a href="#">Tasks</a> <a href="#">Coding</a></div>
+                         <div class="modal-row">
+                             <div class="modal-col-left">
+                                 <h4 class="skilbi-title">Coding</h4>
+                                 <p>
+                                     Neque, leo morbi odio nulla. Et placerat nullam nec scelerisque nec molestie cras urna aliquam. Non, eget ut sit fermentum molestie bibendum. Scelerisque et proin sed elementum mauris, odio senectus. Et vitae
+                                     pulvinar ornare vestibulum id consequat quis in. Diam dui morbi iaculis sit. Neque viverra felis a netus in volutpat duis vitae ut. Fermentum amet risus proin viverra enim. Elementum sodales egestas non
+                                     adipiscing.</p>
+                                 <div class="form-group modal-form-group mb-0">
+                                     <label>Milestones</label>
+                                     <div class="upload-files-box-modal">
+                                         <input type="file" class="upload-modal-input" id="uploadImg" required="" />
+                                         <label class="upload-modal-label" for="uploadImg">
+                                             <p>+ Add a Milestone</p>
+                                         </label>
+                                     </div>
+                                 </div>
+                                 <div class="modal-milestone-bar border-red d-flex justify-content-between align-items-center">
+                                    <div class="mmb-title"><p>Milestone Title 1</p></div>
+                                    <div class="mmb-status">
+                                          <h6 class="color-red">Overdue</h6>
+                                       <div class="mmb-dropdown">
+                                          <div class="ctm-content-box dropdown add-dropdown">
+                                                <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                   <img src="include/images/dark-toggler-icon.svg" alt="">
+                                                </a>
+                                                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                   <a class="dropdown-item" href="#!">Edit</a>
+                                                   <div class="dropdown-divider"></div>
+                                                   <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                                </div>
+                                             </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="modal-milestone-bar border-purple d-flex justify-content-between align-items-center">
+                                    <div class="mmb-title"><p>Milestone Title 2</p></div>
+                                    <div class="mmb-status">
+                                          <h6 class="color-purple">Upcoming</h6>
+                                       <div class="mmb-dropdown">
+                                          <div class="ctm-content-box dropdown add-dropdown">
+                                                <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                   <img src="include/images/dark-toggler-icon.svg" alt="">
+                                                </a>
+                                                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                   <a class="dropdown-item" href="#!">Edit</a>
+                                                   <div class="dropdown-divider"></div>
+                                                   <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                                </div>
+                                             </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="form-group modal-form-group form-group-margin">
+                                     <label>Notes</label>
+                                     <div class="add-note d-flex justify-content-between align-items-center">
+                                         <div class="add-note-img"><img src="include/images/profile1.svg" alt="" /></div>
+                                         <div class="add-note-input position-relative">
+                                             <input type="text" class="form-control" placeholder="Type your notes" />
+                                             <a href="#!"><img src="include/images/emoji.svg" alt="" /></a>
+                                         </div>
+                                     </div>
+                                 </div>
+                             </div>
+                             <div class="modal-col-right">
+                                 <div class="mcr-header d-flex justify-content-between align-items-center">
+                                     <select>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                     </select>
+                                     <div class="delete-icn">
+                                         <a href="#"><img src="include/images/dlt.svg" alt="" /></a>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-mid-details">
+                                     <ul class="mcr-detail-box d-flex flex-wrap">
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Start Date</p>
+                                                 <h6>May 24, 2022</h6>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>End Date</p>
+                                                 <h6>June 24, 2022</h6>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Assigned To</p>
+                                                 <div class="profile-mid">
+                                                     <img src="include/images/profile-sml.png" />
+                                                     <h6>Craig Lipshutz</h6>
+                                                 </div>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Assigned By</p>
+                                                 <div class="profile-mid">
+                                                     <img src="include/images/profile-sml.png" />
+                                                     <h6>Gustavo Press</h6>
+                                                 </div>
+                                             </div>
+                                         </li>
+                                     </ul>
+                                 </div>
+                                 <div class="mcr-upload">
+                                     <input type="file" id="uploadImg" required="" />
+                                     <label for="uploadImg">
+                                         <p>+Add or Drag & Drop files here</p>
+                                     </label>
+                                 </div>
+                                 <div class="mcr-uploaded-files d-flex justify-content-between align-items-center">
+                                     <div class="mcr-uploaded-content">
+                                         <img src="include/images/pdf-icn.svg" alt="" />
+                                         <div class="mcr-file-text">
+                                             <h6>Filename</h6>
+                                             <p>PDF <span>by James Gouse</span></p>
+                                         </div>
+                                     </div>
+                                     <div class="mcr-file-dropdown">
+                                         <p>2hrs ago</p>
+                                         <div class="ctm-content-box dropdown add-dropdown">
+                                             <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                 <img src="include/images/dark-toggler-icon.svg" alt="" />
+                                             </a>
+                                             <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                 <a class="dropdown-item" href="#!">Edit</a>
+                                                 <div class="dropdown-divider"></div>
+                                                 <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                             </div>
+                                         </div>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-uploaded-files d-flex justify-content-between align-items-center">
+                                     <div class="mcr-uploaded-content">
+                                         <img src="include/images/pdf-icn.svg" alt="" />
+                                         <div class="mcr-file-text">
+                                             <h6>Filename</h6>
+                                             <p>PDF <span>by James Gouse</span></p>
+                                         </div>
+                                     </div>
+                                     <div class="mcr-file-dropdown">
+                                         <p>2hrs ago</p>
+                                         <div class="ctm-content-box dropdown add-dropdown">
+                                             <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                 <img src="include/images/dark-toggler-icon.svg" alt="" />
+                                             </a>
+                                             <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                 <a class="dropdown-item" href="#!">Edit</a>
+                                                 <div class="dropdown-divider"></div>
+                                                 <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                             </div>
+                                         </div>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-footer">
+                                     <p>Created on 22 May 2022</p>
+                                     <p class="mcr-text-light">Updated 2 mins ago</p>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+      <!--============================== Add task Goal 3 End =======================-->
+
+
+
+
+      <!--============================== Add task Goal 4 start =====================-->
+         <div class="modal fade skilbi-custom-modal" id="addgoalModal4">
+             <div class="modal-dialog-full modal-dialog modal-dialog-centered">
+                 <div class="modal-content">
+                     <div class="close-modal-btn" data-dismiss="modal">
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                             <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                             <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                         </svg>
+                     </div>
+                     <div class="scm-content-box">
+                         <div class="breadcrumb-modal"><a href="#">Tasks</a> <a href="#">Coding</a></div>
+                         <div class="modal-row">
+                             <div class="modal-col-left">
+                                 <h4 class="skilbi-title">Coding</h4>
+                                 <p>
+                                     Neque, leo morbi odio nulla. Et placerat nullam nec scelerisque nec molestie cras urna aliquam. Non, eget ut sit fermentum molestie bibendum. Scelerisque et proin sed elementum mauris, odio senectus. Et vitae
+                                     pulvinar ornare vestibulum id consequat quis in. Diam dui morbi iaculis sit. Neque viverra felis a netus in volutpat duis vitae ut. Fermentum amet risus proin viverra enim. Elementum sodales egestas non
+                                     adipiscing.</p>
+                                 <div class="form-group modal-form-group mb-0">
+                                     <label>Milestones</label>
+                                     <div class="from-row">
+                                        <div class="col-md-6 col-form">
+                                           <div class="form-group">
+                                               <input type="text" name="name" id="name" placeholder="Title" class="form-control" value="">
+                                           </div>
+                                       </div>
+                                        <div class="col-md-3 col-form">
+                                           <div class="form-group">
+                                               <input type="text" name="name" id="name" placeholder="Start Date" class="form-control" value="">
+                                           </div>
+                                       </div>
+                                        <div class="col-md-3 col-form">
+                                           <div class="form-group">
+                                               <input type="text" name="name" id="name" placeholder="End Date" class="form-control" value="">
+                                           </div>
+                                       </div>
+                                     </div>
+                                     <div class="from-btn-right">
+                                        <a href="" class="btn">Cancel</a>
+                                        <a href="" class="btn btn-form-inner">Save</a>
+                                     </div>
+                                 </div>
+                                 <div class="modal-milestone-bar border-green d-flex justify-content-between align-items-center">
+                                    <div class="mmb-title"><p>Milestone Title 1</p></div>
+                                    <div class="mmb-status">
+                                       <div class="header-right dropdown">
+                                          <a class="dropdown-toggle " href="#!" id="navbarDropdownMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                          <h6 class="color-green">Completed</h6>
+                                          <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                                          </a>
+                                          <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownMenuLink"> 
+                                             <a class="dropdown-item" href="#!">Completed</a>
+                                             <a class="dropdown-item" href="#!">Inprogress</a> 
+                                          </div>
+                                       </div>
+
+                                          
+                                       <div class="mmb-dropdown">
+                                          <div class="ctm-content-box dropdown add-dropdown">
+                                                <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                   <img src="include/images/dark-toggler-icon.svg" alt="">
+                                                </a>
+                                                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                   <a class="dropdown-item" href="#!">Edit</a>
+                                                   <div class="dropdown-divider"></div>
+                                                   <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                                </div>
+                                             </div>
+                                       </div>
+                                    </div>
+                                 </div> 
+                                 <div class="form-group modal-form-group form-group-margin">
+                                     <label>Notes</label>
+                                     <div class="add-note d-flex justify-content-between align-items-center">
+                                         <div class="add-note-img"><img src="include/images/profile1.svg" alt="" /></div>
+                                         <div class="add-note-input position-relative">
+                                             <input type="text" class="form-control" placeholder="Type your notes" />
+                                             <a href="#!"><img src="include/images/emoji.svg" alt="" /></a>
+                                         </div>
+                                     </div>
+                                 </div>
+                             </div>
+                             <div class="modal-col-right">
+                                 <div class="mcr-header d-flex justify-content-between align-items-center">
+                                     <select>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                         <option>In-Progress</option>
+                                     </select>
+                                     <div class="delete-icn">
+                                         <a href="#"><img src="include/images/dlt.svg" alt="" /></a>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-mid-details">
+                                     <ul class="mcr-detail-box d-flex flex-wrap">
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Start Date</p>
+                                                 <h6>May 24, 2022</h6>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>End Date</p>
+                                                 <h6>June 24, 2022</h6>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Assigned To</p>
+                                                 <div class="profile-mid">
+                                                     <img src="include/images/profile-sml.png" />
+                                                     <h6>Craig Lipshutz</h6>
+                                                 </div>
+                                             </div>
+                                         </li>
+                                         <li>
+                                             <div class="mcr-detail-item">
+                                                 <p>Assigned By</p>
+                                                 <div class="profile-mid">
+                                                     <img src="include/images/profile-sml.png" />
+                                                     <h6>Gustavo Press</h6>
+                                                 </div>
+                                             </div>
+                                         </li>
+                                     </ul>
+                                 </div>
+                                 <div class="mcr-upload">
+                                     <input type="file" id="uploadImg" required="" />
+                                     <label for="uploadImg">
+                                         <p>+Add or Drag & Drop files here</p>
+                                     </label>
+                                 </div>
+                                 <div class="mcr-uploaded-files d-flex justify-content-between align-items-center">
+                                     <div class="mcr-uploaded-content">
+                                         <img src="include/images/pdf-icn.svg" alt="" />
+                                         <div class="mcr-file-text">
+                                             <h6>Filename</h6>
+                                             <p>PDF <span>by James Gouse</span></p>
+                                         </div>
+                                     </div>
+                                     <div class="mcr-file-dropdown">
+                                         <p>2hrs ago</p>
+                                         <div class="ctm-content-box dropdown add-dropdown">
+                                             <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                 <img src="include/images/dark-toggler-icon.svg" alt="" />
+                                             </a>
+                                             <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                 <a class="dropdown-item" href="#!">Edit</a>
+                                                 <div class="dropdown-divider"></div>
+                                                 <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                             </div>
+                                         </div>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-uploaded-files d-flex justify-content-between align-items-center">
+                                     <div class="mcr-uploaded-content">
+                                         <img src="include/images/pdf-icn.svg" alt="" />
+                                         <div class="mcr-file-text">
+                                             <h6>Filename</h6>
+                                             <p>PDF <span>by James Gouse</span></p>
+                                         </div>
+                                     </div>
+                                     <div class="mcr-file-dropdown">
+                                         <p>2hrs ago</p>
+                                         <div class="ctm-content-box dropdown add-dropdown">
+                                             <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                 <img src="include/images/dark-toggler-icon.svg" alt="" />
+                                             </a>
+                                             <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                 <a class="dropdown-item" href="#!">Edit</a>
+                                                 <div class="dropdown-divider"></div>
+                                                 <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                             </div>
+                                         </div>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-uploaded-files d-flex justify-content-between align-items-center">
+                                     <div class="mcr-uploaded-content">
+                                         <img src="include/images/pdf-icn.svg" alt="" />
+                                         <div class="mcr-file-text">
+                                             <h6>Filename</h6>
+                                             <p>PDF <span>by James Gouse</span></p>
+                                         </div>
+                                     </div>
+                                     <div class="mcr-file-dropdown">
+                                         <p>2hrs ago</p>
+                                         <div class="ctm-content-box dropdown add-dropdown">
+                                             <a href="#!" class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                 <img src="include/images/dark-toggler-icon.svg" alt="" />
+                                             </a>
+                                             <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="">
+                                                 <a class="dropdown-item" href="#!">Edit</a>
+                                                 <div class="dropdown-divider"></div>
+                                                 <a class="delete-item" href="#!" data-toggle="modal" data-target="#delete-task">Delete</a>
+                                             </div>
+                                         </div>
+                                     </div>
+                                 </div>
+                                 <div class="mcr-footer">
+                                     <p>Created on 22 May 2022</p>
+                                     <p class="mcr-text-light">Updated 2 mins ago</p>
+                                 </div>
+                             </div>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+         </div>
+      <!--============================== Add task Goal 4 End =======================-->
+
+
+      <!-- //////////////////////////////////////////////////////////////// -->
+
+
+      <!--============================== Schedule a Meeting Side modal Start =======-->
+      <div class="modal right fade profile-notification-modal" id="schedulemeetingSideModal">
+         <div class="modal-dialog"role="document">
+            <div class="modal-content">
+               <div class="pn-head d-flex align-items-center justify-content-between">
+                  <h5>Schedule a Meeting</h5>
+                  <button type="button"class="close notification-close-icon"data-dismiss="modal"aria-label="Close">
+                  <img src="include/images/close.svg"alt=""/>
+                  </button>
+               </div>
+               <div class="pn-body">
+                   <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div>
+                     <div class="form-group">
+                     <label>Location Type</label>
+                     <!-- <input type="email" class="form-control" placeholder="Select SMART Goal" />                    -->
+                     <select>
+                        <option> </option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                     </select>
+                  </div>                  
+                  <div class="row align-items-end">
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <label for="">Date & Time</label>
+                           <select id="selectMonth">
+                              <option>Select Date</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <select id="selectMonth">
+                              <option>Select Time</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="form-group">
+                     <label for="textarea">Description</label>
+                     <textarea class="form-control"  placeholder="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ac adipiscing enim eleifend vulputate dolor tellus. Volutpat purus aliquam, nisl at odio arcu ornare ultrices adipiscing. Non ut mauris mi sit dui adipiscing elit non. Felis, massa tortor arcu cursus volutpat pellentesque amet dolor vitae. Felis lobortis elit, suspendisse vitae pharetra. Amet suspendisse a, odio non, nunc."></textarea>
+                  </div>
+               </div>
+               <div class="pn-footer">
+                  <button type="submit"class="btn btn-default btn-block btn-lg">save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Schedule a Meeting Side modal End =========-->
+
+      
+      <!--============================== Add Files Side modal Start ==========================-->
+      <div class="modal right fade profile-notification-modal" id="addfilesSideModal">
+         <div class="modal-dialog"role="document">
+            <div class="modal-content">
+               <div class="pn-head d-flex align-items-center justify-content-between">
+                  <h5>Add Document</h5>
+                  <button type="button"class="close notification-close-icon"data-dismiss="modal"aria-label="Close">
+                  <img src="include/images/close.svg"alt=""/>
+                  </button>
+               </div>
+               <div class="pn-body">
+                   <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div>                    
+                  <div class="form-group">
+                     <label>Browse file</label>
+                      <div class="upload-files-box upload-side-panel">
+                         <input type="file" class="upload-file-input" id="uploadImg" required="">
+                         <label class="upload-file-label" for="uploadImg">
+                           <img src="include/images/plus-icn.svg"> 
+                        </label>
+                      </div>                      
+                  </div> 
+               </div>
+               <div class="pn-footer">
+                  <button type="submit"class="btn btn-default btn-block btn-lg">save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Add Files Side modal End ============================-->
+
+      
+      <!--============================== Add Files Side modal Start ==========================-->
+      <div class="modal right fade profile-notification-modal" id="addfilesSideModal2">
+         <div class="modal-dialog"role="document">
+            <div class="modal-content">
+               <div class="pn-head d-flex align-items-center justify-content-between">
+                  <h5>Add Document</h5>
+                  <button type="button"class="close notification-close-icon"data-dismiss="modal"aria-label="Close">
+                  <img src="include/images/close.svg"alt=""/>
+                  </button>
+               </div>
+               <div class="pn-body">
+                   <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div> 
+                  <div class="form-group">
+                  <label>Browse file</label> 
+                     <ul class="supporting-doc-container d-flex">
+                        <li>
+                           <div class="delete-doc-box">
+                              <div class="delete-doc-img">
+                                 <img src="include/images/Rectangle 48.png"alt=""/>
+                              </div>
+                              <div class="placeholder-file-box">
+                                 <img src="include/images/file.svg">
+                              </div>
+                              <div class="delete-img">
+                                 <img src="include/images/delete1.svg"alt=""/>
+                              </div>
+                           </div>
+                           <p class="file-text">file....jpeg</p>
+                        </li> 
+                     </ul>
+                  </div>
+               </div>
+               <div class="pn-footer">
+                  <button type="submit"class="btn btn-default btn-block btn-lg">save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Add Files Side modal End ============================-->
+
+      
+      <!--============================== Add Resources Side modal Start ==========================-->
+      <div class="modal right fade profile-notification-modal" id="addresourcesSidemodal">
+         <div class="modal-dialog"role="document">
+            <div class="modal-content">
+               <div class="pn-head d-flex align-items-center justify-content-between">
+                  <h5>Add Document</h5>
+                  <button type="button"class="close notification-close-icon"data-dismiss="modal"aria-label="Close">
+                  <img src="include/images/close.svg"alt=""/>
+                  </button>
+               </div>
+               <div class="pn-body">
+                    <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div>                   
+                  <div class="form-group">
+                     <label>Link</label>
+                     <input type="email" class="form-control" placeholder=" " />                      
+                  </div> 
+               </div>
+               <div class="pn-footer">
+                  <button type="submit"class="btn btn-default btn-block btn-lg">save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Add Resources Side modal End ============================-->
+
+
+      <!--============================== Add Task Side modal Start ==========================-->
+      <div class="modal right fade profile-notification-modal" id="addtaskSidemodal">
+         <div class="modal-dialog modal-dialog-right-xl" role="document">
+            <div class="modal-content">
+               <div class="pn-head d-flex align-items-center justify-content-between">
+                  <h5>Add Document</h5>
+                  <button type="button"class="close notification-close-icon"data-dismiss="modal"aria-label="Close">
+                  <img src="include/images/close.svg"alt=""/>
+                  </button>
+               </div>
+               <div class="pn-body">
+                     <div class="form-group">
+                     <label>Title</label>
+                     <input type="email" class="form-control" placeholder="Coding" />                      
+                  </div>                  
+                  <div class="row align-items-end">
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <label for="">Start Date</label>
+                           <select id="selectMonth">
+                              <option>Select Date</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                     <div class="col-md-6">
+                        <div class="form-group">
+                           <label for="">End Date</label>                           
+                           <select id="selectMonth">
+                              <option>Select Time</option>
+                              <option>Option 2</option>
+                              <option>Option 3</option>
+                              <option>Option 4</option>
+                              <option>Option 5</option>
+                           </select>
+                        </div>
+                     </div>
+                  </div>                    
+                  <div class="form-group">
+                     <label for="textarea">Description</label>
+                     <textarea class="form-control"  placeholder="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ac adipiscing enim eleifend vulputate dolor tellus. Volutpat purus aliquam, nisl at odio arcu ornare ultrices adipiscing. Non ut mauris mi sit dui adipiscing elit non. Felis, massa tortor arcu cursus volutpat pellentesque amet dolor vitae. Felis lobortis elit, suspendisse vitae pharetra. Amet suspendisse a, odio non, nunc."></textarea>
+                  </div>                    
+                  <div class="form-group">
+                     <label for="textarea">Assigned To</label>
+                      <div class="form-check-row d-flex flex-wrap align-items-center">
+                     <div class="fcr-column margin-fcr-column">
+                        <div class="form-check circle-type">
+                           <input class="form-check-input" type="radio" name="radio" id="profile1" value="profile1" checked />
+                           <label class="form-check-label" for="profile1">
+                              <div class="radio-profile-box d-flex align-items-center">
+                                 <div class="radio-profile-img"> <img src="include/images/profile1.svg" alt=""/></div>
+                                 <div class="radio-profile-text">
+                                    <p>Craig Lipshutz</p>
+                                    <p class="profile-grey-txt">Founder & CEO, Skilbi</p>
+                                 </div>
+                              </div>
+                           </label>
+                        </div>
+                     </div>
+                     <div class="fcr-column margin-fcr-column">
+                        <div class="form-check circle-type">
+                           <input class="form-check-input" type="radio" name="radio" id="profile2" value="profile2" />
+                           <label class="form-check-label" for="profile2">
+                              <div class="radio-profile-box d-flex align-items-center">
+                                 <div class="radio-profile-img"> <img src="include/images/profile2.svg" alt=""/></div>
+                                 <div class="radio-profile-text">
+                                    <p>Terry Bator</p>
+                                    <p class="profile-grey-txt">Founder & CEO, Skilbi</p>
+                                 </div>
+                              </div>
+                           </label>
+                        </div>
+                     </div>
+                  </div>
+                  </div>      
+                  <div class="form-group">
+                     <label>Supporting Docs</label>
+                      <div class="upload-files-box">
+                         <input type="file" class="upload-file-input" id="uploadImg" required="">
+                         <label class="upload-file-label" for="uploadImg">
+                           <img src="include/images/plus-icn.svg">
+                           <p>Drag and drop or click to upload documents</p>
+                        </label>
+                      </div>                      
+                  </div>
+                  <div class="form-group"> 
+                     <ul class="supporting-doc-container d-flex">
+                        <li>
+                           <div class="delete-doc-box">
+                              <div class="delete-doc-img">
+                                 <img src="include/images/Rectangle 48.png" alt="">
+                              </div>
+                              <div class="placeholder-file-box">
+                                 <img src="include/images/file.svg">
+                              </div>
+                              <div class="delete-img">
+                                 <img src="include/images/delete1.svg" alt="">
+                              </div>
+                           </div>
+                           <p class="file-text">file....jpeg</p>
+                        </li> 
+                     </ul>
+                  </div> 
+               </div>
+               <div class="pn-footer">
+                  <button type="submit"class="btn btn-default btn-block btn-lg">save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--============================== Add Task Side modal End ============================-->
+
+
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

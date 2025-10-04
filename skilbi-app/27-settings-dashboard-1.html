@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>skilbi</title>
+    <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+    <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- ============================== ADMIN PANNEL START HERE ================================== -->
+    <div class="admin-pannel-wrapper settings-pannel-wrapper has-gray-bg min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+        <div class="admin-sidebar-pannel white-bg d-flex flex-column h-100">
+            <div class="admin-sidebar-pannel-head">
+                <button type="button"
+                    class="pannel-back-button text-uppercase d-flex align-items-center justify-content-center rounded-pill"><img
+                        src="include/images/arrow-left-2.svg" alt="">BACK</button>
+                <h1 class="admin-page-title mb-0 text-capitalize">Settings</h1>
+            </div>
+            <div class="admin-sidebar-pannel-body flex-grow-1 add-custom-scroll">
+                <ul class="menu">
+                    <li class="menu-header"><span>my Account</span></li>
+                    <li class="menu-item active"><a href="#!">Personal info</a></li>
+                    <li class="menu-item"><a href="#!">Mentorship</a></li>
+                    <li class="menu-item"><a href="#!">Security</a></li>
+                    <li class="menu-item"><a href="#!">Transaction history</a></li>
+                    <li class="menu-item"><a href="#!">Card and Billing Info</a></li>
+                    <li class="menu-item"><a href="#!">Integrations</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="admin-main-pannel">
+            <div class="admin-main-pannel-box white-bg w-100 h-100 d-flex flex-column">
+                <div class="ampb-header d-flex align-items-center justify-content-between">
+                    <div class="align-self-center">
+                        <h2>Personal information</h2>
+                    </div>
+                    <button type="button" class="green-buttun-green d-flex align-items-center justify-content-center">Save</button>
+                </div>
+                <div class="ampb-body flex-grow-1">
+                    <div class="widget-16-box">
+                        <div class="fr-title">Personal</div>
+                        <div class="nd-form-group h-team-list-row">
+                            <div class="h-team-item">
+                                <label for="fName" class="nd-form-label d-flex align-items-center">First name</label>
+                                <input type="text" class="nd-form-control" id="fName" value="Input"/>
+                            </div>
+                            <div class="h-team-item">
+                                <label for="lName" class="nd-form-label d-flex align-items-center">Last name</label>
+                                <input type="text" class="nd-form-control" id="lName" value="Input"/>
+                            </div>
+                        </div>
+                        <div class="nd-form-group h-team-list-row">
+                            <div class="h-team-item">
+                                <label for="pronouns" class="nd-form-label d-flex align-items-center">Preferred
+                                    pronouns</label>
+                                <select name="" id="pronouns" class="nd-form-control">
+                                    <option value="option1">Input</option>
+                                    <option value="option2">2001</option>
+                                    <option value="option3">2002</option>
+                                    <option value="option4">2003</option>
+                                </select>
+                            </div>
+                            <div class="h-team-item">
+                                <label for="ethnicity" class="nd-form-label d-flex align-items-center">Please specify your
+                                    ethnicity?</label>
+                                <select name="" id="ethnicity" class="nd-form-control">
+                                    <option value="option1">Input</option>
+                                    <option value="option2">2001</option>
+                                    <option value="option3">2002</option>
+                                    <option value="option4">2003</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="page-radio-item nd-form-group">
+                            <label class="group-radios-label">Gender</label>
+                            <div class="group-radios-group d-flex align-items-center">
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="radio" name="groupRadio" id="groupRadio1" checked="">
+                                        <label for="groupRadio1" class="group-radio-label">Male</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="radio" name="groupRadio" id="groupRadio2">
+                                        <label for="groupRadio2" class="group-radio-label">Female</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="radio" name="groupRadio" id="groupRadio3">
+                                        <label for="groupRadio3" class="group-radio-label">Non-binary</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="radio" name="groupRadio" id="groupRadio4">
+                                        <label for="groupRadio4" class="group-radio-label">Prefer not to say</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="page-radio-item nd-form-group">
+                            <label class="group-radios-label">Do you identify with any of the following</label>
+                            <div class="group-radios-group d-flex flex-wrap align-items-center">
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheck" id="groupCheck_1" checked="">
+                                        <label for="groupCheck_1" class="group-radio-label">Caregiver</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_2">
+                                        <label for="groupCheck_2" class="group-radio-label">Disabled</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_3">
+                                        <label for="groupCheck_3" class="group-radio-label">LGBTQIA+</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_4">
+                                        <label for="groupCheck_4" class="group-radio-label">Neuro divergent</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_5">
+                                        <label for="groupCheck_5" class="group-radio-label">Low socioeconomic status</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_6">
+                                        <label for="groupCheck_6" class="group-radio-label">Veteran</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_7">
+                                        <label for="groupCheck_7" class="group-radio-label">Non native English speaker</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_8">
+                                        <label for="groupCheck_8" class="group-radio-label">Self taught</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_9">
+                                        <label for="groupCheck_9" class="group-radio-label">Immigrant</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_10">
+                                        <label for="groupCheck_10" class="group-radio-label">Over 40 years old</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_11">
+                                        <label for="groupCheck_11" class="group-radio-label">Multilingual</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="page-radio-item nd-form-group">
+                            <label class="group-radios-label">What values describe you?</label>
+                            <div class="group-radios-group d-flex flex-wrap align-items-center">
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New1" checked="">
+                                        <label for="groupCheck_New1" class="group-radio-label">Honest</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New2">
+                                        <label for="groupCheck_New2" class="group-radio-label">Knowledgeable</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New3">
+                                        <label for="groupCheck_New3" class="group-radio-label">Communicative</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New4">
+                                        <label for="groupCheck_New4" class="group-radio-label">Empathetic</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New5">
+                                        <label for="groupCheck_New5" class="group-radio-label">Inspiring</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New6">
+                                        <label for="groupCheck_New6" class="group-radio-label">Nonjudgmental</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New7">
+                                        <label for="groupCheck_New7" class="group-radio-label">Positive</label>
+                                    </div>
+                                </div>
+                                <div class="group-radios-item">
+                                    <div class="group-radios-box w-100 h-100 d-flex flex-column position-relative">
+                                        <input type="checkbox" name="groupCheckNew" id="groupCheck_New8">
+                                        <label for="groupCheck_New8" class="group-radio-label">Flexible</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="widget-16-box">
+                        <div class="fr-title">Address information</div>
+                        <div class="nd-form-group">
+                            <label for="country" class="nd-form-label d-flex align-items-center">Country</label>
+                            <select name="" id="country" class="nd-form-control" style="display: none;">
+                                <option value="option1">Input</option>
+                                <option value="option2">2001</option>
+                                <option value="option3">2002</option>
+                                <option value="option4">2003</option>
+                            </select>
+                            <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                <ul class="list">
+                                    <li data-value="option1" class="option selected focus">Input</li>
+                                    <li data-value="option2" class="option">2001</li>
+                                    <li data-value="option3" class="option">2002</li>
+                                    <li data-value="option4" class="option">2003</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="nd-form-group h-team-list-row">
+                            <div class="h-team-item">
+                                <label for="state" class="nd-form-label d-flex align-items-center">State</label>
+                                <select name="" id="state" class="nd-form-control" style="display: none;">
+                                    <option value="option1">Input</option>
+                                    <option value="option2">2001</option>
+                                    <option value="option3">2002</option>
+                                    <option value="option4">2003</option>
+                                </select>
+                                <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                    <ul class="list">
+                                        <li data-value="option1" class="option selected">Input</li>
+                                        <li data-value="option2" class="option">2001</li>
+                                        <li data-value="option3" class="option">2002</li>
+                                        <li data-value="option4" class="option">2003</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="h-team-item">
+                                <label for="city" class="nd-form-label d-flex align-items-center">City</label>
+                                <select name="" id="city" class="nd-form-control" style="display: none;">
+                                    <option value="option1">Input</option>
+                                    <option value="option2">2001</option>
+                                    <option value="option3">2002</option>
+                                    <option value="option4">2003</option>
+                                </select>
+                                <div class="nice-select nd-form-control" tabindex="0"><span class="current">Input</span>
+                                    <ul class="list">
+                                        <li data-value="option1" class="option selected">Input</li>
+                                        <li data-value="option2" class="option">2001</li>
+                                        <li data-value="option3" class="option">2002</li>
+                                        <li data-value="option4" class="option">2003</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ============================== ADMIN PANNEL END HERE ==================================== -->
+
+    <script src="include/js/jquery-2.2.2.min.js"></script>
+    <script src="include/js/bootstrap.min.js"></script>
+    <script src="include/js/main.js"></script>
+    <script src="include/js/custom.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>skilbi</title>
+   <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet">
+   <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+   <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+   <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+   <div class="m-5">
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal" data-target="#seeSamples">Seesamples</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#taglineModal">tagline</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#socialAndPortfolioModal">Social and Portfolio</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#getToKnowMoreModal">get to know more</button>
+   </div>
+   <div class="m-5">
+      <h5>Portfolio Modal</h5>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal" data-target="#resumeAdd">Resume add</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#resumeAdded">Resume added</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#addproudMoment">Add Proud moment</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#addThumbnailsModal">Add Proud moment2</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#addProudMoments2">Proud Moments 2</button>
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal"data-target="#addProudMoments3">Proud Moments 3</button>
+   </div>
+   <div class="m-5"> 
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal" data-target="#addEducation">Add Education</button>  
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal" data-target="#addExperience">Add Experience </button> 
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal" data-target="#addCertificate">Add Certificate </button> 
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal" data-target="#selectSkill">Add Skill </button> 
+      <button type="button" class="btn mt-3 ml-0 btn-default-green" data-toggle="modal" data-target="#seeBio">Bio </button>
+   </div>
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="seeSamples">
+      <div class="modal-dialog modal-dialog-centered new-modal-md">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Samples</div>
+               <div class="nd-subtitle">description text</div>
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt=" modal close" />
+               </button>
+            </div>
+            <div class="modal-content-body">
+               <ul class="nd-dot-list">
+                  <li>a music lover.</li>
+                  <li>an art enthusiast.</li>
+                  <li>Exercitation veniam consequat sunt nostrud amet est sit aliqua dolor do amet sint.</li>
+                  <li>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</li>
+                  <li>Velit officia consequat duis enim velit mollit est sit aliqua dolor do amet sint.</li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="taglineModal">
+      <div class="modal-dialog modal-dialog-centered new-modal-md">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Tagline</div>
+               <div class="nd-subtitle">description text</div>
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt=" modal close" />
+               </button>
+            </div>
+            <div class="modal-content-body">
+               <ul class="nd-dot-list">
+                  <li>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</li>
+                  <li>Velit officia consequat duis enim velit mollit est sit aliqua dolor do amet sint.</li>
+                  <li>Exercitation veniam consequat sunt nostrud amet est sit aliqua dolor do amet sint.</li>
+                  <li>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</li>
+                  <li>Velit officia consequat duis enim velit mollit est sit aliqua dolor do amet sint.</li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade right font-family-plus-jakarta-sans new-dashboard-right" id="socialAndPortfolioModal">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="right-modal-head">
+               <button type="button" class="nd-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/nd-close-big.svg" alt=" modal close" />
+               </button>
+               <div class="nd-title">Social and Portfolio </div>
+               <div class="right-modal-subtitle">Highlight 4 platforms to show on your public profile </div>
+            </div>
+            <div class="right-modal-body flex-grow-1 add-custom-scroll">
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem1" class="nd-form-label d-flex align-items-center">LinkedIn <img src="include/images/like-shapes.svg" alt="" /></label>
+                  <div class="has-icon position-relative">
+                     <input type="text" class="nd-form-control" id="modalFormGroupItem1" />
+                     <a href="#!" class="input-icon"><img src="include/images/input-star-dark.svg" alt=""></a> 
+                  </div>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem2" class="nd-form-label d-flex align-items-center">Behance</label>
+                  <div class="has-icon position-relative">
+                     <input type="text" class="nd-form-control" id="modalFormGroupItem2" />
+                     <a href="#!" class="input-icon"><img src="include/images/input-star-outline.svg" alt=""></a> 
+                  </div>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem3" class="nd-form-label d-flex align-items-center">Twitter</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem3" />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem4" class="nd-form-label d-flex align-items-center">Github</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem4" />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem5" class="nd-form-label d-flex align-items-center">Instagram</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem5" />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem6" class="nd-form-label d-flex align-items-center">Dribbble</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem6" />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem7" class="nd-form-label d-flex align-items-center">Youtube</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem7" />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem8" class="nd-form-label d-flex align-items-center">Figma Link</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem8" />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem9" class="nd-form-label d-flex align-items-center">Website</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem9" />
+               </div>
+            </div>
+            <div class="right-modal-footer">
+               <div class="w-100 d-flex flex-wrap">
+                  <button type="button" class="new-dashbord-btn btn-default-outline">Discard</button>
+                  <button type="submit" class="new-dashbord-btn btn-default-green">Save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade right font-family-plus-jakarta-sans new-dashboard-right" id="getToKnowMoreModal">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="right-modal-head">
+               <button type="button" class="nd-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/nd-close-big.svg" alt=" modal close" />
+               </button>
+               <div class="nd-title">Get to know me</div>
+               <div class="right-modal-subtitle">Select up to 5 prompts max</div>
+            </div>
+            <div class="right-modal-body flex-grow-1 add-custom-scroll">
+               <div class="nd-form-group">
+                  <fieldset>
+                     <div class="d-flex align-items-center justify-content-between">
+                        <div class="fieldset-dropdown position-relative">
+                           <div class="dropdown-toggle" type="button" data-toggle="dropdown" aria-expanded="false">
+                              Select prompt
+                              <img class="fd-arrow-icon" src="include/images/carret-icon-icon.svg" alt="" />
+                           </div>
+                           <div class="dropdown-menu">
+                              <a class="dropdown-item" href="#!">A life goal of mine</a>
+                              <a class="dropdown-item" href="#!">My fall career goal</a>
+                              <a class="dropdown-item" href="#!">Try to guess this about me</a>
+                              <a class="dropdown-item" href="#!">My favorite class</a>
+                              <a class="dropdown-item" href="#!">My internship goal is</a>
+                           </div>
+                        </div>
+                        <div class="nd-edit-btn-group d-flex align-items-center">
+                           <button type="button"
+                              class="rounded-circle d-flex align-items-center justify-content-center"><img
+                                 src="include/images/nd-social-icon-1.svg" alt=""></button>
+                           <button type="button"
+                              class="rounded-circle d-flex align-items-center justify-content-center"><img
+                                 src="include/images/nd-social-icon-3.svg" alt=""></button>
+                        </div>
+                     </div>
+
+
+
+                     <div class="new-form-control-row">
+                        <input type="text" class="new-form-control" />
+                     </div>
+                  </fieldset>
+               </div>
+               <div class="nd-form-group">
+                  <fieldset>
+                     <div class="d-flex align-items-center justify-content-between">
+                        <div class="fieldset-dropdown position-relative">
+                           <div class="dropdown-toggle" type="button" data-toggle="dropdown" aria-expanded="false">
+                              Try to guess this about me
+                              <img class="fd-arrow-icon" src="include/images/carret-icon-icon.svg" alt="" />
+                           </div>
+                           <div class="dropdown-menu">
+                              <a class="dropdown-item" href="#!">A life goal of mine</a>
+                              <a class="dropdown-item" href="#!">My fall career goal</a>
+                              <a class="dropdown-item" href="#!">Try to guess this about me</a>
+                              <a class="dropdown-item" href="#!">My favorite class</a>
+                              <a class="dropdown-item" href="#!">My internship goal is</a>
+                           </div>
+                        </div>
+                        <div class="nd-edit-btn-group d-flex align-items-center">
+                           <button type="button"
+                              class="rounded-circle d-flex align-items-center justify-content-center"><img
+                                 src="include/images/nd-social-icon-1.svg" alt=""></button>
+                           <button type="button"
+                              class="rounded-circle d-flex align-items-center justify-content-center"><img
+                                 src="include/images/nd-social-icon-3.svg" alt=""></button>
+                        </div>
+                     </div>
+
+
+                     <div class="new-form-control-row">
+                        <input type="text" class="new-form-control" />
+                     </div>
+                  </fieldset>
+               </div>
+               <div class="nd-form-group">
+                  <fieldset>
+                     <div class="d-flex align-items-center justify-content-between">
+                        <div class="fieldset-dropdown position-relative">
+                           <div class="dropdown-toggle" type="button" data-toggle="dropdown" aria-expanded="false">
+                              Select prompt
+                              <img class="fd-arrow-icon" src="include/images/carret-icon-icon.svg" alt="" />
+                           </div>
+                           <div class="dropdown-menu">
+                              <a class="dropdown-item" href="#!">A life goal of mine</a>
+                              <a class="dropdown-item" href="#!">My fall career goal</a>
+                              <a class="dropdown-item" href="#!">Try to guess this about me</a>
+                              <a class="dropdown-item" href="#!">My favorite class</a>
+                              <a class="dropdown-item" href="#!">My internship goal is</a>
+                           </div>
+                        </div>
+                        <div class="nd-edit-btn-group d-flex align-items-center">
+                           <button type="button"
+                              class="rounded-circle d-flex align-items-center justify-content-center"><img
+                                 src="include/images/nd-social-icon-1.svg" alt=""></button>
+                           <button type="button"
+                              class="rounded-circle d-flex align-items-center justify-content-center"><img
+                                 src="include/images/nd-social-icon-3.svg" alt=""></button>
+                        </div>
+                     </div>
+                     <div class="new-form-control-row">
+                        <input type="text" class="new-form-control" />
+                     </div>
+                  </fieldset>
+               </div>
+
+               <div class="d-flex align-items-center justify-content-end">
+                  <button type="button" class="addmore-fieldset d-flex align-items-center">Add <img
+                        src="include/images/plus-icon-green.svg" alt=""></button>
+               </div>
+
+
+
+            </div>
+            <div class="right-modal-footer">
+               <div class="w-100 d-flex flex-wrap">
+                  <button type="button" class="new-dashbord-btn btn-default-outline">Discard</button>
+                  <button type="submit" class="new-dashbord-btn btn-default-green">Save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="resumeAdd">
+      <div class="modal-dialog modal-dialog-centered new-modal-lg">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Add resume</div>
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt=" modal close" />
+               </button>
+            </div>
+            <div class="upload-doc-box position-relative">
+               <img src="include/images/document-blue-64x64.svg" alt="">
+               <h6>You may attach files under the size of 25 MB</h6>
+               <input type="file" class="file-d-input">
+            </div>
+            <button type="submit" class="new-dashbord-btn btn-default-green">Choose file</button>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="resumeAdded">
+      <div class="modal-dialog modal-dialog-centered new-modal-lg">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Add resume</div>
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt="modal close" />
+               </button>
+            </div>
+            <div class="uploaded-doc-box">
+               <div class="uploaded-doc-box-img"><img src="include/images/document-blue-96x96.svg" alt=""></div>
+               <h6>Peter_resume.pdf (8MB)</h6>
+            </div>
+            <button type="submit" class="new-dashbord-btn btn-default-green">Upload</button>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade right font-family-plus-jakarta-sans new-dashboard-right" id="addproudMoment">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="right-modal-head">
+               <button type="button" class="nd-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/nd-close-big.svg" alt=" modal close" />
+               </button>
+               <div class="nd-title">Add proud moment </div>
+               <div class="right-modal-subtitle">Share your proud moments on skilbi</div>
+            </div>
+            <div class="right-modal-body flex-grow-1 add-custom-scroll">
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem1" class="nd-form-label d-flex align-items-center">Thumbnail </label>
+                  <div class="thumbnail-image">
+                     <img src="include/images/thumbnail-1.jpg" alt="">
+                     <button type="button" class="thumbnail-image-change">Change</button>
+                  </div>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem2" class="nd-form-label d-flex align-items-center">Title</label>
+                  <select name="" id="modalFormGroupItem2" class="nd-form-control">
+                     <option value="option1"> </option>
+                     <option value="option2">Completed my degree</option>
+                     <option value="option3">Completed my degree</option>
+                     <option value="option4">Completed my degree</option>
+                  </select>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem3" class="nd-form-label d-flex align-items-center">Year</label>
+                  <select name="" id="modalFormGroupItem3" class="nd-form-control">
+                     <option value="option1"> </option>
+                     <option value="option2">2001</option>
+                     <option value="option3">2002</option>
+                     <option value="option4">2003</option>
+                  </select>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem4" class="nd-form-label d-flex align-items-center">Add link
+                     (optional)</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem4" />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem5" class="nd-form-label d-flex align-items-center">Description</label>
+                  <textarea name="" id="" class="nd-form-control"></textarea>
+               </div>
+            </div>
+            <div class="right-modal-footer">
+               <div class="w-100 d-flex flex-wrap">
+                  <button type="button" class="new-dashbord-btn btn-default-outline">Discard</button>
+                  <button type="submit" class="new-dashbord-btn btn-default-green">Save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade right font-family-plus-jakarta-sans new-dashboard-right" id="addThumbnailsModal">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="right-modal-head">
+               <button type="button" class="nd-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/nd-close-big.svg" alt=" modal close" />
+               </button>
+               <div class="modal-btn d-flex justify-content-between">
+                  <div class="nd-title">Thumbnails </div>
+                  <button type="button" class="upload-button rounded-pill d-flex align-items-center">Upload <img
+                        src="include/images/blue-plus-icon.svg" alt=""></button>
+               </div>
+            </div>
+            <div class="right-modal-body flex-grow-1 add-custom-scroll">
+               <div class="w-100 overflow-hidden">
+                  <ul class="thumbnails-list d-flex flex-wrap">
+                     <li class="thumbnails-item">
+                        <div class="thumbnails-box w-100 h-100 d-flex flex-column overflow-hidden">
+                           <div class="form-check">
+                              <input class="form-check-input" type="radio" name="thumbnails" id="thumbnails-1"
+                                 value="option1">
+                              <label class="thumbnails-form-check-label" for="thumbnails-1">
+                                 <div class="thumbnails-image">
+                                    <img src="include/images/thumbnails-image-1.jpg" alt="">
+                                 </div>
+                                 <div class="thumbnails-box-btn">
+                                    <a href="#" class="selected-btn">Selected</a>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                     </li>
+                     <li class="thumbnails-item">
+                        <div class="thumbnails-box w-100 h-100 d-flex flex-column overflow-hidden">
+                           <div class="form-check">
+                              <input class="form-check-input" type="radio" name="thumbnails" id="thumbnails-2"
+                                 value="option1">
+                              <label class="thumbnails-form-check-label" for="thumbnails-2">
+                                 <div class="thumbnails-image">
+                                    <img src="include/images/thumbnails-image-2.jpg" alt="">
+                                 </div>
+                                 <div class="thumbnails-box-btn">
+                                    <a href="#" class="selected-btn">Selected</a>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                     </li>
+                     <li class="thumbnails-item">
+                        <div class="thumbnails-box w-100 h-100 d-flex flex-column overflow-hidden">
+                           <div class="form-check">
+                              <input class="form-check-input" type="radio" name="thumbnails" id="thumbnails-3"
+                                 value="option1">
+                              <label class="thumbnails-form-check-label" for="thumbnails-" 3>
+                                 <div class="thumbnails-image">
+                                    <img src="include/images/thumbnails-image-3.jpg" alt="">
+                                 </div>
+                                 <div class="thumbnails-box-btn">
+                                    <a href="#" class="selected-btn">Selected</a>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                     </li>
+                     <li class="thumbnails-item">
+                        <div class="thumbnails-box w-100 h-100 d-flex flex-column overflow-hidden">
+                           <div class="form-check">
+                              <input class="form-check-input" type="radio" name="thumbnails" id="thumbnails-4"
+                                 value="option1">
+                              <label class="thumbnails-form-check-label" for="thumbnails-4">
+                                 <div class="thumbnails-image">
+                                    <img src="include/images/thumbnails-image-4.jpg" alt="">
+                                 </div>
+                                 <div class="thumbnails-box-btn">
+                                    <a href="#" class="selected-btn">Selected</a>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                     </li>
+                     <li class="thumbnails-item">
+                        <div class="thumbnails-box w-100 h-100 d-flex flex-column overflow-hidden">
+                           <div class="form-check">
+                              <input class="form-check-input" type="radio" name="thumbnails" id="thumbnails-5"
+                                 value="option1">
+                              <label class="thumbnails-form-check-label" for="thumbnails-5">
+                                 <div class="thumbnails-image">
+                                    <img src="include/images/thumbnails-image-5.jpg" alt="">
+                                 </div>
+                                 <div class="thumbnails-box-btn">
+                                    <a href="#" class="selected-btn">Selected</a>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                     </li>
+                     <li class="thumbnails-item">
+                        <div class="thumbnails-box w-100 h-100 d-flex flex-column overflow-hidden">
+                           <div class="form-check">
+                              <input class="form-check-input" type="radio" name="thumbnails" id="thumbnails-6"
+                                 value="option1">
+                              <label class="thumbnails-form-check-label" for="thumbnails-6">
+                                 <div class="thumbnails-image">
+                                    <img src="include/images/thumbnails-image-6.jpg" alt="">
+                                 </div>
+                                 <div class="thumbnails-box-btn">
+                                    <a href="#" class="selected-btn">Selected</a>
+                                 </div>
+                              </label>
+                           </div>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="addProudMoments2">
+      <div class="modal-dialog modal-dialog-centered new-modal-sm">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Proud moments <span class="d-block font-weight-normal">Sample of proud
+                     moments</span></div>
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt=" modal close" />
+               </button>
+            </div>
+            <div class="proud-moment-box position-relative">
+               <div class="proud-moment-image">
+                  <img src="include/images/pr-m-img-01.jpg" alt="">
+               </div>
+               <div class="proud-moment-content">
+                  <h5>July 2016</h5>
+                  <h4>Backpacked the John Muir Trail</h4>
+                  <p>Hiked 240 miles in 3 weeks starting atYosemite and finishing at the top of Mt.Whitney. Hiked 240
+                     miles in 3 weeks starting atYosemite and finishing at the top of Mt.Whitney.</p>
+               </div>
+               <div class="proud-moment-link">
+                  <h6>Link</h6>
+                  <div class="pml-box">https//facebook.backpacking_post.com</div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="addProudMoments3">
+      <div class="modal-dialog modal-dialog-centered new-modal-sm">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Proud moments</div>
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt=" modal close" />
+               </button>
+            </div>
+            <div class="proud-moment-box position-relative">
+               <div class="proud-moment-image">
+                  <img src="include/images/pr-m-img-01.jpg" alt="">
+               </div>
+               <div class="proud-moment-content">
+                  <h5>July 2016</h5>
+                  <h4>Backpacked the John Muir Trail</h4>
+                  <p>Hiked 240 miles in 3 weeks starting atYosemite and finishing at the top of Mt.Whitney. Hiked 240
+                     miles in 3 weeks starting atYosemite and finishing at the top of Mt.Whitney.</p>
+               </div>
+               <div class="proud-moment-link">
+                  <h6>Link</h6>
+                  <div class="pml-box">https//facebook.backpacking_post.com</div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade right font-family-plus-jakarta-sans new-dashboard-right" id="addEducation">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="right-modal-head">
+               <button type="button" class="nd-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/nd-close-big.svg" alt=" modal close" />
+               </button>
+               <div class="nd-title"> Add Education</div>
+            </div>
+            <div class="right-modal-body flex-grow-1 add-custom-scroll">
+               <div class="nd-form-group">
+                  <label for="modalFormUniversity" class="nd-form-label d-flex align-items-center">School /
+                     Institute</label>
+                  <select name="" id="modalFormUniversity" class="nd-form-control">
+                     <option value="option1">Ex: Boston University</option>
+                     <option value="option2">Ex: Boston University</option>
+                     <option value="option3">Ex: Boston University</option>
+                     <option value="option4">Ex: Boston University</option>
+                  </select>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormBachelor"
+                     class="nd-form-label d-flex align-items-center">College/Department</label>
+                  <select name="" id="modalFormBachelor" class="nd-form-control">
+                     <option value="option1">Ex: Bachelor’s</option>
+                     <option value="option2">Ex: Bachelor’s</option>
+                     <option value="option3">Ex: Bachelor’s</option>
+                     <option value="option4">Ex: Bachelor’s</option>
+                  </select>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormDegree" class="nd-form-label d-flex align-items-center">Degree</label>
+                  <select name="" id="modalFormDegree" class="nd-form-control">
+                     <option value="option1">Ex: Bachelor’s</option>
+                     <option value="option2">Ex: Bachelor’s</option>
+                     <option value="option3">Ex: Bachelor’s</option>
+                     <option value="option4">Ex: Bachelor’s</option>
+                  </select>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormStudy" class="nd-form-label d-flex align-items-center">Field of study</label>
+                  <select name="" id="modalFormStudy" class="nd-form-control">
+                     <option value="option1">Ex: Business</option>
+                     <option value="option2">Ex: Business</option>
+                     <option value="option3">Ex: Business</option>
+                     <option value="option4">Ex: Business</option>
+                  </select>
+               </div>
+               <div class="nd-form-group-row d-flex">
+                  <div class="nd-form-group w-50">
+                     <label for="modalFormStartDate" class="nd-form-label d-flex align-items-center">Start date</label>
+                     <select name="" id="modalFormStartDate" class="nd-form-control">
+                        <option value="option1"> </option>
+                        <option value="option2">1</option>
+                        <option value="option3">2</option>
+                        <option value="option4">3</option>
+                     </select>
+                  </div>
+                  <div class="nd-form-group w-50">
+                     <label for="modalFormEndDate" class="nd-form-label d-flex align-items-center">End date</label>
+                     <select name="" id="modalFormEndDate" class="nd-form-control">
+                        <option value="option1"> </option>
+                        <option value="option2">1</option>
+                        <option value="option3">2</option>
+                        <option value="option4">3</option>
+                     </select>
+                  </div>
+               </div>
+               <div class="nd-form-group">
+                  <div class="fieldset-check-item">
+                     <div class="form-check nd-tick-checkbox">
+                        <input class="form-check-input" type="checkbox" value="" id="rememberMe">
+                        <label class="form-check-label m-0" for="rememberMe">I still school here</label>
+                     </div>
+                  </div>
+               </div>  
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem7" class="nd-form-label d-flex align-items-center">Grade</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem7" />
+               </div>               
+               <div class="nd-form-group">
+                  <label for="modalFormGroupActivities" class="nd-form-label d-flex align-items-center">Activities & Societies</label>
+                  <textarea name="" id="modalFormGroupActivities" class="nd-form-control"></textarea>
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGrouptextarea" class="nd-form-label d-flex align-items-center">Description</label>
+                  <textarea name="modalFormGrouptextarea" id="" class="nd-form-control"></textarea>
+               </div>
+               
+            </div>
+            <div class="right-modal-footer">
+               <div class="w-100 d-flex flex-wrap">
+                  <button type="button" class="new-dashbord-btn btn-default-outline">Discard</button>
+                  <button type="submit" class="new-dashbord-btn btn-default-green">Save</button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade right font-family-plus-jakarta-sans new-dashboard-right" id="addExperience">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="right-modal-head">
+               <button type="button" class="nd-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/nd-close-big.svg" alt=" modal close" />
+               </button>
+               <div class="nd-title">Add experience</div>
+            </div>
+            <div class="right-modal-body flex-grow-1 add-custom-scroll">               
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem1" class="nd-form-label d-flex align-items-center">Title</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem1" placeholder="" />
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem2" class="nd-form-label d-flex align-items-center">Industry</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem2" placeholder="Ex: Fintech, ecommerce" />
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem3" class="nd-form-label d-flex align-items-center">Company name</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem3" placeholder="Ex: Nike, Airbnb" />
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem4"
+                     class="nd-form-label d-flex align-items-center">Employment type</label>
+                  <select name="" id="modalFormGroupItem4" class="nd-form-control">
+                     <option value="option1"> </option>
+                     <option value="option2">1</option>
+                     <option value="option3">2</option>
+                     <option value="option4">3</option>
+                  </select>
+               </div>
+               <div class="nd-form-group-row d-flex">
+                  <div class="nd-form-group w-50">
+                     <label for="modalFormStartDate" class="nd-form-label d-flex align-items-center">Start date</label>
+                     <select name="" id="modalFormStartDate" class="nd-form-control">
+                        <option value="option1"> </option>
+                        <option value="option2">1</option>
+                        <option value="option3">2</option>
+                        <option value="option4">3</option>
+                     </select>
+                  </div>
+                  <div class="nd-form-group w-50">
+                     <label for="modalFormEndDate" class="nd-form-label d-flex align-items-center">End date</label>
+                     <select name="" id="modalFormEndDate" class="nd-form-control">
+                        <option value="option1"> </option>
+                        <option value="option2">1</option>
+                        <option value="option3">2</option>
+                        <option value="option4">3</option>
+                     </select>
+                  </div>
+               </div>
+               <div class="nd-form-group">
+                  <div class="fieldset-check-item">
+                     <div class="form-check nd-tick-checkbox">
+                        <input class="form-check-input" type="checkbox" value="" id="rememberMe">
+                        <label class="form-check-label m-0" for="rememberMe">I still work here</label>
+                     </div>
+                  </div>
+               </div>  
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem7" class="nd-form-label d-flex align-items-center">Work Sample</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem7" placeholder="" />
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem8" class="nd-form-label d-flex align-items-center">Work Sample 2</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem8" placeholder="" />
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem4"
+                     class="nd-form-label d-flex align-items-center">Country</label>
+                  <select name="" id="modalFormGroupItem4" class="nd-form-control">
+                     <option value="option1"> </option>
+                     <option value="option2">1</option>
+                     <option value="option3">2</option>
+                     <option value="option4">3</option>
+                  </select>
+               </div>
+               <div class="nd-form-group-row d-flex">
+                  <div class="nd-form-group w-50">
+                     <label for="modalFormState" class="nd-form-label d-flex align-items-center">State</label>
+                     <select name="" id="modalFormState" class="nd-form-control">
+                        <option value="option1"> </option>
+                        <option value="option2">1</option>
+                        <option value="option3">2</option>
+                        <option value="option4">3</option>
+                     </select>
+                  </div>
+                  <div class="nd-form-group w-50">
+                     <label for="modalFormCity" class="nd-form-label d-flex align-items-center">City</label>
+                     <select name="" id="modalFormCity" class="nd-form-control">
+                        <option value="option1"> </option>
+                        <option value="option2">1</option>
+                        <option value="option3">2</option>
+                        <option value="option4">3</option>
+                     </select>
+                  </div>
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGrouptextarea" class="nd-form-label d-flex align-items-center">Description</label>
+                  <textarea name="modalFormGrouptextarea" id="" class="nd-form-control"></textarea>
+               </div>               
+            </div>
+            <div class="right-modal-footer">
+               <div class="w-100 d-flex flex-wrap">
+                  <button type="button" class="new-dashbord-btn btn-default-outline">Discard</button>
+                  <button type="submit" class="new-dashbord-btn btn-default-green">Add experience</button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+   
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade right font-family-plus-jakarta-sans new-dashboard-right" id="addCertificate">
+      <div class="modal-dialog modal-dialog-centered">
+         <div class="modal-content">
+            <div class="right-modal-head">
+               <button type="button" class="nd-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/nd-close-big.svg" alt=" modal close" />
+               </button>
+               <div class="nd-title">Add Certificate</div>
+            </div>
+            <div class="right-modal-body flex-grow-1 add-custom-scroll">  
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem1" class="nd-form-label d-flex align-items-center">Type</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem1" placeholder="" />
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem2" class="nd-form-label d-flex align-items-center">Title</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem2" placeholder=" " />
+               </div> 
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem3" class="nd-form-label d-flex align-items-center">Issued by</label>
+                  <input type="text" class="nd-form-control" id="modalFormGroupItem3" placeholder=" " />
+               </div>
+               <div class="nd-form-group">
+                  <label for="modalFormGroupItem4"
+                     class="nd-form-label d-flex align-items-center">Issue date</label>
+                  <select name="" id="modalFormGroupItem4" class="nd-form-control">
+                     <option value="option1"> </option>
+                     <option value="option2">1</option>
+                     <option value="option3">2</option>
+                     <option value="option4">3</option>
+                  </select>
+               </div>
+               
+            </div>
+            <div class="right-modal-footer">
+               <div class="w-100 d-flex flex-wrap">
+                  <button type="button" class="new-dashbord-btn btn-default-outline">Discard</button>
+                  <button type="submit" class="new-dashbord-btn btn-default-green">Add experience</button>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+  
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="selectSkill">
+      <div class="modal-dialog modal-dialog-centered new-modal-sm">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Skills<span class="d-block font-weight-normal">description text</span></div>
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt=" modal close" />
+               </button>
+            </div> 
+            <div class="nd-skill-select">
+               <h6>What would you like to help a student with?</h6>               
+            <ul class="page-checkbox-group-list d-flex flex-wrap">
+               <li>
+                  <div class="position-relative">
+                     <input class="form-check-input" type="checkbox" id="modalCheckOne" value="modalCheck1">
+                     <label class="form-label rounded-pill mb-0" for="modalCheckOne">Prototyping</label>
+                  </div>
+               </li>
+               <li>
+                   <div class="position-relative">
+                      <input class="form-check-input" type="checkbox" id="modalChecktTwo" value="modalCheck1">
+                      <label class="form-label rounded-pill mb-0" for="modalChecktTwo">Figma</label>
+                   </div>
+                </li> 
+                <li>
+                   <div class="position-relative">
+                      <input class="form-check-input" type="checkbox" id="modalCheck3" value="modalCheck1">
+                      <label class="form-label rounded-pill mb-0" for="modalCheck3">HTML</label>
+                   </div>
+                </li>
+                <li>
+                    <div class="position-relative">
+                       <input class="form-check-input" type="checkbox" id="modalCheckt4" value="modalCheck1">
+                       <label class="form-label rounded-pill mb-0" for="modalCheckt4">CSS</label>
+                    </div>
+                 </li> 
+                 <li>
+                    <div class="position-relative">
+                       <input class="form-check-input" type="checkbox" id="modalCheck5" value="modalCheck1">
+                       <label class="form-label rounded-pill mb-0" for="modalCheck5">Framer</label>
+                    </div>
+                 </li> 
+                 
+               <li>
+                  <div class="position-relative">
+                     <input class="form-check-input" type="checkbox" id="modalCheck6" value="modalCheck1">
+                     <label class="form-label rounded-pill mb-0" for="modalCheck6">Prototyping</label>
+                  </div>
+               </li>
+               <li>
+                   <div class="position-relative">
+                      <input class="form-check-input" type="checkbox" id="modalCheckt7" value="modalCheck1">
+                      <label class="form-label rounded-pill mb-0" for="modalCheckt7">Figma</label>
+                   </div>
+                </li> 
+                <li>
+                   <div class="position-relative">
+                      <input class="form-check-input" type="checkbox" id="modalCheck8" value="modalCheck1">
+                      <label class="form-label rounded-pill mb-0" for="modalCheck8">HTML</label>
+                   </div>
+                </li>
+                <li>
+                    <div class="position-relative">
+                       <input class="form-check-input" type="checkbox" id="modalCheckt9" value="modalCheck1">
+                       <label class="form-label rounded-pill mb-0" for="modalCheckt9">CSS</label>
+                    </div>
+                 </li> 
+                 <li>
+                    <div class="position-relative">
+                       <input class="form-check-input" type="checkbox" id="modalCheck10" value="modalCheck1">
+                       <label class="form-label rounded-pill mb-0" for="modalCheck10">Framer</label>
+                    </div>
+                 </li>
+           </ul> 
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+
+   <!-- ===================================  MODAL START HERE ========================= -->
+   <div class="modal fade custom-dashboard-modal font-family-plus-jakarta-sans" id="seeBio">
+      <div class="modal-dialog modal-dialog-centered new-modal-sm">
+         <div class="modal-content">
+            <div class="modal-content-head position-relative">
+               <div class="nd-title">Bio</div> 
+               <button type="button" class="new-modal-close-button" data-dismiss="modal" aria-label="Close">
+                  <img src="include/images/close-24x24.svg" alt=" modal close" />
+               </button>
+            </div>
+            <div class="modal-text-content">
+               <p>“I am a self-motivated, hard-working undergraduate student in Business management interested in particular in the HR
+                  department. Looking forward to starting my MIB in September 2022. My short future career goals are to gain experience
+                  in a big corporation, possibly in the US. My future goals are to open my personal consulting. My short future career
+                  goals are to gain experience in a big corporation, possibly in the US. My future goals are to open my personal
+                  consulting.”</p>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- ===================================  MODAL END HERE ========================= -->
+ 
+
+
+
+
+
+   <div class="sidebar-overlay"></div>
+   <script src="include/js/jquery-2.2.2.min.js"></script>
+   <script src="include/js/bootstrap.min.js"></script>
+   <script src="include/js/main.js"></script>
+   <script src="include/js/custom.js"></script>
+</body>
+
+</html>

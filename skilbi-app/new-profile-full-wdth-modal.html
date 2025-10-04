@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:ital,wght@0,400;0,500;0,700;1,300&display=swap" rel="stylesheet" />
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>
+   </head>
+   <body>
+   
+      <div class="outer-container">
+      <div class="content-container">
+         <div class="container-fluid">
+            <div class="row">
+               <div class="col-md-12">
+                  <a href="#!" class="btn btn-blue" data-toggle="modal" data-target="#pastMentorshipModal">Past Mentorships</a>
+                  <a href="#!" class="btn btn-blue" data-toggle="modal" data-target="#pastMentorshipModalNext">Past Mentorships-1</a>
+                  <a href="#!" class="btn btn-blue" data-toggle="modal" data-target="#pastMentorshipModal3">Past Mentorships-2</a>
+                  <a href="#!" class="btn btn-blue" data-toggle="modal" data-target="#activeMentorshipModal">Active Mentorships</a>
+                  <a href="#!" class="btn btn-blue" data-toggle="modal" data-target="#projectModal">Projects</a>
+                  <a href="#!" class="btn btn-blue" data-toggle="modal" data-target="#eventsModal">Events</a>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================================= past mentorship modal start ====================================  -->
+      <div class="modal fade full-screen-modal bg-white" id="pastMentorshipModal" tabindex="-1" aria-hidden="true" >
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg class="close-modal-btn" data-dismiss="modal"  width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+               </div>
+               <div class="container-fluid h-100">
+                  <div class="row h-100">
+                     <div class="col-md-12 h-100">
+                        <div class="full-screen-content-box d-flex flex-wrap h-100">
+                           <div class="fscb-left">
+                              <div class="fs-member-deatils-row d-flex flex-wrap  align-items-center">
+                                 <div class="fs-member-detail-column d-flex  flex-wrap align-items-center">
+                                    <div class="fs-member-img">
+                                       <img src="include/images/231.jpg" alt="" />
+                                    </div>
+                                    <div class="fs-member-text">
+                                       <h5>Erin Lipshutz</h5>
+                                       <p><span>Chicago</span>, <span>U.S</span>.</p>
+                                    </div>
+                                 </div>
+                                 <div class="fs-member-rating-column d-flex align-items-center ml-auto">
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                    <a href="#!" class="btn-yellow-text">view details</a>
+                                 </div>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M10.9863 11.5038L20.9901 1.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M14.5227 7.96729C13.7348 7.17977 12.7064 6.67792 11.6008 6.54137C10.4951 6.40482 9.37555 6.64138 8.41966 7.21352C7.46377 7.78567 6.72631 8.66063 6.32428 9.69959C5.92225 10.7386 5.87867 11.882 6.20045 12.9486C6.52224 14.0151 7.19097 14.9437 8.10054 15.5869C9.0101 16.2301 10.1084 16.5512 11.2212 16.4992C12.3341 16.4472 13.3976 16.0251 14.2433 15.2998C15.0889 14.5746 15.6681 13.5877 15.889 12.4958M18.0596 4.43041C16.3149 2.68837 13.9881 1.6525 11.5261 1.52186C9.06405 1.39123 6.64061 2.17504 4.7214 3.72268C2.8022 5.27032 1.52262 7.47261 1.12855 9.90638C0.734473 12.3402 1.2537 14.8337 2.58646 16.9079C3.91922 18.9821 5.97149 20.4906 8.34892 21.1436C10.7263 21.7965 13.2612 21.5479 15.4665 20.4454C17.6717 19.3429 19.3917 17.4644 20.296 15.1707C21.2003 12.8771 21.2251 10.3302 20.3657 8.01938" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>SMART Goal</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M16 4H18C18.5304 4 19.0391 4.21071 19.4142 4.58579C19.7893 4.96086 20 5.46957 20 6V20C20 20.5304 19.7893 21.0391 19.4142 21.4142C19.0391 21.7893 18.5304 22 18 22H6C5.46957 22 4.96086 21.7893 4.58579 21.4142C4.21071 21.0391 4 20.5304 4 20V6C4 5.46957 4.21071 4.96086 4.58579 4.58579C4.96086 4.21071 5.46957 4 6 4H8" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M15 2H9C8.44772 2 8 2.44772 8 3V5C8 5.55228 8.44772 6 9 6H15C15.5523 6 16 5.55228 16 5V3C16 2.44772 15.5523 2 15 2Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Tasks</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <ul class="new-task-list">
+                                    <li class="new-task-item">
+                                       <div class="new-task-box blue-bg border-radius text-white text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                    <li class="new-task-item">
+                                       <div class="new-task-box grey-bg border-radius text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M6.62743 14.0205C6.41418 14.0591 6.21741 14.1608 6.06248 14.3123L6.02304 14.3518C5.90094 14.474 5.75594 14.571 5.59634 14.6372C5.43673 14.7033 5.26565 14.7374 5.09288 14.7374C4.9201 14.7374 4.74902 14.7033 4.58942 14.6372C4.42981 14.571 4.28482 14.474 4.16271 14.3518C4.04048 14.2297 3.9435 14.0847 3.87734 13.9251C3.81118 13.7655 3.77712 13.5944 3.77712 13.4216C3.77712 13.2489 3.81118 13.0778 3.87734 12.9182C3.9435 12.7586 4.04048 12.6136 4.16271 12.4915L4.20216 12.452C4.3537 12.2971 4.45536 12.1003 4.49403 11.8871C4.53269 11.6738 4.50659 11.4539 4.41908 11.2556C4.33575 11.0612 4.19739 10.8954 4.02103 10.7786C3.84467 10.6618 3.638 10.5991 3.42647 10.5983H3.31472C2.96603 10.5983 2.63163 10.4597 2.38507 10.2132C2.13851 9.96663 2 9.63223 2 9.28355C2 8.93486 2.13851 8.60046 2.38507 8.3539C2.63163 8.10734 2.96603 7.96883 3.31472 7.96883H3.37388C3.59146 7.96374 3.80248 7.89331 3.97951 7.7667C4.15653 7.64008 4.29137 7.46314 4.36649 7.25888C4.454 7.06061 4.4801 6.84067 4.44144 6.62743C4.40277 6.41418 4.30111 6.21741 4.14957 6.06248L4.11012 6.02304C3.98789 5.90094 3.89091 5.75594 3.82475 5.59634C3.75859 5.43673 3.72453 5.26565 3.72453 5.09288C3.72453 4.9201 3.75859 4.74902 3.82475 4.58942C3.89091 4.42981 3.98789 4.28482 4.11012 4.16271C4.23223 4.04048 4.37723 3.9435 4.53683 3.87734C4.69643 3.81118 4.86751 3.77712 5.04029 3.77712C5.21306 3.77712 5.38414 3.81118 5.54375 3.87734C5.70335 3.9435 5.84835 4.04048 5.97045 4.16271L6.00989 4.20216C6.16482 4.3537 6.36159 4.45536 6.57484 4.49403C6.78808 4.53269 7.00802 4.50659 7.20629 4.41908H7.25888C7.4533 4.33575 7.61912 4.19739 7.73592 4.02103C7.85272 3.84467 7.91539 3.638 7.91624 3.42647V3.31472C7.91624 2.96603 8.05475 2.63163 8.30131 2.38507C8.54787 2.13851 8.88227 2 9.23096 2C9.57964 2 9.91405 2.13851 10.1606 2.38507C10.4072 2.63163 10.5457 2.96603 10.5457 3.31472V3.37388C10.5465 3.58541 10.6092 3.79208 10.726 3.96844C10.8428 4.1448 11.0086 4.28317 11.203 4.36649C11.4013 4.454 11.6212 4.4801 11.8345 4.44144C12.0477 4.40277 12.2445 4.30111 12.3994 4.14957L12.4389 4.11012C12.561 3.98789 12.706 3.89091 12.8656 3.82475C13.0252 3.75859 13.1963 3.72453 13.369 3.72453C13.5418 3.72453 13.7129 3.75859 13.8725 3.82475C14.0321 3.89091 14.1771 3.98789 14.2992 4.11012C14.4214 4.23223 14.5184 4.37723 14.5846 4.53683C14.6507 4.69643 14.6848 4.86751 14.6848 5.04029C14.6848 5.21306 14.6507 5.38414 14.5846 5.54375C14.5184 5.70335 14.4214 5.84835 14.2992 5.97045L14.2598 6.00989C14.1082 6.16482 14.0066 6.36159 13.9679 6.57484" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M7.95412 10.7339C7.52869 10.3722 7.25879 9.83305 7.25879 9.23087C7.25879 8.14172 8.14172 7.25879 9.23087 7.25879C9.8014 7.25879 10.3153 7.50106 10.6754 7.88834" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M20.0954 17.203C20.0079 17.4013 19.9818 17.6212 20.0205 17.8345C20.0591 18.0477 20.1608 18.2445 20.3123 18.3994L20.3518 18.4389C20.474 18.561 20.571 18.706 20.6372 18.8656C20.7033 19.0252 20.7374 19.1963 20.7374 19.369C20.7374 19.5418 20.7033 19.7129 20.6372 19.8725C20.571 20.0321 20.474 20.1771 20.3518 20.2992C20.2297 20.4214 20.0847 20.5184 19.9251 20.5846C19.7655 20.6507 19.5944 20.6848 19.4216 20.6848C19.2489 20.6848 19.0778 20.6507 18.9182 20.5846C18.7586 20.5184 18.6136 20.4214 18.4915 20.2992L18.452 20.2598C18.2971 20.1082 18.1003 20.0066 17.8871 19.9679C17.6738 19.9292 17.4539 19.9553 17.2556 20.0428C17.0612 20.1262 16.8954 20.2645 16.7786 20.4409C16.6618 20.6172 16.5991 20.8239 16.5983 21.0354V21.1472C16.5983 21.4959 16.4598 21.8303 16.2132 22.0768C15.9666 22.3234 15.6322 22.4619 15.2835 22.4619C14.9349 22.4619 14.6005 22.3234 14.3539 22.0768C14.1073 21.8303 13.9688 21.4959 13.9688 21.1472V21.088C13.9637 20.8704 13.8933 20.6594 13.7667 20.4824C13.6401 20.3054 13.4631 20.1705 13.2589 20.0954C13.0606 20.0079 12.8407 19.9818 12.6274 20.0205C12.4142 20.0591 12.2174 20.1608 12.0625 20.3123L12.023 20.3518C11.9009 20.474 11.7559 20.571 11.5963 20.6372C11.4367 20.7033 11.2657 20.7374 11.0929 20.7374C10.9201 20.7374 10.749 20.7033 10.5894 20.6372C10.4298 20.571 10.2848 20.474 10.1627 20.3518C10.0405 20.2297 9.9435 20.0847 9.87734 19.9251C9.81118 19.7655 9.77712 19.5944 9.77712 19.4216C9.77712 19.2489 9.81118 19.0778 9.87734 18.9182C9.9435 18.7586 10.0405 18.6136 10.1627 18.4915L10.2022 18.452C10.3537 18.2971 10.4554 18.1003 10.494 17.8871C10.5327 17.6738 10.5066 17.4539 10.4191 17.2556C10.3358 17.0612 10.1974 16.8954 10.021 16.7786C9.84467 16.6618 9.638 16.5991 9.42647 16.5983H9.31472C8.96603 16.5983 8.63163 16.4598 8.38507 16.2132C8.13851 15.9666 8 15.6322 8 15.2835C8 14.9349 8.13851 14.6005 8.38507 14.3539C8.63163 14.1073 8.96603 13.9688 9.31472 13.9688H9.37388C9.59146 13.9637 9.80248 13.8933 9.97951 13.7667C10.1565 13.6401 10.2914 13.4631 10.3665 13.2589C10.454 13.0606 10.4801 12.8407 10.4414 12.6274C10.4028 12.4142 10.3011 12.2174 10.1496 12.0625L10.1101 12.023C9.98789 11.9009 9.89091 11.7559 9.82475 11.5963C9.75859 11.4367 9.72453 11.2657 9.72453 11.0929C9.72453 10.9201 9.75859 10.749 9.82475 10.5894C9.89091 10.4298 9.98789 10.2848 10.1101 10.1627C10.2322 10.0405 10.3772 9.9435 10.5368 9.87734C10.6964 9.81118 10.8675 9.77712 11.0403 9.77712C11.2131 9.77712 11.3841 9.81118 11.5437 9.87734C11.7034 9.9435 11.8484 10.0405 11.9705 10.1627L12.0099 10.2022C12.1648 10.3537 12.3616 10.4554 12.5748 10.494C12.7881 10.5327 13.008 10.5066 13.2063 10.4191H13.2589C13.4533 10.3358 13.6191 10.1974 13.7359 10.021C13.8527 9.84467 13.9154 9.638 13.9162 9.42647V9.31472C13.9162 8.96603 14.0548 8.63163 14.3013 8.38507C14.5479 8.13851 14.8823 8 15.231 8C15.5796 8 15.914 8.13851 16.1606 8.38507C16.4072 8.63163 16.5457 8.96603 16.5457 9.31472V9.37388C16.5465 9.58541 16.6092 9.79208 16.726 9.96844C16.8428 10.1448 17.0086 10.2832 17.203 10.3665C17.4013 10.454 17.6212 10.4801 17.8345 10.4414C18.0477 10.4028 18.2445 10.3011 18.3994 10.1496L18.4389 10.1101C18.561 9.98789 18.706 9.89091 18.8656 9.82475C19.0252 9.75859 19.1963 9.72453 19.369 9.72453C19.5418 9.72453 19.7129 9.75859 19.8725 9.82475C20.0321 9.89091 20.1771 9.98789 20.2992 10.1101C20.4214 10.2322 20.5184 10.3772 20.5846 10.5368C20.6507 10.6964 20.6848 10.8675 20.6848 11.0403C20.6848 11.2131 20.6507 11.3841 20.5846 11.5437C20.5184 11.7034 20.4214 11.8484 20.2992 11.9705L20.2598 12.0099C20.1082 12.1648 20.0066 12.3616 19.9679 12.5748C19.9292 12.7881 19.9553 13.008 20.0428 13.2063V13.2589C20.1262 13.4533 20.2645 13.6191 20.4409 13.7359C20.6172 13.8527 20.8239 13.9154 21.0354 13.9162H21.1472C21.4959 13.9162 21.8303 14.0548 22.0768 14.3013C22.3234 14.5479 22.4619 14.8823 22.4619 15.231C22.4619 15.5796 22.3234 15.914 22.0768 16.1606C21.8303 16.4072 21.4959 16.5457 21.1472 16.5457H21.088C20.8765 16.5465 20.6698 16.6092 20.4935 16.726C20.3171 16.8428 20.1787 17.0086 20.0954 17.203Z" fill="white" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M15.2309 17.2029C16.32 17.2029 17.2029 16.32 17.2029 15.2309C17.2029 14.1417 16.32 13.2588 15.2309 13.2588C14.1417 13.2588 13.2588 14.1417 13.2588 15.2309C13.2588 16.32 14.1417 17.2029 15.2309 17.2029Z" fill="white" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Skills Gained</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <ul class="new-tag-list d-flex flex-wrap">
+                                    <li>
+                                       <div class="ntl-box">Application Coding</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Agile Software Development</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Multidisciplinary Teamwork</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Leading Cross-Functional Teams</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Application Coding</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Agile Software Development</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Multidisciplinary Teamwork</div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M14.5 2.37622H6.5C5.96957 2.37622 5.46086 2.58693 5.08579 2.96201C4.71071 3.33708 4.5 3.84579 4.5 4.37622V20.3762C4.5 20.9067 4.71071 21.4154 5.08579 21.7904C5.46086 22.1655 5.96957 22.3762 6.5 22.3762H18.5C19.0304 22.3762 19.5391 22.1655 19.9142 21.7904C20.2893 21.4154 20.5 20.9067 20.5 20.3762V8.37622L14.5 2.37622Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M14.5 2.37622V8.37622H20.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M16.5 13.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M16.5 17.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M10.5 9.37622H9.5H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Result</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>
+                              </div>
+                           </div>
+                           <div class="fscb-right">
+                              <div class="text-with-icon-row d-flex flex-wrap align-items-center">
+                                 <div class="twir-icon-box d-flex align-items-center justify-content-center">
+                                    <svg width="18" height="20" viewBox="0 0 18 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M9 1.07484L12.0878 4.24465L12.2354 4.39618L12.4404 4.44824L16.7294 5.53742L15.5282 9.7964L15.4707 10L15.5282 10.2036L16.7294 14.4626L12.4404 15.5518L12.2354 15.6038L12.0878 15.7554L9 18.9252L5.91224 15.7554L5.76463 15.6038L5.5596 15.5518L1.27059 14.4626L2.47184 10.2036L2.52926 10L2.47184 9.7964L1.27059 5.53742L5.5596 4.44824L5.76463 4.39618L5.91224 4.24465L9 1.07484Z" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                 </div>
+                                 <div class="twir-text-box">
+                                    <h3>Milestones</h3>
+                                    <p>Lorem ipsum dolor sit amet</p>
+                                 </div>
+                              </div>
+                              <div class="text-card-row">
+                                 <ul class="text-card-list">
+                                    <li class="tcr-item">
+                                       <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                          <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                          <h5>Lorem ipsum dolor consectetur</h5>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                       </div>
+                                    </li>
+                                    <li class="tcr-item">
+                                       <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                          <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                          <h5>Lorem ipsum dolor consectetur</h5>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                       </div>
+                                    </li>
+                                    <li class="tcr-item">
+                                       <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                          <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                          <h5>Lorem ipsum dolor consectetur</h5>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================================= past mentorship modal end ====================================  -->
+      <!-- ========================================= past mentorship modal start ====================================  -->
+      <div class="modal fade full-screen-modal bg-white" id="pastMentorshipModalNext" tabindex="-1" aria-hidden="true" >
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg class="close-modal-btn" data-dismiss="modal"  width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+               </div>
+               <div class="container-fluid h-100">
+                  <div class="row h-100">
+                     <div class="col-md-12 h-100">
+                        <div class="full-screen-content-box d-flex flex-wrap h-100">
+                           <div class="fscb-left">
+                              <div class="fs-member-deatils-row d-flex flex-wrap  align-items-center">
+                                 <div class="fs-member-detail-column d-flex  flex-wrap align-items-center">
+                                    <div class="fs-member-img">
+                                       <img src="include/images/231.jpg" alt="" />
+                                    </div>
+                                    <div class="fs-member-text">
+                                       <h5>Erin Lipshutz</h5>
+                                       <p><span>Chicago</span>, <span>U.S</span>.</p>
+                                    </div>
+                                 </div>
+                                 <div class="fs-member-rating-column d-flex align-items-center ml-auto">
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                    <a href="#!" class="btn-yellow-text">view details</a>
+                                 </div>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M10.9863 11.5038L20.9901 1.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M14.5227 7.96729C13.7348 7.17977 12.7064 6.67792 11.6008 6.54137C10.4951 6.40482 9.37555 6.64138 8.41966 7.21352C7.46377 7.78567 6.72631 8.66063 6.32428 9.69959C5.92225 10.7386 5.87867 11.882 6.20045 12.9486C6.52224 14.0151 7.19097 14.9437 8.10054 15.5869C9.0101 16.2301 10.1084 16.5512 11.2212 16.4992C12.3341 16.4472 13.3976 16.0251 14.2433 15.2998C15.0889 14.5746 15.6681 13.5877 15.889 12.4958M18.0596 4.43041C16.3149 2.68837 13.9881 1.6525 11.5261 1.52186C9.06405 1.39123 6.64061 2.17504 4.7214 3.72268C2.8022 5.27032 1.52262 7.47261 1.12855 9.90638C0.734473 12.3402 1.2537 14.8337 2.58646 16.9079C3.91922 18.9821 5.97149 20.4906 8.34892 21.1436C10.7263 21.7965 13.2612 21.5479 15.4665 20.4454C17.6717 19.3429 19.3917 17.4644 20.296 15.1707C21.2003 12.8771 21.2251 10.3302 20.3657 8.01938" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>SMART Goal</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M16 4H18C18.5304 4 19.0391 4.21071 19.4142 4.58579C19.7893 4.96086 20 5.46957 20 6V20C20 20.5304 19.7893 21.0391 19.4142 21.4142C19.0391 21.7893 18.5304 22 18 22H6C5.46957 22 4.96086 21.7893 4.58579 21.4142C4.21071 21.0391 4 20.5304 4 20V6C4 5.46957 4.21071 4.96086 4.58579 4.58579C4.96086 4.21071 5.46957 4 6 4H8" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M15 2H9C8.44772 2 8 2.44772 8 3V5C8 5.55228 8.44772 6 9 6H15C15.5523 6 16 5.55228 16 5V3C16 2.44772 15.5523 2 15 2Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Tasks</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <ul class="new-task-list">
+                                    <li class="new-task-item">
+                                       <div class="new-task-box blue-bg border-radius text-white text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                    <li class="new-task-item">
+                                       <div class="new-task-box grey-bg border-radius text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M6.62743 14.0205C6.41418 14.0591 6.21741 14.1608 6.06248 14.3123L6.02304 14.3518C5.90094 14.474 5.75594 14.571 5.59634 14.6372C5.43673 14.7033 5.26565 14.7374 5.09288 14.7374C4.9201 14.7374 4.74902 14.7033 4.58942 14.6372C4.42981 14.571 4.28482 14.474 4.16271 14.3518C4.04048 14.2297 3.9435 14.0847 3.87734 13.9251C3.81118 13.7655 3.77712 13.5944 3.77712 13.4216C3.77712 13.2489 3.81118 13.0778 3.87734 12.9182C3.9435 12.7586 4.04048 12.6136 4.16271 12.4915L4.20216 12.452C4.3537 12.2971 4.45536 12.1003 4.49403 11.8871C4.53269 11.6738 4.50659 11.4539 4.41908 11.2556C4.33575 11.0612 4.19739 10.8954 4.02103 10.7786C3.84467 10.6618 3.638 10.5991 3.42647 10.5983H3.31472C2.96603 10.5983 2.63163 10.4597 2.38507 10.2132C2.13851 9.96663 2 9.63223 2 9.28355C2 8.93486 2.13851 8.60046 2.38507 8.3539C2.63163 8.10734 2.96603 7.96883 3.31472 7.96883H3.37388C3.59146 7.96374 3.80248 7.89331 3.97951 7.7667C4.15653 7.64008 4.29137 7.46314 4.36649 7.25888C4.454 7.06061 4.4801 6.84067 4.44144 6.62743C4.40277 6.41418 4.30111 6.21741 4.14957 6.06248L4.11012 6.02304C3.98789 5.90094 3.89091 5.75594 3.82475 5.59634C3.75859 5.43673 3.72453 5.26565 3.72453 5.09288C3.72453 4.9201 3.75859 4.74902 3.82475 4.58942C3.89091 4.42981 3.98789 4.28482 4.11012 4.16271C4.23223 4.04048 4.37723 3.9435 4.53683 3.87734C4.69643 3.81118 4.86751 3.77712 5.04029 3.77712C5.21306 3.77712 5.38414 3.81118 5.54375 3.87734C5.70335 3.9435 5.84835 4.04048 5.97045 4.16271L6.00989 4.20216C6.16482 4.3537 6.36159 4.45536 6.57484 4.49403C6.78808 4.53269 7.00802 4.50659 7.20629 4.41908H7.25888C7.4533 4.33575 7.61912 4.19739 7.73592 4.02103C7.85272 3.84467 7.91539 3.638 7.91624 3.42647V3.31472C7.91624 2.96603 8.05475 2.63163 8.30131 2.38507C8.54787 2.13851 8.88227 2 9.23096 2C9.57964 2 9.91405 2.13851 10.1606 2.38507C10.4072 2.63163 10.5457 2.96603 10.5457 3.31472V3.37388C10.5465 3.58541 10.6092 3.79208 10.726 3.96844C10.8428 4.1448 11.0086 4.28317 11.203 4.36649C11.4013 4.454 11.6212 4.4801 11.8345 4.44144C12.0477 4.40277 12.2445 4.30111 12.3994 4.14957L12.4389 4.11012C12.561 3.98789 12.706 3.89091 12.8656 3.82475C13.0252 3.75859 13.1963 3.72453 13.369 3.72453C13.5418 3.72453 13.7129 3.75859 13.8725 3.82475C14.0321 3.89091 14.1771 3.98789 14.2992 4.11012C14.4214 4.23223 14.5184 4.37723 14.5846 4.53683C14.6507 4.69643 14.6848 4.86751 14.6848 5.04029C14.6848 5.21306 14.6507 5.38414 14.5846 5.54375C14.5184 5.70335 14.4214 5.84835 14.2992 5.97045L14.2598 6.00989C14.1082 6.16482 14.0066 6.36159 13.9679 6.57484" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M7.95412 10.7339C7.52869 10.3722 7.25879 9.83305 7.25879 9.23087C7.25879 8.14172 8.14172 7.25879 9.23087 7.25879C9.8014 7.25879 10.3153 7.50106 10.6754 7.88834" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M20.0954 17.203C20.0079 17.4013 19.9818 17.6212 20.0205 17.8345C20.0591 18.0477 20.1608 18.2445 20.3123 18.3994L20.3518 18.4389C20.474 18.561 20.571 18.706 20.6372 18.8656C20.7033 19.0252 20.7374 19.1963 20.7374 19.369C20.7374 19.5418 20.7033 19.7129 20.6372 19.8725C20.571 20.0321 20.474 20.1771 20.3518 20.2992C20.2297 20.4214 20.0847 20.5184 19.9251 20.5846C19.7655 20.6507 19.5944 20.6848 19.4216 20.6848C19.2489 20.6848 19.0778 20.6507 18.9182 20.5846C18.7586 20.5184 18.6136 20.4214 18.4915 20.2992L18.452 20.2598C18.2971 20.1082 18.1003 20.0066 17.8871 19.9679C17.6738 19.9292 17.4539 19.9553 17.2556 20.0428C17.0612 20.1262 16.8954 20.2645 16.7786 20.4409C16.6618 20.6172 16.5991 20.8239 16.5983 21.0354V21.1472C16.5983 21.4959 16.4598 21.8303 16.2132 22.0768C15.9666 22.3234 15.6322 22.4619 15.2835 22.4619C14.9349 22.4619 14.6005 22.3234 14.3539 22.0768C14.1073 21.8303 13.9688 21.4959 13.9688 21.1472V21.088C13.9637 20.8704 13.8933 20.6594 13.7667 20.4824C13.6401 20.3054 13.4631 20.1705 13.2589 20.0954C13.0606 20.0079 12.8407 19.9818 12.6274 20.0205C12.4142 20.0591 12.2174 20.1608 12.0625 20.3123L12.023 20.3518C11.9009 20.474 11.7559 20.571 11.5963 20.6372C11.4367 20.7033 11.2657 20.7374 11.0929 20.7374C10.9201 20.7374 10.749 20.7033 10.5894 20.6372C10.4298 20.571 10.2848 20.474 10.1627 20.3518C10.0405 20.2297 9.9435 20.0847 9.87734 19.9251C9.81118 19.7655 9.77712 19.5944 9.77712 19.4216C9.77712 19.2489 9.81118 19.0778 9.87734 18.9182C9.9435 18.7586 10.0405 18.6136 10.1627 18.4915L10.2022 18.452C10.3537 18.2971 10.4554 18.1003 10.494 17.8871C10.5327 17.6738 10.5066 17.4539 10.4191 17.2556C10.3358 17.0612 10.1974 16.8954 10.021 16.7786C9.84467 16.6618 9.638 16.5991 9.42647 16.5983H9.31472C8.96603 16.5983 8.63163 16.4598 8.38507 16.2132C8.13851 15.9666 8 15.6322 8 15.2835C8 14.9349 8.13851 14.6005 8.38507 14.3539C8.63163 14.1073 8.96603 13.9688 9.31472 13.9688H9.37388C9.59146 13.9637 9.80248 13.8933 9.97951 13.7667C10.1565 13.6401 10.2914 13.4631 10.3665 13.2589C10.454 13.0606 10.4801 12.8407 10.4414 12.6274C10.4028 12.4142 10.3011 12.2174 10.1496 12.0625L10.1101 12.023C9.98789 11.9009 9.89091 11.7559 9.82475 11.5963C9.75859 11.4367 9.72453 11.2657 9.72453 11.0929C9.72453 10.9201 9.75859 10.749 9.82475 10.5894C9.89091 10.4298 9.98789 10.2848 10.1101 10.1627C10.2322 10.0405 10.3772 9.9435 10.5368 9.87734C10.6964 9.81118 10.8675 9.77712 11.0403 9.77712C11.2131 9.77712 11.3841 9.81118 11.5437 9.87734C11.7034 9.9435 11.8484 10.0405 11.9705 10.1627L12.0099 10.2022C12.1648 10.3537 12.3616 10.4554 12.5748 10.494C12.7881 10.5327 13.008 10.5066 13.2063 10.4191H13.2589C13.4533 10.3358 13.6191 10.1974 13.7359 10.021C13.8527 9.84467 13.9154 9.638 13.9162 9.42647V9.31472C13.9162 8.96603 14.0548 8.63163 14.3013 8.38507C14.5479 8.13851 14.8823 8 15.231 8C15.5796 8 15.914 8.13851 16.1606 8.38507C16.4072 8.63163 16.5457 8.96603 16.5457 9.31472V9.37388C16.5465 9.58541 16.6092 9.79208 16.726 9.96844C16.8428 10.1448 17.0086 10.2832 17.203 10.3665C17.4013 10.454 17.6212 10.4801 17.8345 10.4414C18.0477 10.4028 18.2445 10.3011 18.3994 10.1496L18.4389 10.1101C18.561 9.98789 18.706 9.89091 18.8656 9.82475C19.0252 9.75859 19.1963 9.72453 19.369 9.72453C19.5418 9.72453 19.7129 9.75859 19.8725 9.82475C20.0321 9.89091 20.1771 9.98789 20.2992 10.1101C20.4214 10.2322 20.5184 10.3772 20.5846 10.5368C20.6507 10.6964 20.6848 10.8675 20.6848 11.0403C20.6848 11.2131 20.6507 11.3841 20.5846 11.5437C20.5184 11.7034 20.4214 11.8484 20.2992 11.9705L20.2598 12.0099C20.1082 12.1648 20.0066 12.3616 19.9679 12.5748C19.9292 12.7881 19.9553 13.008 20.0428 13.2063V13.2589C20.1262 13.4533 20.2645 13.6191 20.4409 13.7359C20.6172 13.8527 20.8239 13.9154 21.0354 13.9162H21.1472C21.4959 13.9162 21.8303 14.0548 22.0768 14.3013C22.3234 14.5479 22.4619 14.8823 22.4619 15.231C22.4619 15.5796 22.3234 15.914 22.0768 16.1606C21.8303 16.4072 21.4959 16.5457 21.1472 16.5457H21.088C20.8765 16.5465 20.6698 16.6092 20.4935 16.726C20.3171 16.8428 20.1787 17.0086 20.0954 17.203Z" fill="white" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M15.2309 17.2029C16.32 17.2029 17.2029 16.32 17.2029 15.2309C17.2029 14.1417 16.32 13.2588 15.2309 13.2588C14.1417 13.2588 13.2588 14.1417 13.2588 15.2309C13.2588 16.32 14.1417 17.2029 15.2309 17.2029Z" fill="white" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Skills Gained</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <ul class="new-tag-list d-flex flex-wrap">
+                                    <li>
+                                       <div class="ntl-box">Application Coding</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Agile Software Development</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Multidisciplinary Teamwork</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Leading Cross-Functional Teams</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Application Coding</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Agile Software Development</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Multidisciplinary Teamwork</div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M14.5 2.37622H6.5C5.96957 2.37622 5.46086 2.58693 5.08579 2.96201C4.71071 3.33708 4.5 3.84579 4.5 4.37622V20.3762C4.5 20.9067 4.71071 21.4154 5.08579 21.7904C5.46086 22.1655 5.96957 22.3762 6.5 22.3762H18.5C19.0304 22.3762 19.5391 22.1655 19.9142 21.7904C20.2893 21.4154 20.5 20.9067 20.5 20.3762V8.37622L14.5 2.37622Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M14.5 2.37622V8.37622H20.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M16.5 13.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M16.5 17.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M10.5 9.37622H9.5H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Result</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>
+                              </div>
+                           </div>
+                           <div class="fscb-right">
+                              <div class="fscb-rating-wrapper  text-size-normal">
+                                 <div class="title-text fw-medium text-opacity-085">Title</div>
+                                 <p class="text-opacity-075">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod lectus vestibulum lor sit amet, consectetur adipiscing .</p>
+                                 <div class="rating-group">
+                                    <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                    <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                    <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                    <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                    <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                    <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                    <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                    <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                    <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                    <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <div class="fscb-group">
+                                    <div class="fscb-label">Communication</div>
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                 </div>
+                                 <div class="fscb-group">
+                                    <div class="fscb-label">Time Management</div>
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                 </div>
+                                 <div class="fscb-group">
+                                    <div class="fscb-label">Leadership</div>
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                 </div>
+                                 <div class="fscb-group">
+                                    <div class="fscb-label">Problem Solving</div>
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                 </div>
+                                 <div class="fscb-group">
+                                    <div class="fscb-label">Team Work</div>
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                 </div>
+                                 <div class="fscb-group">
+                                    <div class="fscb-label">Work Ethic</div>
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                 </div>
+                                 <div class="fscb-group">
+                                    <div class="fscb-label">Critical Thinking</div>
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================================= past mentorship modal end ====================================  -->
+      <!-- ========================================= past mentorship modal start ====================================  -->
+      <div class="modal fade full-screen-modal bg-white" id="pastMentorshipModal3" tabindex="-1" aria-hidden="true" >
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg class="close-modal-btn" data-dismiss="modal"  width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+               </div>
+               <div class="container-fluid h-100">
+                  <div class="row h-100">
+                     <div class="col-md-12 h-100">
+                        <div class="full-screen-content-box d-flex flex-wrap h-100">
+                           <div class="fscb-left">
+                              <div class="fs-member-deatils-row d-flex flex-wrap  align-items-center">
+                                 <div class="fs-member-detail-column d-flex  flex-wrap align-items-center">
+                                    <div class="fs-member-img">
+                                       <img src="include/images/231.jpg" alt="" />
+                                    </div>
+                                    <div class="fs-member-text">
+                                       <h5>Erin Lipshutz</h5>
+                                       <p><span>Chicago</span>, <span>U.S</span>.</p>
+                                    </div>
+                                 </div>
+                                 <div class="fs-member-rating-column d-flex align-items-center ml-auto">
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                    <a href="#!" class="btn-yellow-text">view details</a>
+                                 </div>
+                              </div>
+                              <div class="text-block-card-row  add-blue-border has-border-width-2">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M10.9863 11.5038L20.9901 1.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M14.5227 7.96729C13.7348 7.17977 12.7064 6.67792 11.6008 6.54137C10.4951 6.40482 9.37555 6.64138 8.41966 7.21352C7.46377 7.78567 6.72631 8.66063 6.32428 9.69959C5.92225 10.7386 5.87867 11.882 6.20045 12.9486C6.52224 14.0151 7.19097 14.9437 8.10054 15.5869C9.0101 16.2301 10.1084 16.5512 11.2212 16.4992C12.3341 16.4472 13.3976 16.0251 14.2433 15.2998C15.0889 14.5746 15.6681 13.5877 15.889 12.4958M18.0596 4.43041C16.3149 2.68837 13.9881 1.6525 11.5261 1.52186C9.06405 1.39123 6.64061 2.17504 4.7214 3.72268C2.8022 5.27032 1.52262 7.47261 1.12855 9.90638C0.734473 12.3402 1.2537 14.8337 2.58646 16.9079C3.91922 18.9821 5.97149 20.4906 8.34892 21.1436C10.7263 21.7965 13.2612 21.5479 15.4665 20.4454C17.6717 19.3429 19.3917 17.4644 20.296 15.1707C21.2003 12.8771 21.2251 10.3302 20.3657 8.01938" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>SMART Goal</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M16 4H18C18.5304 4 19.0391 4.21071 19.4142 4.58579C19.7893 4.96086 20 5.46957 20 6V20C20 20.5304 19.7893 21.0391 19.4142 21.4142C19.0391 21.7893 18.5304 22 18 22H6C5.46957 22 4.96086 21.7893 4.58579 21.4142C4.21071 21.0391 4 20.5304 4 20V6C4 5.46957 4.21071 4.96086 4.58579 4.58579C4.96086 4.21071 5.46957 4 6 4H8" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M15 2H9C8.44772 2 8 2.44772 8 3V5C8 5.55228 8.44772 6 9 6H15C15.5523 6 16 5.55228 16 5V3C16 2.44772 15.5523 2 15 2Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Tasks</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <ul class="new-task-list">
+                                    <li class="new-task-item">
+                                       <div class="new-task-box blue-bg border-radius text-white text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                    <li class="new-task-item">
+                                       <div class="new-task-box grey-bg border-radius text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M6.62743 14.0205C6.41418 14.0591 6.21741 14.1608 6.06248 14.3123L6.02304 14.3518C5.90094 14.474 5.75594 14.571 5.59634 14.6372C5.43673 14.7033 5.26565 14.7374 5.09288 14.7374C4.9201 14.7374 4.74902 14.7033 4.58942 14.6372C4.42981 14.571 4.28482 14.474 4.16271 14.3518C4.04048 14.2297 3.9435 14.0847 3.87734 13.9251C3.81118 13.7655 3.77712 13.5944 3.77712 13.4216C3.77712 13.2489 3.81118 13.0778 3.87734 12.9182C3.9435 12.7586 4.04048 12.6136 4.16271 12.4915L4.20216 12.452C4.3537 12.2971 4.45536 12.1003 4.49403 11.8871C4.53269 11.6738 4.50659 11.4539 4.41908 11.2556C4.33575 11.0612 4.19739 10.8954 4.02103 10.7786C3.84467 10.6618 3.638 10.5991 3.42647 10.5983H3.31472C2.96603 10.5983 2.63163 10.4597 2.38507 10.2132C2.13851 9.96663 2 9.63223 2 9.28355C2 8.93486 2.13851 8.60046 2.38507 8.3539C2.63163 8.10734 2.96603 7.96883 3.31472 7.96883H3.37388C3.59146 7.96374 3.80248 7.89331 3.97951 7.7667C4.15653 7.64008 4.29137 7.46314 4.36649 7.25888C4.454 7.06061 4.4801 6.84067 4.44144 6.62743C4.40277 6.41418 4.30111 6.21741 4.14957 6.06248L4.11012 6.02304C3.98789 5.90094 3.89091 5.75594 3.82475 5.59634C3.75859 5.43673 3.72453 5.26565 3.72453 5.09288C3.72453 4.9201 3.75859 4.74902 3.82475 4.58942C3.89091 4.42981 3.98789 4.28482 4.11012 4.16271C4.23223 4.04048 4.37723 3.9435 4.53683 3.87734C4.69643 3.81118 4.86751 3.77712 5.04029 3.77712C5.21306 3.77712 5.38414 3.81118 5.54375 3.87734C5.70335 3.9435 5.84835 4.04048 5.97045 4.16271L6.00989 4.20216C6.16482 4.3537 6.36159 4.45536 6.57484 4.49403C6.78808 4.53269 7.00802 4.50659 7.20629 4.41908H7.25888C7.4533 4.33575 7.61912 4.19739 7.73592 4.02103C7.85272 3.84467 7.91539 3.638 7.91624 3.42647V3.31472C7.91624 2.96603 8.05475 2.63163 8.30131 2.38507C8.54787 2.13851 8.88227 2 9.23096 2C9.57964 2 9.91405 2.13851 10.1606 2.38507C10.4072 2.63163 10.5457 2.96603 10.5457 3.31472V3.37388C10.5465 3.58541 10.6092 3.79208 10.726 3.96844C10.8428 4.1448 11.0086 4.28317 11.203 4.36649C11.4013 4.454 11.6212 4.4801 11.8345 4.44144C12.0477 4.40277 12.2445 4.30111 12.3994 4.14957L12.4389 4.11012C12.561 3.98789 12.706 3.89091 12.8656 3.82475C13.0252 3.75859 13.1963 3.72453 13.369 3.72453C13.5418 3.72453 13.7129 3.75859 13.8725 3.82475C14.0321 3.89091 14.1771 3.98789 14.2992 4.11012C14.4214 4.23223 14.5184 4.37723 14.5846 4.53683C14.6507 4.69643 14.6848 4.86751 14.6848 5.04029C14.6848 5.21306 14.6507 5.38414 14.5846 5.54375C14.5184 5.70335 14.4214 5.84835 14.2992 5.97045L14.2598 6.00989C14.1082 6.16482 14.0066 6.36159 13.9679 6.57484" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M7.95412 10.7339C7.52869 10.3722 7.25879 9.83305 7.25879 9.23087C7.25879 8.14172 8.14172 7.25879 9.23087 7.25879C9.8014 7.25879 10.3153 7.50106 10.6754 7.88834" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M20.0954 17.203C20.0079 17.4013 19.9818 17.6212 20.0205 17.8345C20.0591 18.0477 20.1608 18.2445 20.3123 18.3994L20.3518 18.4389C20.474 18.561 20.571 18.706 20.6372 18.8656C20.7033 19.0252 20.7374 19.1963 20.7374 19.369C20.7374 19.5418 20.7033 19.7129 20.6372 19.8725C20.571 20.0321 20.474 20.1771 20.3518 20.2992C20.2297 20.4214 20.0847 20.5184 19.9251 20.5846C19.7655 20.6507 19.5944 20.6848 19.4216 20.6848C19.2489 20.6848 19.0778 20.6507 18.9182 20.5846C18.7586 20.5184 18.6136 20.4214 18.4915 20.2992L18.452 20.2598C18.2971 20.1082 18.1003 20.0066 17.8871 19.9679C17.6738 19.9292 17.4539 19.9553 17.2556 20.0428C17.0612 20.1262 16.8954 20.2645 16.7786 20.4409C16.6618 20.6172 16.5991 20.8239 16.5983 21.0354V21.1472C16.5983 21.4959 16.4598 21.8303 16.2132 22.0768C15.9666 22.3234 15.6322 22.4619 15.2835 22.4619C14.9349 22.4619 14.6005 22.3234 14.3539 22.0768C14.1073 21.8303 13.9688 21.4959 13.9688 21.1472V21.088C13.9637 20.8704 13.8933 20.6594 13.7667 20.4824C13.6401 20.3054 13.4631 20.1705 13.2589 20.0954C13.0606 20.0079 12.8407 19.9818 12.6274 20.0205C12.4142 20.0591 12.2174 20.1608 12.0625 20.3123L12.023 20.3518C11.9009 20.474 11.7559 20.571 11.5963 20.6372C11.4367 20.7033 11.2657 20.7374 11.0929 20.7374C10.9201 20.7374 10.749 20.7033 10.5894 20.6372C10.4298 20.571 10.2848 20.474 10.1627 20.3518C10.0405 20.2297 9.9435 20.0847 9.87734 19.9251C9.81118 19.7655 9.77712 19.5944 9.77712 19.4216C9.77712 19.2489 9.81118 19.0778 9.87734 18.9182C9.9435 18.7586 10.0405 18.6136 10.1627 18.4915L10.2022 18.452C10.3537 18.2971 10.4554 18.1003 10.494 17.8871C10.5327 17.6738 10.5066 17.4539 10.4191 17.2556C10.3358 17.0612 10.1974 16.8954 10.021 16.7786C9.84467 16.6618 9.638 16.5991 9.42647 16.5983H9.31472C8.96603 16.5983 8.63163 16.4598 8.38507 16.2132C8.13851 15.9666 8 15.6322 8 15.2835C8 14.9349 8.13851 14.6005 8.38507 14.3539C8.63163 14.1073 8.96603 13.9688 9.31472 13.9688H9.37388C9.59146 13.9637 9.80248 13.8933 9.97951 13.7667C10.1565 13.6401 10.2914 13.4631 10.3665 13.2589C10.454 13.0606 10.4801 12.8407 10.4414 12.6274C10.4028 12.4142 10.3011 12.2174 10.1496 12.0625L10.1101 12.023C9.98789 11.9009 9.89091 11.7559 9.82475 11.5963C9.75859 11.4367 9.72453 11.2657 9.72453 11.0929C9.72453 10.9201 9.75859 10.749 9.82475 10.5894C9.89091 10.4298 9.98789 10.2848 10.1101 10.1627C10.2322 10.0405 10.3772 9.9435 10.5368 9.87734C10.6964 9.81118 10.8675 9.77712 11.0403 9.77712C11.2131 9.77712 11.3841 9.81118 11.5437 9.87734C11.7034 9.9435 11.8484 10.0405 11.9705 10.1627L12.0099 10.2022C12.1648 10.3537 12.3616 10.4554 12.5748 10.494C12.7881 10.5327 13.008 10.5066 13.2063 10.4191H13.2589C13.4533 10.3358 13.6191 10.1974 13.7359 10.021C13.8527 9.84467 13.9154 9.638 13.9162 9.42647V9.31472C13.9162 8.96603 14.0548 8.63163 14.3013 8.38507C14.5479 8.13851 14.8823 8 15.231 8C15.5796 8 15.914 8.13851 16.1606 8.38507C16.4072 8.63163 16.5457 8.96603 16.5457 9.31472V9.37388C16.5465 9.58541 16.6092 9.79208 16.726 9.96844C16.8428 10.1448 17.0086 10.2832 17.203 10.3665C17.4013 10.454 17.6212 10.4801 17.8345 10.4414C18.0477 10.4028 18.2445 10.3011 18.3994 10.1496L18.4389 10.1101C18.561 9.98789 18.706 9.89091 18.8656 9.82475C19.0252 9.75859 19.1963 9.72453 19.369 9.72453C19.5418 9.72453 19.7129 9.75859 19.8725 9.82475C20.0321 9.89091 20.1771 9.98789 20.2992 10.1101C20.4214 10.2322 20.5184 10.3772 20.5846 10.5368C20.6507 10.6964 20.6848 10.8675 20.6848 11.0403C20.6848 11.2131 20.6507 11.3841 20.5846 11.5437C20.5184 11.7034 20.4214 11.8484 20.2992 11.9705L20.2598 12.0099C20.1082 12.1648 20.0066 12.3616 19.9679 12.5748C19.9292 12.7881 19.9553 13.008 20.0428 13.2063V13.2589C20.1262 13.4533 20.2645 13.6191 20.4409 13.7359C20.6172 13.8527 20.8239 13.9154 21.0354 13.9162H21.1472C21.4959 13.9162 21.8303 14.0548 22.0768 14.3013C22.3234 14.5479 22.4619 14.8823 22.4619 15.231C22.4619 15.5796 22.3234 15.914 22.0768 16.1606C21.8303 16.4072 21.4959 16.5457 21.1472 16.5457H21.088C20.8765 16.5465 20.6698 16.6092 20.4935 16.726C20.3171 16.8428 20.1787 17.0086 20.0954 17.203Z" fill="white" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M15.2309 17.2029C16.32 17.2029 17.2029 16.32 17.2029 15.2309C17.2029 14.1417 16.32 13.2588 15.2309 13.2588C14.1417 13.2588 13.2588 14.1417 13.2588 15.2309C13.2588 16.32 14.1417 17.2029 15.2309 17.2029Z" fill="white" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Skills Gained</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <ul class="new-tag-list d-flex flex-wrap">
+                                    <li>
+                                       <div class="ntl-box">Application Coding</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Agile Software Development</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Multidisciplinary Teamwork</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Leading Cross-Functional Teams</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Application Coding</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Agile Software Development</div>
+                                    </li>
+                                    <li>
+                                       <div class="ntl-box">Multidisciplinary Teamwork</div>
+                                    </li>
+                                 </ul>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M14.5 2.37622H6.5C5.96957 2.37622 5.46086 2.58693 5.08579 2.96201C4.71071 3.33708 4.5 3.84579 4.5 4.37622V20.3762C4.5 20.9067 4.71071 21.4154 5.08579 21.7904C5.46086 22.1655 5.96957 22.3762 6.5 22.3762H18.5C19.0304 22.3762 19.5391 22.1655 19.9142 21.7904C20.2893 21.4154 20.5 20.9067 20.5 20.3762V8.37622L14.5 2.37622Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M14.5 2.37622V8.37622H20.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M16.5 13.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M16.5 17.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M10.5 9.37622H9.5H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Result</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>
+                              </div>
+                           </div>
+                           <div class="fscb-right">
+                              <div class="fscb-testimonial-wrapper">
+                                 <div class="testimonial-text-block position-relative">
+                                    <div class="testimonial-icon-box"><img src="include/images/testimonial-icon.svg" alt="" /></div>
+                                    <p class="fw-medium text-opacity-085">I want to become more physically fit so I can participate in a triathlon, so I will join a gym and do three workouts per week, increasing to four per week after three months.</p>
+                                 </div>
+                                 <div class="fscb-testimonial-group">
+                                    <h3>Category</h3>
+                                    <p>Health & Fitness</p>
+                                 </div>
+                                 <div class="fscb-testimonial-group">
+                                    <h3>Priority</h3>
+                                    <p>Viverra vestibulum id leo tempor quis lectus velit.</p>
+                                 </div>
+                                 <div class="fscb-testimonial-group">
+                                    <h3>To achieve this goal, I will...</h3>
+                                    <ul class="number-list">
+                                       <li><span>1.</span> Pellentesque accumsan.</li>
+                                       <li><span>2.</span> Vitae vel ridiculus in feugiat.</li>
+                                       <li><span>3.</span> Habitasse ridiculus viverra.</li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================================= past mentorship modal end ====================================  -->
+      <!-- ========================================= Active mentorship modal start ====================================  -->
+      <div class="modal fade full-screen-modal bg-white" id="activeMentorshipModal" tabindex="-1" aria-hidden="true" >
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg class="close-modal-btn" data-dismiss="modal"  width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+               </div>
+               <div class="container-fluid h-100">
+                  <div class="row h-100">
+                     <div class="col-md-12 h-100">
+                        <div class="full-screen-content-box d-flex flex-wrap h-100">
+                           <div class="fscb-left">
+                              <div class="fs-member-deatils-row d-flex flex-wrap  align-items-center">
+                                 <div class="fs-member-detail-column d-flex  flex-wrap align-items-center">
+                                    <div class="fs-member-img">
+                                       <img src="include/images/231.jpg" alt="" />
+                                    </div>
+                                    <div class="fs-member-text">
+                                       <h5>Erin Lipshutz</h5>
+                                       <p><span>Chicago</span>, <span>U.S</span>.</p>
+                                    </div>
+                                 </div>
+                                 <div class="fs-member-rating-column d-flex align-items-center ml-auto">
+                                    <div class="rating-group">
+                                       <label aria-label="1 star" class="rating-label" for="rating-1"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-1" value="1" type="radio">
+                                       <label aria-label="2 stars" class="rating-label" for="rating-2"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-2" value="2" type="radio">
+                                       <label aria-label="3 stars" class="rating-label" for="rating-3"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-3" value="3" type="radio" checked>
+                                       <label aria-label="4 stars" class="rating-label" for="rating-4"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-4" value="4" type="radio">
+                                       <label aria-label="5 stars" class="rating-label" for="rating-5"><i class="rating-icon rating-icon-star fa fa-star"></i></label>
+                                       <input class="rating-input" name="rating" id="rating-5" value="5" type="radio">
+                                    </div>
+                                    <a href="#!" class="btn-yellow-text">view details</a>
+                                 </div>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M10.9863 11.5038L20.9901 1.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M14.5227 7.96729C13.7348 7.17977 12.7064 6.67792 11.6008 6.54137C10.4951 6.40482 9.37555 6.64138 8.41966 7.21352C7.46377 7.78567 6.72631 8.66063 6.32428 9.69959C5.92225 10.7386 5.87867 11.882 6.20045 12.9486C6.52224 14.0151 7.19097 14.9437 8.10054 15.5869C9.0101 16.2301 10.1084 16.5512 11.2212 16.4992C12.3341 16.4472 13.3976 16.0251 14.2433 15.2998C15.0889 14.5746 15.6681 13.5877 15.889 12.4958M18.0596 4.43041C16.3149 2.68837 13.9881 1.6525 11.5261 1.52186C9.06405 1.39123 6.64061 2.17504 4.7214 3.72268C2.8022 5.27032 1.52262 7.47261 1.12855 9.90638C0.734473 12.3402 1.2537 14.8337 2.58646 16.9079C3.91922 18.9821 5.97149 20.4906 8.34892 21.1436C10.7263 21.7965 13.2612 21.5479 15.4665 20.4454C17.6717 19.3429 19.3917 17.4644 20.296 15.1707C21.2003 12.8771 21.2251 10.3302 20.3657 8.01938" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>SMART Goal</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>
+                              </div>
+                              <div class="text-block-card-row">
+                                 <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                    <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M16 4H18C18.5304 4 19.0391 4.21071 19.4142 4.58579C19.7893 4.96086 20 5.46957 20 6V20C20 20.5304 19.7893 21.0391 19.4142 21.4142C19.0391 21.7893 18.5304 22 18 22H6C5.46957 22 4.96086 21.7893 4.58579 21.4142C4.21071 21.0391 4 20.5304 4 20V6C4 5.46957 4.21071 4.96086 4.58579 4.58579C4.96086 4.21071 5.46957 4 6 4H8" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          <path d="M15 2H9C8.44772 2 8 2.44772 8 3V5C8 5.55228 8.44772 6 9 6H15C15.5523 6 16 5.55228 16 5V3C16 2.44772 15.5523 2 15 2Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                       </svg>
+                                    </div>
+                                    <div class="tbcr-text-box">
+                                       <h3>Tasks</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="row-divider"></div>
+                                 <ul class="new-task-list">
+                                    <li class="new-task-item">
+                                       <div class="new-task-box grey-bg border-radius text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                    <li class="new-task-item">
+                                       <div class="new-task-box grey-bg border-radius text-size-normal">
+                                          <div class="task-title fw-medium">Task_name 1</div>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismodorem ipsum dolor sit amet, consectetur adipiscing elit. Dolor varius euismod.</p>
+                                          <div class="task-icon-row d-flex align-items-center">
+                                             <div class="task-icon-column d-flex align-items-center">
+                                                <div class="task-icon">
+                                                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                      <path d="M6 0.716562L7.81684 2.58168L7.91525 2.6827L8.05193 2.71741L10.5756 3.35828L9.86878 5.86427L9.83049 6L9.86878 6.13573L10.5756 8.64172L8.05193 9.28259L7.91525 9.3173L7.81684 9.41832L6 11.2834L4.18316 9.41832L4.08475 9.3173L3.94807 9.28259L1.42441 8.64172L2.13122 6.13573L2.16951 6L2.13122 5.86427L1.42441 3.35828L3.94807 2.71741L4.08475 2.6827L4.18316 2.58168L6 0.716562Z" stroke="currentColor"/>
+                                                   </svg>
+                                                </div>
+                                                <div class="task-text-box text-size-small">5 Milestones</div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                           <div class="fscb-right">
+                              <div class="text-with-icon-row d-flex flex-wrap align-items-center">
+                                 <div class="twir-icon-box d-flex align-items-center justify-content-center">
+                                    <svg width="18" height="20" viewBox="0 0 18 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M9 1.07484L12.0878 4.24465L12.2354 4.39618L12.4404 4.44824L16.7294 5.53742L15.5282 9.7964L15.4707 10L15.5282 10.2036L16.7294 14.4626L12.4404 15.5518L12.2354 15.6038L12.0878 15.7554L9 18.9252L5.91224 15.7554L5.76463 15.6038L5.5596 15.5518L1.27059 14.4626L2.47184 10.2036L2.52926 10L2.47184 9.7964L1.27059 5.53742L5.5596 4.44824L5.76463 4.39618L5.91224 4.24465L9 1.07484Z" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                 </div>
+                                 <div class="twir-text-box">
+                                    <h3>Milestones</h3>
+                                    <p>Lorem ipsum dolor sit amet</p>
+                                 </div>
+                              </div>
+                              <div class="text-card-row">
+                                 <ul class="text-card-list">
+                                    <li class="tcr-item">
+                                       <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                          <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                          <h5>Lorem ipsum dolor consectetur</h5>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                       </div>
+                                    </li>
+                                    <li class="tcr-item">
+                                       <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                          <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                          <h5>Lorem ipsum dolor consectetur</h5>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                       </div>
+                                    </li>
+                                    <li class="tcr-item">
+                                       <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                          <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                          <h5>Lorem ipsum dolor consectetur</h5>
+                                          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                       </div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================================= Active mentorship modal end ====================================  -->
+      <!-- ========================================= Project modal start ====================================  -->
+      <div class="modal fade full-screen-modal bg-white has-title" id="projectModal" tabindex="-1" aria-hidden="true" >
+         <div class="modal-dialog">
+            <div class="modal-content h-100">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg class="close-modal-btn" data-dismiss="modal"  width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+               </div>
+               <div class="fsm-content-box h-100">
+                  <div class="container-fluid h-100">
+                     <div class="row h-100">
+                        <div class="col-md-12 h-100">
+                           <h4 class="full-screen-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit</h4>
+                           <div class="full-screen-content-box d-flex flex-wrap h-100">
+                              <div class="fscb-left text-size-normal">
+                                 <div class="mb-30px text-blue fw-medium">Technology</div>
+                                 <p class="mb-30px">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ac tellus sem aliquet mi, enim. Egestas placerat duis morbi diam. In libero, porta aliquam, sed. Magna matt dolor sit amet, consectetur adipiscing elit acerat porta aliqdui ipsum dolor sit amet, consectetur adipiscing elit. Ac tellus sem aliquet mi, enim. Egestas placerat duis morbi diam. In libero, porta aliquam, sed. Magna matt dolor sit amet, consectetur adipiscing elit acerat porta aliqdui</p>
+                                 <p class="text-opacity-050 mb-10px">Diffculty Level</p>
+                                 <div class="fw-medium text-opacity-085 mb-30px">Moderate</div>
+                                 <div class="new-text-card-row text-size-normal border-radius">
+                                    <div class="ntc-title">Project owner</div>
+                                    <div class="ntc-member-row mb-15px d-flex align-items-center">
+                                       <div class="ntc-img">
+                                          <img src="include/images/speakers1.png" alt="" />
+                                       </div>
+                                       <div class="ntc-text">
+                                          <h5>Corey Dias</h5>
+                                          <h6>Florida</h6>
+                                       </div>
+                                    </div>
+                                    <p>Velit mi mi egestas dolor enim facilisi porta. Consequat tincidunt velit cursus nullam risus convallis non In libero, porta aliquam, sed. Magna matt dolor sit amet, consectetur adipiscing elit acerat porta</p>
+                                 </div>
+                              </div>
+                              <div class="fscb-right">
+                                 <div class="text-with-icon-row d-flex flex-wrap align-items-center">
+                                    <div class="twir-icon-box d-flex align-items-center justify-content-center">
+                                       <svg width="18" height="20" viewBox="0 0 18 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                          <path d="M9 1.07484L12.0878 4.24465L12.2354 4.39618L12.4404 4.44824L16.7294 5.53742L15.5282 9.7964L15.4707 10L15.5282 10.2036L16.7294 14.4626L12.4404 15.5518L12.2354 15.6038L12.0878 15.7554L9 18.9252L5.91224 15.7554L5.76463 15.6038L5.5596 15.5518L1.27059 14.4626L2.47184 10.2036L2.52926 10L2.47184 9.7964L1.27059 5.53742L5.5596 4.44824L5.76463 4.39618L5.91224 4.24465L9 1.07484Z" stroke="currentColor" stroke-width="1.5"/>
+                                       </svg>
+                                    </div>
+                                    <div class="twir-text-box">
+                                       <h3>Milestones</h3>
+                                       <p>Lorem ipsum dolor sit amet</p>
+                                    </div>
+                                 </div>
+                                 <div class="text-card-row">
+                                    <ul class="text-card-list">
+                                       <li class="tcr-item">
+                                          <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                             <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                             <h5>Lorem ipsum dolor consectetur</h5>
+                                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                          </div>
+                                       </li>
+                                       <li class="tcr-item">
+                                          <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                             <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                             <h5>Lorem ipsum dolor consectetur</h5>
+                                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                          </div>
+                                       </li>
+                                       <li class="tcr-item">
+                                          <div class="tcr-box border-radius add-blue-border text-size-normal">
+                                             <div class="tcr-date-box  fw-medium">August 15, 2021 <span>to</span> September 20, 2021</div>
+                                             <h5>Lorem ipsum dolor consectetur</h5>
+                                             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Amet gravida lorem aliquet habitasse vel a montes. Mus sapien, volutpat libero.</p>
+                                          </div>
+                                       </li>
+                                    </ul>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================================= Project modal end ====================================  -->
+      <!-- ========================================= events modal start ====================================  -->
+      <div class="modal fade full-screen-modal bg-white has-title" id="eventsModal" tabindex="-1" aria-hidden="true">
+         <div class="modal-dialog">
+            <div class="modal-content">
+               <div class="close-modal-btn" data-dismiss="modal">
+                  <svg class="close-modal-btn" data-dismiss="modal"  width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                     <path d="M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+               </div>
+               <div class="fsm-content-box h-100">
+                  <div class="container-fluid h-100">
+                     <div class="row h-100">
+                        <div class="col-md-12 h-100">
+                           <h4 class="full-screen-title">Lorem ipsum dolor sit amet, consectetur adipiscing elit</h4>
+                           <div class="full-screen-content-box d-flex flex-wrap h-100">
+                              <div class="fscb-left text-size-normal">
+                                 <div class="fscb-full-image position-relative  mb-30px">
+                                    <img src="include/images/txt-img.jpg" alt="" />
+                                    <div class="fscb-date-box d-flex align-items-center">
+                                       <span>13</span>
+                                       <div class="fscb-txt">
+                                          <p class="fw-medium">Aug</p>
+                                          <em>8:30 PM</em>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="fscb-btn">
+                                    <a href="#!" class="btn btn-blue small">Technology</a>
+                                 </div>
+
+                                 <div class="fscb-img-row d-flex align-items-center mb-30px">
+                                    <div class="fscbi-img">
+                                       <img src="include/images/uscf.png" alt="" />
+                                    </div>
+                                    <div class="fscbi-text"><h3>Hosted by Virtual International Hackathon</h3></div>
+                                 </div>
+                                 <p class="text-opacity-085">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fringilla pellentesque viverra vestibulum in nulla mi enim. Amet ut leo diam vitae, porta velit, dui. Id volutpat nunc mauris, arcu cras. Felis, feugiat lobortis hendrerit a id condimentum. Aliquam enim consequat massa nascetur mus ornare viverra.</p>
+                                 <p class="text-opacity-085">Lacus, integer tellus ornare sem mauris est. Diam viverra consequat cras ut mattis sapien consectetur id nibh. Purus imperdiet tortor, erat nunc in porttitor. Porta sed nulla mi elementum consectetur eget dictum. Odio commodo nisi vitae, ullamcorper. Sit neque dui accumsan ut ultrices leo sed cursus tellus.</p>
+                              </div>
+                              <div class="fscb-right">
+                                 <div class="text-block-card-row">
+                                    <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                       <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                          <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M14.5 2.37622H6.5C5.96957 2.37622 5.46086 2.58693 5.08579 2.96201C4.71071 3.33708 4.5 3.84579 4.5 4.37622V20.3762C4.5 20.9067 4.71071 21.4154 5.08579 21.7904C5.46086 22.1655 5.96957 22.3762 6.5 22.3762H18.5C19.0304 22.3762 19.5391 22.1655 19.9142 21.7904C20.2893 21.4154 20.5 20.9067 20.5 20.3762V8.37622L14.5 2.37622Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M14.5 2.37622V8.37622H20.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M16.5 13.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M16.5 17.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M10.5 9.37622H9.5H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="tbcr-text-box">
+                                          <h3>Topics Covered</h3>
+                                          <p>Lorem ipsum dolor sit amet</p>
+                                       </div>
+                                    </div>
+                                    <div class="row-divider"></div>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>                                    
+                                 </div>
+                                 <div class="text-block-card-row">
+                                    <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                       <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                          <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M14.5 2.37622H6.5C5.96957 2.37622 5.46086 2.58693 5.08579 2.96201C4.71071 3.33708 4.5 3.84579 4.5 4.37622V20.3762C4.5 20.9067 4.71071 21.4154 5.08579 21.7904C5.46086 22.1655 5.96957 22.3762 6.5 22.3762H18.5C19.0304 22.3762 19.5391 22.1655 19.9142 21.7904C20.2893 21.4154 20.5 20.9067 20.5 20.3762V8.37622L14.5 2.37622Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M14.5 2.37622V8.37622H20.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M16.5 13.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M16.5 17.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M10.5 9.37622H9.5H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="tbcr-text-box">
+                                          <h3>Insight Gained</h3>
+                                          <p>Lorem ipsum dolor sit amet</p>
+                                       </div>
+                                    </div>
+                                    <div class="row-divider"></div>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ullamcorper proin turpis ultricies sed felis egestas rhoncus vehicula. Quis vitae eget dui amet est sagittis habitasse. Dictumst ravida tortor a amet, ultrices eros amet, vestibulum, bibendum.</p>                                    
+                                 </div>
+                                 <div class="text-block-card-row">
+                                    <div class="tbcr-inner-row d-flex flex-wrap align-items-center">
+                                       <div class="tbcr-icon-box d-flex align-items-center justify-content-center">
+                                          <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                             <path d="M14.5 2.37622H6.5C5.96957 2.37622 5.46086 2.58693 5.08579 2.96201C4.71071 3.33708 4.5 3.84579 4.5 4.37622V20.3762C4.5 20.9067 4.71071 21.4154 5.08579 21.7904C5.46086 22.1655 5.96957 22.3762 6.5 22.3762H18.5C19.0304 22.3762 19.5391 22.1655 19.9142 21.7904C20.2893 21.4154 20.5 20.9067 20.5 20.3762V8.37622L14.5 2.37622Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M14.5 2.37622V8.37622H20.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M16.5 13.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M16.5 17.3762H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                             <path d="M10.5 9.37622H9.5H8.5" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                          </svg>
+                                       </div>
+                                       <div class="tbcr-text-box">
+                                          <h3>Speakers</h3>
+                                          <p>Lorem ipsum dolor sit amet</p>
+                                       </div>
+                                    </div>
+                                    <div class="row-divider"></div>
+                                    <ul class="tbc-speakers-list">
+                                       <li class="tbc-speakers-item">
+                                          <div class="tbc-speakers-box grey-bg border-radius d-flex align-items-start">
+                                             <div class="tbc-speakers-img">
+                                                <img src="include/images/speakers2.png" alt="" />
+                                             </div>
+                                             <div class="tbc-speakers-intro">
+                                                <h3>Emery Botosh</h3>
+                                                <p>Developer</p>
+                                                <em>Company_name</em>
+                                             </div>
+                                          </div>
+                                       </li>
+                                       <li class="tbc-speakers-item">
+                                          <div class="tbc-speakers-box grey-bg border-radius d-flex align-items-start">
+                                             <div class="tbc-speakers-img">
+                                                <img src="include/images/speakers2.png" alt="" />
+                                             </div>
+                                             <div class="tbc-speakers-intro">
+                                                <h3>Emery Botosh</h3>
+                                                <p>Developer</p>
+                                                <em>Company_name</em>
+                                             </div>
+                                          </div>
+                                       </li>
+                                    </ul>                                  
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <!-- ========================================= events modal end ====================================  -->
+     
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>
+   </body>
+</html>

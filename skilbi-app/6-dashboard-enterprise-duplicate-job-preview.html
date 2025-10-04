@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+      <!-- ==================== New Dashboard Outer Start ============== -->
+      <div class="new-dashboard-recruitment-wrapper min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+         <!-- New Dashboard Sidebar Start -->
+         <div class="new-dashboard-sidebar dark-sidebar d-flex flex-column">
+            <div class="nds-head position-relative">
+               <a href="#!" class="ndr-logo"><img src="include/images/skillbi-logo-entrprise.svg" alt=""></a> 
+               <a href="#!" class="new-dashboard-close-mob d-lg-none d-block align-self-center"><img src="include/images/close-modal-icon.svg" alt=""></a> 
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH START ======= -->
+            <div class="nds-toggle-switch">
+               <div class="btn-group c-btn-toggle">
+                  <div class="c-btn w-50">
+                     <input type="radio" id="option-0" name="options" value="Recruitment" checked="checked"><label class="w-100 d-flex align-items-center justify-content-center input-label" for="option-0">Recruitment</label>
+                  </div>
+                  <div class="c-btn w-50"><input type="radio" id="option-1" name="options" value="Mentorship"><label class="w-100 d-flex align-items-center justify-content-center input-label" for="option-1">Mentorship</label></div>
+               </div>
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH END ======= -->
+            <div class="nds-page-scroll-box add-custom-scroll">
+               <ul class="page-nav-list">
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-home.svg" alt="" />
+                     <span class="page-nav-text">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item active">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-briefcase.svg" alt="" />
+                     <span class="page-nav-text">My jobs</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-personalcard.svg" alt="" />
+                     <span class="page-nav-text">candidate profiles</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-chat.svg" alt="" />
+                     <span class="page-nav-text">Messages</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-graph.svg" alt="" />
+                     <span class="page-nav-text">Analytics</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-calendar.svg" alt="" />
+                     <span class="page-nav-text">My schedule</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                     <img class="page-nav-icon" src="include/images/dark-profile.svg" alt="" />
+                     <span class="page-nav-text">More</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+            <div class="nds-footer">
+               <div class="nds-help-center">
+                  <div class="nds-help-center-icon"><img src="include/images/message-question-icon.svg" alt=""></div>
+                  <h3>Help center</h3>
+                  <p>Amet minim mollit non deserut ullamco est sit aliqua dolor.</p>
+                  <a href="#!" class="btn btn-block btn-transparent">Get help</a>
+               </div>
+               <div class="nds-footer-main d-flex flex-wrap justify-content-between align-items-center">
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-setting-icon.svg" alt=""></a>
+                  <div class="nfm-profile">
+                     <span class="nfm-indicator"></span>
+                     <img src="include/images/image-avatar.svg" alt="">
+                  </div>
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-logout-icon.svg" alt=""></a> 
+               </div>
+            </div>
+         </div>
+         <!-- New Dashboard Sidebar End -->
+         <!-- New Dashboard Main Start --> 
+         <div class="new-dashboard-main-content overflow-hidden">
+            <div class="new-dashboard-body d-flex">
+               <!-- =============================== Section Start ================================== -->
+               <div class="nd-page-wrapper job-step-container d-flex flex-column bg-white w-100 overflow-hidden">
+                  <div class="nd-page-header d-md-flex align-items-md-center justify-content-md-between">
+                     <div class="nd-page-header-text">
+                        <button type="button" class="back-arrow-button d-flex align-items-center"><img src="include/images/left-angle.svg" alt="left angle" /> back</button>
+                        <div class="nd-page-title">Preview and final changes</div>
+                     </div>
+                     <div class="nd-page-step-container">
+                        <div class="nd-step-list position-relative w-100 d-flex flex-nowrap align-items-start">
+                           <div class="nd-step-item flex-grow-1 complete">
+                              <div class="nd-step-box w-100 h-100 d-flex flex-column position-relative">
+                                 <div class="nd-progress-line"></div>
+                                 <div class="nd-step-title">Create project</div>
+                              </div>
+                           </div>
+                           <div class="nd-step-item flex-grow-1 complete">
+                              <div class="nd-step-box w-100 h-100 d-flex flex-column position-relative">
+                                 <div class="nd-progress-line"></div>
+                                 <div class="nd-step-title">Job description</div>
+                              </div>
+                           </div>
+                           <div class="nd-step-item flex-grow-1 complete">
+                              <div class="nd-step-box w-100 h-100 d-flex flex-column position-relative">
+                                 <div class="nd-progress-line"></div>
+                                 <div class="nd-step-title">Assessment</div>
+                              </div>
+                           </div>
+                           <div class="nd-step-item flex-grow-1 complete">
+                              <div class="nd-step-box w-100 h-100 d-flex flex-column position-relative">
+                                 <div class="nd-progress-line"></div>
+                                 <div class="nd-step-title">Ideal candidate</div>
+                              </div>
+                           </div>
+                           <div class="nd-step-item flex-grow-1  active">
+                              <div class="nd-step-box w-100 h-100 d-flex flex-column position-relative">
+                                 <div class="nd-progress-line"></div>
+                                 <div class="nd-step-title">Preview</div>
+                              </div>
+                           </div>
+                           <div class="nd-step-item flex-grow-1">
+                              <div class="nd-step-box w-100 h-100 d-flex flex-column position-relative">
+                                 <div class="nd-progress-line"></div>
+                                 <div class="nd-step-title">Publish</div>
+                              </div>
+                           </div>
+                           <img class="nd-step-icon-box" src="include/images/step-target-icon.svg" alt="" />
+                        </div>
+                     </div>
+                  </div>
+                  <div class="nd-page-body">
+                     <div class="job-description-container">
+                        <div class="jd-pannel-row">
+                            <div class="jd-pannel-head mb-3 d-flex align-items-center justify-content-between">
+                                <h4>Job description</h4>
+                                <button type="button" class="button-page-link">Edit</button>
+                            </div>
+                            <div class="jd-pannel-img-box d-flex align-items-center justify-content-center">
+                                <img class="jd-pannel-img" src="include/images/jd-bg-1.jpg" alt="" />
+                                <div class="jd-logo"><img src="include/images/jd-logo.svg" alt="" /></div>
+                            </div>
+                        </div>
+                        <div class="jd-pannel-row">
+                            <h4 class="jd-title">Product Design Summer Internship</h4>
+                            <div class="jd-subtitle">Job by <span class="font-weight-bold">The People Plugin</span></div>
+                        </div>
+                        <div class="jd-pannel-row">
+                            <div class="jd-text-list d-flex flex-wrap align-items-center">
+                                <div class="jd-text-item">
+                                    <div class="jd-text-title">Position duration</div>
+                                    <div class="jd-text-subtitle">2 years</div>
+                                </div>
+                                <div class="jd-text-item">
+                                    <div class="jd-text-title">Preferred graduate status</div>
+                                    <div class="jd-text-subtitle">Post graduate</div>
+                                </div>
+                                <div class="jd-text-item">
+                                    <div class="jd-text-title">Location</div>
+                                    <div class="jd-text-subtitle">Remote</div>
+                                </div>
+                                <div class="jd-text-item">
+                                    <div class="jd-text-title">Number of recruits</div>
+                                    <div class="jd-text-subtitle">02</div>
+                              </div>
+                            </div>
+                        </div>
+                        <div class="jd-pannel-row">
+                            <div class="jd-text-title mb-3">Job description</div>
+                            <p>We’re never just satisfied with how things are – because we know how things could be. And it’s our expert Technology team who forge ahead every day to make those ‘what ifs’ a reality.</p>
+                            <p>We’re looking for a Senior Android Dev to join our Insurance Technology team. As a Senior Android Dev, you will provide technical leadership, systems analysis, design, development, maintenance & ongoing support for Suncorp’s Digital Android applications.</p>
+                            <ul>
+                                <li>Technical leadership including grow the Agile culture and mentor junior developers.</li>
+                                <li>Improving and maintaining standards: coding, testing, CD, automation.</li>
+                                <li>Software Development including native mobile development, design, analysis, and estimation.</li>
+                                <li>Writing automated tests and helping the QA lead develop testing frameworks.</li>
+                                <li>DevOps including continuous delivery improvements and pipeline development.</li>
+                                <li>Understand business needs and provide technical advice to customers for opportunities.</li>
+                            </ul>
+                            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet. Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                        </div>
+                        <div class="jd-pannel-row">
+                            <div class="jd-label-group-list d-flex flex-wrap align-items-center justify-content-between">
+                                <div class="jd-label-group-item">
+                                    <div class="w-100 h-100 d-flex flex-column align-items-start">
+                                        <div class="jd-label-box">Employment type</div>
+                                        <div class="jd-text-box">Project</div>
+                                    </div>
+                                </div>
+                                <div class="jd-label-group-item">
+                                    <div class="w-100 h-100 d-flex flex-column align-items-start">
+                                        <div class="jd-label-box">Academic credits</div>
+                                        <div class="jd-text-box">Available</div>
+                                    </div>
+                                </div>
+                                <div class="jd-label-group-item">
+                                    <div class="w-100 h-100 d-flex flex-column align-items-start">
+                                        <div class="jd-label-box">Work authorization</div>
+                                        <div class="jd-text-box">Required</div>
+                                    </div>
+                                </div>
+                                <div class="jd-label-group-item">
+                                    <div class="w-100 h-100 d-flex flex-column align-items-start">
+                                        <div class="jd-label-box">Interview required</div>
+                                        <div class="jd-text-box">Yes</div>
+                                    </div>
+                                </div>
+                                <div class="jd-label-group-item">
+                                    <div class="w-100 h-100 d-flex flex-column align-items-start">
+                                        <div class="jd-label-box">Compensation</div>
+                                        <div class="jd-text-box">Hourly</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="jd-pannel-row">
+                            <div class="nd-new-group d-flex flex-wrap align-items-center">
+                                <div class="nd-form-group-item">
+                                   <label class="nd-form-label">Start date</label>
+                                   <input type="date" class="nd-form-control">
+                                </div>
+                                <div class="nd-form-group-item">
+                                    <label class="nd-form-label">Website</label>
+                                    <input type="text" class="nd-form-control">
+                                </div>
+                             </div>
+                        </div>
+                        <div class="jd-pannel-row">
+                           <div class="nd-form-head d-flex align-items-center justify-content-between">
+                              <div class="nd-form-heading"><h4>Career benefits</h4></div>
+                           </div>
+                           <div class="nd-form-body">
+                              <div class="nd-form-item">
+                                 <input type="text" class="nd-form-control" value="Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint." />
+                              </div>
+                              <div class="nd-form-item">
+                                 <input type="text" class="nd-form-control" value="Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint." />
+                              </div>
+                              <div class="nd-form-item">
+                                 <input type="text" class="nd-form-control" value="Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint." />
+                              </div>
+                              <!-- <div class="add-icon-btn-row d-flex align-items-center justify-content-end">
+                                 <button type="button" class="add-icon-button">Add<img class="grue-icon" src="include/images/grue-plus-icon.svg" alt="" /></button>
+                              </div> -->
+                           </div>
+                        </div>
+                        <div class="jd-pannel-row">
+                           <div class="jd-pannel-head mb-3 d-flex align-items-center justify-content-between">
+                               <h4>Ideal candidate attributes</h4>
+                               <button type="button" class="button-page-link">Edit</button>
+                           </div>
+                           <div class="jd-code-pannel-block">
+                              <div class="page-form-group">
+                                 <div class="pfg-heading d-flex align-items-center">
+                                    Compatibity score                                 
+                                 </div>                                 
+                                 <div class="pfg-body">
+                                    <div class="pfg-radio-group d-flex align-items-center">                                       
+                                       <div class="pfg-radio-item">
+                                          <div class="pfg-radio-box w-100 h-100 d-flex flex-column position-relative">
+                                             <input type="radio" name="groupRadio" id="groupRadio4" checked/>
+                                             <label for="groupRadio4" class="group-radio-label">> 60</label>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="page-form-group">
+                                 <div class="pfg-heading d-flex align-items-center">Core Attributes</div>
+                                 <div class="pfg-body">
+                                    <div class="pfg-body-row">
+                                       <div class="pfg-label-box d-flex align-items-center">
+                                          <span>General</span>
+                                       </div>
+                                       <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Strong communication skills</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Attention to detail</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Positive attitude</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Adaptability</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Problem solving</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Teamwork and collaboration</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Strong work ethics</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Takes initiative</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Willingness to learn</div></div>
+                                       </div>
+                                    </div>
+                                    <div class="pfg-body-row">
+                                       <div class="pfg-label-box d-flex align-items-center">
+                                          <span>Role specific</span>
+                                          <!-- <div class="pfg-label-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-slash.svg" alt="" /></div> -->
+                                       </div>
+                                       <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Interest in the role</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Relevant experience</div></div>
+                                          <div class="pt-item"><div class="btn-labeled has-no-icon">Relevant education</div></div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="page-form-group">
+                                 <div class="pfg-heading d-flex align-items-center">Competencies</div>
+                                 <div class="pfg-body">
+                                    <div class="pfg-body-row">
+                                       <div class="pfg-label-box d-flex align-items-center">
+                                          <span>Software knowledge</span>
+                                          <!-- <div class="pfg-label-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-st-icon.svg" alt="" /></div> -->
+                                       </div>
+                                       <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                          <div class="pt-item"><div class="btn-labeled">Figma<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Adobe XD<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Sketch<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Dreamweaver<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Illustrator<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">After effects<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Cinema 4D<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Webflow<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Framer<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+
+                                       </div>
+                                    </div>
+                                    <div class="pfg-body-row">
+                                       <div class="pfg-label-box d-flex align-items-center">
+                                          <span>Skills</span>
+                                          <!-- <div class="pfg-label-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-slash.svg" alt="" /></div> -->
+                                       </div>
+                                       <div class="page-tag-list d-flex flex-wrap align-items-center">
+                                          <div class="pt-item"><div class="btn-labeled">Wireframing<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Ux design<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">User research<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                          <div class="pt-item"><div class="btn-labeled">Prototyping<button type="button" class="btn-label d-flex align-items-center justify-content-center"><img src="include/images/close-gy-icon.svg" alt=""></button></div></div>
+                                        </div>
+                                    </div>
+                                 </div>
+                              </div>
+                              <div class="page-form-group">
+                                 <div class="d-flex align-items-center mb-3">
+                                    <div class="pfg-heading mb-0 d-flex align-items-center">
+                                       <span>Personality Preferences</span> <div class="pfg-label-icon d-flex align-items-center justify-content-center"><img src="include/images/eye-slash.svg" alt="" /></div></div>
+                                    <div class="pfg-label-icon-box d-flex align-items-center justify-content-center rounded-pill">Coming Soon</div>
+                                 </div>
+                                 <div class="pfg-body">
+                                    <div class="btn-labeled-group grey-labeled-group d-flex flex-wrap align-items-center">
+                                       <div class="btn-labeled has-no-icon">Realistic</div>
+                                       <div class="btn-labeled has-no-icon">Investigative</div>
+                                       <div class="btn-labeled has-no-icon">Artistic</div>
+                                       <div class="btn-labeled has-no-icon">Social</div>
+                                       <div class="btn-labeled has-no-icon">Enterprising</div>
+                                       <div class="btn-labeled has-no-icon">Conventional</div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                       </div>
+                        <div class="jd-pannel-row">
+                           <div class="jd-pannel-head mb-3 d-flex align-items-center justify-content-between position-relative">
+                              <h4>Case assessment</h4>
+                           </div>
+                           <div class="form-flex-group">
+                              <label class="xl-form-label">Scenerio</label>
+                              <div class="nd-textarea-box xs-nd-textarea-box">
+                                 <p>You have been assigned to manage a new product launch for a mobile app that helps users track their fitness goals. Your team has already completed the development of the app, and you have a launch date scheduled in three months. However, you've just received news that a competitor has launched a similar app that is receiving rave reviews from users and has already captured a significant market share. You need to come up with a plan to ensure your app's launch is successful and can compete with the competitor's app.</p>
+                              </div>
+                           </div>
+                           <div class="form-flex-group">
+                              <label class="xl-form-label mb-2">Generated questions</label>
+                              <div class="form-sm-item">
+                                 <label class="nd-form-label">Strong Communication Skills</label>
+                                 <div class="nd-textarea-box xs-nd-textarea-box has-icon-has position-relative">
+                                    <p>What steps would you take to research and analyze the competitor's app and market trends to identify areas of improvement and differentiation for your own app?</p>
+                                 </div>
+                              </div>
+                              <div class="form-sm-item">
+                                 <label class="nd-form-label">Attention To Detail</label>
+                                 <div class="nd-textarea-box xs-nd-textarea-box has-icon-has position-relative">
+                                    <p>How would you ensure that your app's features, design, and user experience are optimized for your target audience and address any pain points or gaps that the competitor's app may have missed?</p>
+                                 </div>
+                              </div>
+                              <div class="form-sm-item">
+                                 <label class="nd-form-label">Positive Attitude</label>
+                                 <div class="nd-textarea-box xs-nd-textarea-box has-icon-has position-relative">
+                                    <p>What strategies would you use to create buzz and generate interest for your app's launch, and how would you measure the success of these strategies?</p>
+                                 </div>
+                              </div>
+                              <div class="form-sm-item">
+                                 <label class="nd-form-label">Adaptability</label>
+                                 <div class="nd-textarea-box xs-nd-textarea-box has-icon-has position-relative">
+                                    <p>How would you engage with potential users and gather feedback during the launch phase, and how would you use this feedback to improve the app and maintain user engagement?</p>
+                                 </div>
+                              </div>
+                              <div class="form-sm-item">
+                                 <label class="nd-form-label">Problem solving</label>
+                                 <div class="nd-textarea-box xs-nd-textarea-box has-icon-has position-relative">
+                                    <p>How would you approach ongoing monitoring of the market and user feedback to continuously improve the app and stay ahead of the competition?</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>                     
+                  </div>
+                  <div class="ng-page-footer d-flex align-content-center justify-content-end mt-auto"> 
+                     <a href="#!" class="btn-group-btn has-green-outline-btn btn-lg-btn d-flex align-items-center justify-content-center">Save as draft</a>                    
+                     <a href="#!" class="btn-group-btn has-green-btn btn-lg-btn d-flex align-items-center justify-content-center">Publish</a>
+                  </div>
+               </div>
+               <!-- ============================== Section End   =================================== -->
+            </div>
+         </div>
+         <!-- New Dashboard Main End -->
+      </div>
+      <!-- ==================== New Dashboard Outer End ============== --> 
+      <div class="sidebar-overlay"></div>
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

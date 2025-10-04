@@ -1,0 +1,18 @@
+<svg width="151" height="151" viewBox="0 0 151 151" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_2936_198679" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="151" height="151">
+<circle cx="75.5" cy="75.5" r="75.5" fill="#DCE7F9"/>
+</mask>
+<g mask="url(#mask0_2936_198679)">
+<circle cx="75.5" cy="75.5" r="75.5" fill="#498FFF"/>
+<rect x="21" y="33" width="108" height="118.4" rx="12" fill="white"/>
+<mask id="path-4-inside-1_2936_198679" fill="white">
+<path d="M21 33H129V52.2H21V33Z"/>
+</mask>
+<path d="M21 33H129V52.2H21V33Z" fill="#B5CCF2"/>
+<path d="M129 51.8H21V52.6H129V51.8Z" fill="#D4E0EB" mask="url(#path-4-inside-1_2936_198679)"/>
+<rect x="31" y="57" width="88" height="17.6" rx="4.8" fill="#EEF3FC"/>
+<rect x="31" y="79.4004" width="88" height="17.6" rx="4.8" fill="#EEF3FC"/>
+<rect x="31" y="101.8" width="88" height="17.6" rx="4.8" fill="#EEF3FC"/>
+<rect x="31" y="124.2" width="88" height="17.6" rx="4.8" fill="#EEF3FC"/>
+</g>
+</svg>

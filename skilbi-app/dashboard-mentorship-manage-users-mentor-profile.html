@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+      <!-- ==================== New Dashboard Outer Start ============== -->
+      <div class="dashboard-mentorship-wrapper min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+         <!-- New Dashboard Sidebar Start -->
+         <div class="new-dashboard-sidebar white-sidebar d-flex flex-column">
+            <div class="nds-head position-relative">
+               <a href="#!" class="ndr-logo"><img src="include/images/skillbi-logo-mentorship.svg" alt=""></a>
+               <a href="#!" class="new-dashboard-close-mob d-lg-none d-block align-self-center"><img
+                     src="include/images/close-modal-icon.svg" alt=""></a>
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH START ======= -->
+            <div class="nds-toggle-switch">
+               <div class="btn-group c-btn-toggle">
+                  <div class="c-btn w-50">
+                     <input type="radio" id="option-0" name="options" value="Recruitment"><label
+                        class="w-100 d-flex align-items-center justify-content-center input-label"
+                        for="option-0">Recruitment</label>
+                  </div>
+                  <div class="c-btn w-50"><input type="radio" id="option-1" name="options" value="Mentorship"
+                        checked="checked"><label class="w-100 d-flex align-items-center justify-content-center input-label"
+                        for="option-1">Mentorship</label></div>
+               </div>
+            </div>
+            <!-- ======= CUSTOM TOGGLE SWITCH END ======= -->
+            <div class="nds-page-scroll-box add-custom-scroll">
+               <ul class="page-nav-list">
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M9 13.5V11.25" stroke="currentColor" stroke-width="1.125" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                           <path
+                              d="M7.5549 2.11391L2.3574 6.27641C1.7724 6.74141 1.3974 7.72391 1.5249 8.45891L2.5224 14.4289C2.7024 15.4939 3.7224 16.3564 4.8024 16.3564H13.2024C14.2749 16.3564 15.3024 15.4864 15.4824 14.4289L16.4799 8.45891C16.5999 7.72391 16.2249 6.74141 15.6474 6.27641L10.4499 2.12141C9.6474 1.47641 8.3499 1.47641 7.5549 2.11391Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="page-nav-text">Dashboard</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item active">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path
+                              d="M12.75 15.75H5.25C2.25 15.75 1.5 15 1.5 12V6C1.5 3 2.25 2.25 5.25 2.25H12.75C15.75 2.25 16.5 3 16.5 6V12C16.5 15 15.75 15.75 12.75 15.75Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M10.5 6H14.25" stroke="currentColor" stroke-width="1.125" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                           <path d="M11.25 9H14.25" stroke="currentColor" stroke-width="1.125" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                           <path d="M12.75 12H14.25" stroke="currentColor" stroke-width="1.125" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                           <path
+                              d="M6.37312 8.46695C7.12285 8.46695 7.73063 7.85918 7.73063 7.10945C7.73063 6.35973 7.12285 5.75195 6.37312 5.75195C5.6234 5.75195 5.01562 6.35973 5.01562 7.10945C5.01562 7.85918 5.6234 8.46695 6.37312 8.46695Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                           <path
+                              d="M9 12.2478C8.895 11.1603 8.0325 10.3053 6.945 10.2078C6.57 10.1703 6.1875 10.1703 5.805 10.2078C4.7175 10.3128 3.855 11.1603 3.75 12.2478"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="page-nav-text">Manage users</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M7.40775 11.4043C4.52475 11.4043 2.0625 11.84 2.0625 13.586C2.0625 15.3313 4.509 15.7835 7.40775 15.7835C10.2908 15.7835 12.753 15.347 12.753 13.6018C12.753 11.8565 10.3065 11.4043 7.40775 11.4043Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                           <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M7.40647 8.9145C9.30847 8.9145 10.8325 7.38975 10.8325 5.4885C10.8325 3.5865 9.30847 2.0625 7.40647 2.0625C5.50522 2.0625 3.98047 3.5865 3.98047 5.4885C3.98047 7.38975 5.50522 8.9145 7.40647 8.9145Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M14.4023 6.50195V9.50945" stroke="currentColor" stroke-width="1.125"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M15.9347 8.00586H12.8672" stroke="currentColor" stroke-width="1.125"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="page-nav-text">Mentor invites</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path
+                              d="M13.74 9.00038C15.69 9.00038 16.5 8.25038 15.78 5.79038C15.2925 4.13288 13.8675 2.70788 12.21 2.22038C9.75 1.50038 9 2.31038 9 4.26038V6.42038C9 8.25038 9.75 9.00038 11.25 9.00038H13.74Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                           <path
+                              d="M15.001 11.0253C14.3035 14.4978 10.9735 17.0178 7.18605 16.4028C4.34355 15.9453 2.05605 13.6578 1.59105 10.8153C0.983546 7.04281 3.48855 3.71281 6.94605 3.00781"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="page-nav-text">Insights</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path d="M6 1.5V3.75" stroke="currentColor" stroke-width="1.125" stroke-miterlimit="10"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M12 1.5V3.75" stroke="currentColor" stroke-width="1.125" stroke-miterlimit="10"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M2.625 6.81641H15.375" stroke="currentColor" stroke-width="1.125"
+                              stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                           <path
+                              d="M15.75 6.375V12.75C15.75 15 14.625 16.5 12 16.5H6C3.375 16.5 2.25 15 2.25 12.75V6.375C2.25 4.125 3.375 2.625 6 2.625H12C14.625 2.625 15.75 4.125 15.75 6.375Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-miterlimit="10" stroke-linecap="round"
+                              stroke-linejoin="round" />
+                           <path d="M11.7693 10.2754H11.7761" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M11.7693 12.5254H11.7761" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M8.99588 10.2754H9.00262" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M8.99588 12.5254H9.00262" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M6.22244 10.2754H6.22918" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                           <path d="M6.22244 12.5254H6.22918" stroke="currentColor" stroke-width="1.5"
+                              stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="page-nav-text">Schedule</span>
+                     </a>
+                  </li>
+                  <li class="page-nav-item">
+                     <a href="#!" class="page-nav-link w-100 d-flex align-items-center position-relative">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                           <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M5.77096 10.0424C5.28739 10.0424 4.89453 9.64959 4.89453 9.16602C4.89453 8.68387 5.28739 8.29102 5.77096 8.29102C6.25453 8.29102 6.64739 8.68387 6.64739 9.16602C6.64739 9.64959 6.25453 10.0424 5.77096 10.0424ZM9.17809 10.0424C8.69452 10.0424 8.30167 9.64959 8.30167 9.16602C8.30167 8.68387 8.69452 8.29102 9.17809 8.29102C9.66167 8.29102 10.0545 8.68387 10.0545 9.16602C10.0545 9.64959 9.66167 10.0424 9.17809 10.0424ZM11.7089 9.16602C11.7089 9.64959 12.1017 10.0424 12.5853 10.0424C13.0689 10.0424 13.4618 9.64959 13.4618 9.16602C13.4618 8.68387 13.0689 8.29102 12.5853 8.29102C12.1017 8.29102 11.7089 8.68387 11.7089 9.16602Z"
+                              fill="currentColor" />
+                           <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M9.015 1.5C4.6575 1.5 1.5 5.05959 1.5 9.01127C1.5 10.2732 1.8675 11.5719 2.5125 12.7586C2.6325 12.9547 2.6475 13.2018 2.565 13.4354L2.0625 15.1179C1.95 15.5235 2.295 15.8232 2.6775 15.7031L4.1925 15.2531C4.605 15.1179 4.9275 15.2899 5.31 15.5235C6.405 16.1688 7.77 16.5 9 16.5C12.72 16.5 16.5 13.6232 16.5 8.98873C16.5 4.99199 13.275 1.5 9.015 1.5Z"
+                              stroke="currentColor" stroke-width="1.125" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="page-nav-text">Messages</span>
+                     </a>
+                  </li>
+               </ul>
+            </div>
+            <div class="nds-footer">
+               <div class="nds-help-center">
+                  <div class="nds-help-center-icon"><img src="include/images/message-question-icon.svg" alt=""></div>
+                  <h3>Help center</h3>
+                  <p>Amet minim mollit non deserut ullamco est sit aliqua dolor.</p>
+                  <a href="#!" class="btn btn-block btn-transparent">Get help</a>
+               </div>
+               <div class="nds-footer-main d-flex flex-wrap justify-content-between align-items-center">
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-setting-icon.svg" alt=""></a>
+                  <div class="nfm-profile">
+                     <span class="nfm-indicator"></span>
+                     <img src="include/images/image-avatar.svg" alt="">
+                  </div>
+                  <a href="#!" class="nfm-box"><img src="include/images/nds-logout-icon.svg" alt=""></a>
+               </div>
+            </div>
+         </div>
+         <!-- New Dashboard Sidebar End -->
+         <!-- New Dashboard Main Start --> 
+         <div class="new-dashboard-main-content">
+            <div class="new-dashboard-body">
+               <!-- =============================== Section Start ================================== -->
+               <div class="nd-page-wrapper d-flex flex-column bg-white w-100 overflow-hidden">
+                  <div class="nd-page-header d-md-flex align-items-md-center justify-content-md-between">
+                     <div class="nd-page-header-text">
+                        <button type="button" class="back-arrow-button d-flex align-items-center"><img src="include/images/left-angle.svg" alt="left angle"> back</button>
+                        <div class="nd-page-title">Mentor profile</div>
+                     </div>
+                  </div>
+                  <div class="nd-page-body">
+                     <div class="row-page-blue-container d-flex flex-wrap">
+                        <div class="row-page-blue-left">
+                           <div class="row-page-blue-profile-box text-center d-flex flex-column align-items-center justify-content-center">
+                              <div class="rpbp-img-box position-relative">
+                                <img src="include/images/john-smith.jpg" alt="">
+                                <button type="button" class="rpbp-btn"><img src="include/images/prem-user.png" alt=""></button>
+                            </div>
+                              <h5>Emmanuel Johnson</h5>
+                              <div class="rpbp-label-box"><span>UX Designer</span>,<span>Facebook</span></div>
+                              <ul class="rpbp-social-list d-flex align-items-center">
+                                 <li><a href="#!" class="rpbp-social-link d-flex align-items-center justify-content-center rounded-circle"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
+                                 <li><a href="#!" class="rpbp-social-link d-flex align-items-center justify-content-center rounded-circle"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
+                                 <li><a href="#!" class="rpbp-social-link d-flex align-items-center justify-content-center rounded-circle"><i class="fab fa-dribbble" aria-hidden="true"></i></a></li>
+                                 <li><a href="#!" class="rpbp-social-link d-flex align-items-center justify-content-center rounded-circle"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+                              </ul>
+                              <div class="btn-group group-btn-group2 w-100">
+                                 <a href="#!" class="btn-group-message w-50 d-flex aalign-items-center justify-content-center"><img src="include/images/message-20x20.svg" alt=""> Connect</a>
+                                 <a href="#!" class="btn-group-interview w-50 d-flex aalign-items-center justify-content-center"><img src="include/images/share-2-v2.svg" alt=""> Share </a>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="row-page-blue-right d-flex flex-column">
+                           <h3>Hello, I’m <span>Benjamin</span>, a n <br> experienced product designer <br>  and copywriter</h3>
+                           <div class="row-page-bg-text border-radius-12">
+                              <p>A self-motivated UX designer with a passion for visual design </p>
+                           </div>
+                           <div class="row-page-lang mt-auto">
+                              <div class="row-page-lang-title">Languages</div>
+                              <div class="row-page-row-lang"><span>English</span>, <span>German</span></div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="rprw-text-box">
+                           <div class="nd-sp-bio-full">
+                              “I am a self-motivated, hard-working undergraduate student in Business management interested in particular in
+                              the HR department. Looking forward to starting my MIB in September 2022. My short future career goals are to
+                              gain experience in a big corporation, possibly in the US. My future goals are to open my personal consulting”...
+                              <a href="#!">see more</a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>Get to know me</h3>
+                        </div>
+                        <div class="sp-question-list d-flex flex-wrap">
+                           <div class="sp-question-item">
+                              <div class="sp-question-box" style="background-color: #2372F1;color: #DCE7F9">
+                                 <h5>Teach me about</h5>
+                                 <p>How to be confident in a male based corporate world</p>
+                              </div>
+                           </div>
+                           <div class="sp-question-item">
+                              <div class="sp-question-box" style="background-color: #EBF3FF;color: #4B545B">
+                                 <h5 style="color: #0242A8;">My Ideal Mentee is someone?</h5>
+                                 <p>Goal Oriented</p>
+                              </div>
+                           </div>
+                           <div class="sp-question-item">
+                              <div class="sp-question-box" style="background-color: #011432;color: #DCE7F9">
+                                 <h5>A life goal of mine</h5>
+                                 <p>Go to Tokyo</p>
+                              </div>
+                           </div>
+                           <div class="sp-question-item">
+                              <div class="sp-question-box" style="background-color: #B277FF;color: #DCE7F9">
+                                 <h5>Biggest risk I’ve taken?</h5>
+                                 <p>Launch Skilbie</p>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>My proud moments</h3>
+                        </div>
+                        <div class="student-profile-post-list-outer">
+                           <div class="student-profile-post-list student-profile-post-slider pb-0 slick-initialized slick-slider">
+                              <div class="slick-list draggable">
+                                 <div class="slick-track" style="opacity: 1; width: 1530px; transform: translate3d(0px, 0px, 0px);">
+                                    <div class="student-profile-post-item slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 510px;" tabindex="0">
+                                       <div class="student-profile-content overflow-hidden w-100 h-100 d-flex flex-column">
+                                          <div class="st-img-box"><img src="include/images/pround-moment-img-1.jpg"></div>
+                                          <div class="st-content-box d-flex align-items-end">
+                                             <div class="st-icon-box"><img src="include/images/pen-icon.svg"></div>
+                                             <div class="st-text-box">
+                                                <p> July 2016 </p>
+                                                <h5> Completed my master degree </h5>
+                                                <a href="!#" tabindex="0">View description</a>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="student-profile-post-item slick-slide slick-active" data-slick-index="1" aria-hidden="false" style="width: 510px;" tabindex="0">
+                                       <div class="student-profile-content overflow-hidden w-100 h-100 d-flex flex-column">
+                                          <div class="st-img-box"><img src="include/images/pround-moment-img-2.jpg"></div>
+                                          <div class="st-content-box d-flex align-items-end">
+                                             <div class="st-icon-box"><img src="include/images/pen-icon.svg"></div>
+                                             <div class="st-text-box">
+                                                <p> July 2016 </p>
+                                                <h5> Backpacked the John Muir Trail </h5>
+                                                <a href="!#" tabindex="0">View description</a>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="student-profile-post-item slick-slide" data-slick-index="2" aria-hidden="true" style="width: 510px;" tabindex="-1">
+                                       <div class="student-profile-content overflow-hidden w-100 h-100 d-flex flex-column">
+                                          <div class="st-img-box"><img src="include/images/pround-moment-img-3.jpg"></div>
+                                          <div class="st-content-box d-flex align-items-end">
+                                             <div class="st-icon-box"><img src="include/images/pen-icon.svg"></div>
+                                             <div class="st-text-box">
+                                                <p> July 2016 </p>
+                                                <h5> Completed Diploma in Design thinking </h5>
+                                                <a href="!#" tabindex="-1">View description</a>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>Education</h3>
+                        </div>
+                        <ul class="nd-block-list">
+                           <li class="nd-block-item">
+                              <div class="nd-block-box light-blue-bg d-flex flex-wrap">
+                                 <div class="nd-block-box-img"><img src="include/images/graduation-cap.svg" alt=""></div>
+                                 <div class="nd-block-text">
+                                    <div class="nd-block-box-text">
+                                       <h6>Queensland University of Technology</h6>
+                                       <p>Bachelors of Brisbane</p>
+                                    </div>
+                                    <div class="nd-block-box-right text-right">
+                                       <h6>4 years</h6>
+                                       <p>Feb 2016 - Sep 2020</p>
+                                    </div>
+                                 </div>
+                              </div>
+                           </li>
+                        </ul>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>Experience</h3>
+                        </div>
+                        <ul class="nd-block-list">
+                           <li class="nd-block-item">
+                              <div class="nd-block-box light-blue-bg d-flex flex-wrap">
+                                 <div class="nd-block-box-img"><img src="include/images/briefcase.svg" alt=""></div>
+                                 <div class="nd-block-text">
+                                    <div class="nd-block-box-text">
+                                       <h6>NETFLIX</h6>
+                                       <p>Lead Product Designer</p>
+                                    </div>
+                                    <div class="nd-block-box-right text-right">
+                                       <h6>4 years</h6>
+                                       <p>Feb 2016 - Sep 2020</p>
+                                    </div>
+                                 </div>
+                              </div>
+                           </li>
+                           <li class="nd-block-item">
+                              <div class="nd-block-box light-blue-bg d-flex flex-wrap">
+                                 <div class="nd-block-box-img"><img src="include/images/briefcase.svg" alt=""></div>
+                                 <div class="nd-block-text">
+                                    <div class="nd-block-box-text">
+                                       <h6>SWEAT</h6>
+                                       <p>Lead Product Designer</p>
+                                    </div>
+                                    <div class="nd-block-box-right text-right">
+                                       <h6>4 years</h6>
+                                       <p>Feb 2016 - Sep 2020</p>
+                                    </div>
+                                 </div>
+                              </div>
+                           </li>
+                        </ul>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>Competencies</h3>
+                        </div>
+                        <div class="competencies-list light-blue-bg">
+                           <div class="competencies-item">
+                              <div class="competencies-box">
+                                 <h3>Skills</h3>
+                                 <ul class="page-tag-list d-flex flex-wrap">
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Figma</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">HTML</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">CSS</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Framer</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Sketch</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Prototyping</div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                           <div class="competencies-item">
+                              <div class="competencies-box">
+                                 <h3>Tools</h3>
+                                 <ul class="page-tag-list d-flex flex-wrap">
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">English language</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Spanish</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">French</div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                           <div class="competencies-item">
+                              <div class="competencies-box">
+                                 <h3>Languages</h3>
+                                 <ul class="page-tag-list d-flex flex-wrap">
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">English language</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Spanish</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">French</div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                           <div class="competencies-item">
+                              <div class="competencies-box">
+                                 <h3>Interests</h3>
+                                 <ul class="page-tag-list d-flex flex-wrap">
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Product design</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">Interaction design</div>
+                                    </li>
+                                    <li class="pt-item">
+                                       <div class="btn-labeled has-no-icon font-md-size">3D design</div>
+                                    </li>
+                                 </ul>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>My portfolio</h3>
+                        </div>
+                        <div class="new-student-portfolio">
+                           <div class="new-student-portfolio-list new-student-portfolio-slider w-100 pb-0 slick-initialized slick-slider">
+                              <div class="slick-list draggable">
+                                 <div class="slick-track" style="opacity: 1; width: 1496px; transform: translate3d(0px, 0px, 0px);">
+                                    <div class="new-student-portfolio-item slick-slide slick-current slick-active" style="width: 374px;" tabindex="0" data-slick-index="0" aria-hidden="false">
+                                       <div class="new-student-portfolio-box">
+                                          <div class="nsp-img">
+                                             <img src="include/images/new-student-portfolio-img.jpg">
+                                          </div>
+                                          <div class="student-portfolio-text-box">
+                                             <div class="nsp-text">
+                                                <h5> Fitness application </h5>
+                                             </div>
+                                             <div class="new-student-portfolio-icon-box ">
+                                                <a href="!#" class="student-portfolio-icon" tabindex="0"><img src="include/images/star-icon.svg"></a>
+                                                <div class="btn-group dropup">
+                                                   <a href="!#" class="student-portfolio-icon dropdown-toggle " data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" tabindex="0"> <img src="include/images/dots-icon.svg"></a>
+                                                   <div class="dropdown-group">
+                                                      <div class="dropdown-menu dropdown-menu-right">
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Edit project </a>
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Delete project </a>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="new-student-portfolio-item slick-slide slick-active" style="width: 374px;" tabindex="0" data-slick-index="1" aria-hidden="false">
+                                       <div class="new-student-portfolio-box">
+                                          <div class="nsp-img">
+                                             <img src="include/images/new-student-portfolio-img.jpg">
+                                          </div>
+                                          <div class="student-portfolio-text-box">
+                                             <div class="nsp-text">
+                                                <h5> Fitness application </h5>
+                                             </div>
+                                             <div class="new-student-portfolio-icon-box ">
+                                                <a href="!#" class="student-portfolio-icon" tabindex="0"><img src="include/images/star-icon.svg"></a>
+                                                <div class="btn-group dropup">
+                                                   <a href="!#" class="student-portfolio-icon dropdown-toggle " data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" tabindex="0"> <img src="include/images/dots-icon.svg"></a>
+                                                   <div class="dropdown-group">
+                                                      <div class="dropdown-menu dropdown-menu-right">
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Edit project </a>
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Delete project </a>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="new-student-portfolio-item slick-slide slick-active" style="width: 374px;" tabindex="0" data-slick-index="2" aria-hidden="false">
+                                       <div class="new-student-portfolio-box">
+                                          <div class="nsp-img">
+                                             <img src="include/images/new-student-portfolio-img.jpg">
+                                          </div>
+                                          <div class="student-portfolio-text-box">
+                                             <div class="nsp-text">
+                                                <h5> Fitness application </h5>
+                                             </div>
+                                             <div class="new-student-portfolio-icon-box ">
+                                                <a href="!#" class="student-portfolio-icon" tabindex="0"><img src="include/images/star-icon.svg"></a>
+                                                <div class="btn-group dropup">
+                                                   <a href="!#" class="student-portfolio-icon dropdown-toggle " data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" tabindex="0"> <img src="include/images/dots-icon.svg"></a>
+                                                   <div class="dropdown-group">
+                                                      <div class="dropdown-menu dropdown-menu-right">
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Edit project </a>
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Delete project </a>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="new-student-portfolio-item slick-slide" style="width: 374px;" tabindex="-1" data-slick-index="3" aria-hidden="true">
+                                       <div class="new-student-portfolio-box">
+                                          <div class="nsp-img">
+                                             <img src="include/images/new-student-portfolio-img.jpg">
+                                          </div>
+                                          <div class="student-portfolio-text-box">
+                                             <div class="nsp-text">
+                                                <h5> Fitness application </h5>
+                                             </div>
+                                             <div class="new-student-portfolio-icon-box ">
+                                                <a href="!#" class="student-portfolio-icon" tabindex="-1"><img src="include/images/star-icon.svg"></a>
+                                                <div class="btn-group dropup">
+                                                   <a href="!#" class="student-portfolio-icon dropdown-toggle " data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" tabindex="-1"> <img src="include/images/dots-icon.svg"></a>
+                                                   <div class="dropdown-group">
+                                                      <div class="dropdown-menu dropdown-menu-right">
+                                                         <a href="!#" class="dropdown-item" tabindex="-1"> Edit project </a>
+                                                         <a href="!#" class="dropdown-item" tabindex="-1"> Delete project </a>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>Skilbi portfolio</h3>
+                        </div>
+                        <div class="new-skilbi-portfolio">
+                           <div class="new-skilbi-portfolio-list new-skilbi-portfolio-slider w-100 pb-0 slick-initialized slick-slider">
+                              <div class="slick-list draggable">
+                                 <div class="slick-track" style="opacity: 1; width: 1650px; transform: translate3d(0px, 0px, 0px);">
+                                    <div class="new-skilbi-portfolio-item slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 805px;" tabindex="0">
+                                       <div class="new-skilbi-portfolio-box">
+                                          <div class="nsf-img">
+                                             <img src="include/images/student-fitness-img.jpg">
+                                          </div>
+                                          <div class="new-skilbi-portfolio-text-box">
+                                             <div class="nsf-text">
+                                                <h5> Fitness application </h5>
+                                                <p> Completed in product design pathway</p>
+                                             </div>
+                                             <div class="new-student-portfolio-icon-box ">
+                                                <a href="!#" class="student-portfolio-icon" tabindex="0"><img src="include/images/star-icon.svg"></a>
+                                                <div class="btn-group dropup">
+                                                   <a href="!#" class="student-portfolio-icon dropdown-toggle " data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" tabindex="0"> <img src="include/images/dots-icon.svg"></a>
+                                                   <div class="dropdown-group">
+                                                      <div class="dropdown-menu dropdown-menu-right">
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Edit project </a>
+                                                         <a href="!#" class="dropdown-item" tabindex="0"> Delete project </a>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="new-skilbi-portfolio-item slick-slide" data-slick-index="1" aria-hidden="true" style="width: 805px;" tabindex="-1">
+                                       <div class="new-skilbi-portfolio-box">
+                                          <div class="nsf-img">
+                                             <img src="include/images/student-fitness-img.jpg">
+                                          </div>
+                                          <div class="new-skilbi-portfolio-text-box">
+                                             <div class="nsf-text">
+                                                <h5> Fitness application </h5>
+                                                <p> Completed in product design pathway</p>
+                                             </div>
+                                             <div class="new-student-portfolio-icon-box ">
+                                                <a href="!#" class="student-portfolio-icon" tabindex="-1"><img src="include/images/star-icon.svg"></a>
+                                                <div class="btn-group dropup">
+                                                   <a href="!#" class="student-portfolio-icon dropdown-toggle " data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" tabindex="-1"> <img src="include/images/dots-icon.svg"></a>
+                                                   <div class="dropdown-group">
+                                                      <div class="dropdown-menu dropdown-menu-right">
+                                                         <a href="!#" class="dropdown-item" tabindex="-1"> Edit project </a>
+                                                         <a href="!#" class="dropdown-item" tabindex="-1"> Delete project </a>
+                                                      </div>
+                                                   </div>
+                                                </div>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>Skilbi Achievements</h3>
+                        </div>
+                        <div class="achievements-card-list-outer">
+                           <div class="achievements-card-list achievements-card-slider full-height pb-0 slick-initialized slick-slider">
+                              <div class="slick-list draggable">
+                                 <div class="slick-track" style="opacity: 1; width: 4288px; transform: translate3d(-1072px, 0px, 0px);">
+                                    <div class="achievements-card-item slick-slide slick-cloned" data-slick-index="-2" aria-hidden="true" style="width: 536px;" tabindex="-1">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-2.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Figma Challenge: Create Components </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="achievements-card-item slick-slide slick-cloned" data-slick-index="-1" aria-hidden="true" style="width: 536px;" tabindex="-1">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-1.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Product Design Pathway </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="achievements-card-item slick-slide slick-current slick-active" data-slick-index="0" aria-hidden="false" style="width: 536px;" tabindex="0">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-1.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Product Design Pathway </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="achievements-card-item slick-slide slick-active" data-slick-index="1" aria-hidden="false" style="width: 536px;" tabindex="0">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-2.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Figma Challenge: Create Components </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="achievements-card-item slick-slide" data-slick-index="2" aria-hidden="true" style="width: 536px;" tabindex="-1">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-1.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Product Design Pathway </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="achievements-card-item slick-slide slick-cloned" data-slick-index="3" aria-hidden="true" style="width: 536px;" tabindex="-1">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-1.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Product Design Pathway </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="achievements-card-item slick-slide slick-cloned" data-slick-index="4" aria-hidden="true" style="width: 536px;" tabindex="-1">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-2.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Figma Challenge: Create Components </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                    <div class="achievements-card-item slick-slide slick-cloned" data-slick-index="5" aria-hidden="true" style="width: 536px;" tabindex="-1">
+                                       <div class="achievements-card-box">
+                                          <div class="achievements-card-bg">
+                                             <img src="include/images/achievements-bg-img-1.jpg" alt="">
+                                          </div>
+                                          <div class="achievements-card-content">
+                                             <div class="achievements-card-upper">
+                                                <div class="achievements-card-icon-box">
+                                                   <img src="include/images/ds-yellow-star.svg">
+                                                </div>
+                                                <div class="achievements-card-text-box">
+                                                   <h5> Product Design Pathway </h5>
+                                                   <p> You successfully finished product design pathway </p>
+                                                </div>
+                                             </div>
+                                             <div class="achievements-card-lower">
+                                                <p> 12th May, 2020 </p>
+                                             </div>
+                                          </div>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="row-page-row-widget">
+                        <div class="heading-badge d-flex">
+                           <div class="hb-image"><img src="include/images/circle-heading.svg" alt=""></div>
+                           <h3>Awards &amp; Certificates</h3>
+                        </div>
+                        <ul class="nd-block-list">
+                           <li class="nd-block-item">
+                              <div class="nd-block-box light-blue-bg d-flex flex-wrap">
+                                 <div class="nd-block-box-img"><img src="include/images/award.svg" alt=""></div>
+                                 <div class="nd-block-text">
+                                    <div class="nd-block-box-text">
+                                       <h6>Project Frontend + The Best To Find What You Need</h6>
+                                       <p>Issued by:Interaction Design Foundation (IxDF)</p>
+                                    </div>
+                                    <div class="nd-block-box-right text-right">
+                                       <h6>Issue date</h6>
+                                       <p>Feb 2016 - Sep 2020</p>
+                                    </div>
+                                 </div>
+                              </div>
+                           </li>
+                           <li class="nd-block-item">
+                              <div class="nd-block-box light-blue-bg d-flex flex-wrap">
+                                 <div class="nd-block-box-img"><img src="include/images/award.svg" alt=""></div>
+                                 <div class="nd-block-text">
+                                    <div class="nd-block-box-text">
+                                       <h6>Project Frontend + The Best To Find What You Need</h6>
+                                       <p>Issued by:Interaction Design Foundation (IxDF)</p>
+                                    </div>
+                                    <div class="nd-block-box-right text-right">
+                                       <h6>Issue date</h6>
+                                       <p>Feb 2016 - Sep 2020</p>
+                                    </div>
+                                 </div>
+                              </div>
+                           </li>
+                           <li class="nd-block-item">
+                              <div class="nd-block-box light-blue-bg d-flex flex-wrap">
+                                 <div class="nd-block-box-img"><img src="include/images/award.svg" alt=""></div>
+                                 <div class="nd-block-text">
+                                    <div class="nd-block-box-text">
+                                       <h6>Project Frontend + The Best To Find What You Need</h6>
+                                       <p>Issued by:Interaction Design Foundation (IxDF)</p>
+                                    </div>
+                                    <div class="nd-block-box-right text-right">
+                                       <h6>Issue date</h6>
+                                       <p>Feb 2016 - Sep 2020</p>
+                                    </div>
+                                 </div>
+                              </div>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <!-- ============================== Section End   =================================== -->
+            </div>
+         </div>
+         <!-- New Dashboard Main End -->
+      </div>
+      <!-- ==================== New Dashboard Outer End ============== --> 
+      <div class="sidebar-overlay"></div>
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

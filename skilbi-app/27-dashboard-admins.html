@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+     
+      <!-- ============================== ADMIN PANNEL START HERE ================================== -->
+      <div class="admin-pannel-wrapper has-gray-bg min-vh-100 font-family-plus-jakarta-sans d-flex flex-wrap">
+        <div class="admin-sidebar-pannel white-bg d-flex flex-column h-100">
+            <div class="admin-sidebar-pannel-head">
+                <button type="button" class="pannel-back-button text-uppercase d-flex align-items-center justify-content-center rounded-pill"><img src="include/images/arrow-left-2.svg" alt="">BACK</button>
+                <h1 class="admin-page-title mb-0 text-capitalize">Settings</h1>
+            </div>
+            <div class="admin-sidebar-pannel-body flex-grow-1 add-custom-scroll">
+                <ul class="menu">
+                    <li class="menu-header"><span>Workflows</span></li>
+                    <li class="menu-item"><a href="#!">Email templates</a></li>
+                    <li class="menu-item"><a href="#!">Email triggers</a></li>
+                    <li class="menu-item"><a href="#!">Integrations</a></li>
+                    <li class="menu-item"><a href="#!">Enterprise Info</a></li>
+                    <li class="menu-item active"><a href="#!">Admins</a></li>
+                    <li class="menu-item"><a href="#!">Rating metrics</a></li>
+                    <li class="menu-item"><a href="#!">Transaction history</a></li>
+                    <li class="menu-item"><a href="#!">Card and billing info</a></li>
+                    <li class="menu-header"><span>My account</span></li>
+                    <li class="menu-item"><a href="#!">Personal Info</a></li>
+                    <li class="menu-item"><a href="#!">Branding</a></li>
+                    <li class="menu-item"><a href="#!">Security</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="admin-main-pannel">
+            <div class="admin-main-pannel-box white-bg w-100 h-100 d-flex flex-column">
+                <div class="ampb-header d-flex align-items-center justify-content-between">
+                    <div class="align-self-end">
+                        <h2>Admins</h2>
+                    </div>
+                    <button type="button" class="green-buttun-green d-flex align-items-center justify-content-center">Add admin</button>
+                </div>
+                <div class="ampb-body flex-grow-1">
+                    <div class="ampb-table-wrapper">                        
+                        <div class="nd-t-filter-row d-flex flex-wrap align-items-center">
+                            <div class="nd-t-filter-left w-50">
+                               <div class="nd-filter-title fw-semibold text-dark">All admins (08)</div>
+                            </div>
+                            <div class="nd-t-filter-right w-50">
+                               <div class="t-filter-group d-flex align-items-center justify-content-end">
+                                  <div class="t-filter-item">
+                                     <div class="custom-search-custom-box d-flex align-items-center position-relative">
+                                        <input type="text" class="custom-search-custom w-100 h-100" placeholder="Search...">
+                                        <button type="button" class="custom-search-button d-flex align-items-center justify-content-center"><img src="include/images/iconly-search.svg" alt=""></button>
+                                     </div>
+                                  </div>
+                                  <div class="t-filter-item">
+                                     <button type="button" class="filter-custom-btn"><img src="include/images/ds-blue-filter-icon.svg" alt=""></button>
+                                  </div>
+                               </div>
+                            </div>
+                        </div>
+                        <!-- <div class="table-responsive"> -->
+                            <table class="table admin-table text-dark">
+                                <thead>
+                                  <tr>
+                                    <th style="width: 23%;">
+                                        <div class="th-row-group d-flex align-items-center">
+                                            <button type="button" class="sorting-button d-flex align-items-center justify-content-center"><img src="include/images/two-arrow-2.svg" alt="" /></button>
+                                            <div class="th-row-title">Name</div>
+                                        </div>
+                                    </th>
+                                    <th style="width: 19%;">
+                                        <div class="th-row-group d-flex align-items-center">
+                                            <button type="button" class="sorting-button d-flex align-items-center justify-content-center"><img src="include/images/two-arrow-2.svg" alt="" /></button>
+                                            <div class="th-row-title">access level</div>
+                                        </div>
+                                    </th>
+                                    <th style="width: 23%;">
+                                        <div class="th-row-group d-flex align-items-center">
+                                            <button type="button" class="sorting-button d-flex align-items-center justify-content-center"><img src="include/images/two-arrow-2.svg" alt="" /></button>
+                                            <div class="th-row-title">Products</div>
+                                        </div>
+                                    </th>
+                                    <th>
+                                        <div class="th-row-group d-flex align-items-center">
+                                            <button type="button" class="sorting-button d-flex align-items-center justify-content-center"><img src="include/images/two-arrow-2.svg" alt="" /></button>
+                                            <div class="th-row-title">Last login</div>
+                                        </div>
+                                    </th>
+                                    <th style="width:111px;">ACTION</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  <tr>
+                                    <td>
+                                        <div class="admin-profile d-flex flex-wrap align-items-center">
+                                            <div class="admin-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                               <img src="include/images/alission.jpg" alt="">
+                                            </div>
+                                            <div class="admin-profile-content d-flex flex-column">
+                                               <p>Allison Hazel</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="security-user-block d-flex align-items-center">
+                                            <div class="security-user-img"><img src="include/images/security-user-blue.svg" alt="security user blue"></div>
+                                            <div class="security-user-text">Super admin</div>
+                                        </div>
+                                    </td>
+                                    <td>Mentorship</td>
+                                    <td>May 21, 2022  @ 11:20PM</td>
+                                    <td>
+                                        <div class="dropdown page-dropdown-page d-flex align-items-center">
+                                            <button class="dropdown-toggle admin-toggler-button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                <img src="include/images/fa-ellipsis-h.svg" alt="">
+                                            </button>
+                                            <div class="dropdown-menu dropdown-menu-right">
+                                               <a href="#" class="dropdown-item"> Edit user</a>
+                                               <a href="#" class="dropdown-item"> Remove user </a>
+                                            </div>
+                                        </div>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                        <div class="admin-profile d-flex flex-wrap align-items-center">
+                                            <div class="admin-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                               <img src="include/images/alission.jpg" alt="">
+                                            </div>
+                                            <div class="admin-profile-content d-flex flex-column">
+                                               <p>Allison Hazel</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="security-user-block d-flex align-items-center">
+                                            <div class="security-user-img"><img src="include/images/security-user-blue.svg" alt="security user blue"></div>
+                                            <div class="security-user-text">Admin</div>
+                                        </div>
+                                    </td>
+                                    <td>Mentorship</td>
+                                    <td>May 21, 2022  @ 11:20PM</td>
+                                    <td>
+                                        <div class="dropdown page-dropdown-page d-flex align-items-center">
+                                            <button class="dropdown-toggle admin-toggler-button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/fa-ellipsis-h.svg" alt=""></button>
+                                            <div class="dropdown-menu dropdown-menu-right">
+                                               <a href="#" class="dropdown-item"> Edit user</a>
+                                               <a href="#" class="dropdown-item"> Remove user </a>
+                                            </div>
+                                        </div>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                        <div class="admin-profile d-flex flex-wrap align-items-center">
+                                            <div class="admin-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                               <img src="include/images/alission.jpg" alt="">
+                                            </div>
+                                            <div class="admin-profile-content d-flex flex-column">
+                                               <p>Allison Hazel</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="security-user-block d-flex align-items-center">
+                                            <div class="security-user-img"><img src="include/images/security-user-blue.svg" alt="security user blue"></div>
+                                            <div class="security-user-text">Manager</div>
+                                        </div>
+                                    </td>
+                                    <td>Recruitment</td>
+                                    <td>May 21, 2022  @ 11:20PM</td>
+                                    <td>
+                                        <div class="dropdown page-dropdown-page d-flex align-items-center">
+                                            <button class="dropdown-toggle admin-toggler-button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/fa-ellipsis-h.svg" alt=""></button>
+                                            <div class="dropdown-menu dropdown-menu-right">
+                                               <a href="#" class="dropdown-item">Edit user</a>
+                                               <a href="#" class="dropdown-item">Remove user </a>
+                                            </div>
+                                        </div>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                        <div class="admin-profile d-flex flex-wrap align-items-center">
+                                            <div class="admin-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                               <img src="include/images/alission.jpg" alt="">
+                                            </div>
+                                            <div class="admin-profile-content d-flex flex-column">
+                                               <p>Allison Hazel</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="security-user-block d-flex align-items-center">
+                                            <div class="security-user-img"><img src="include/images/security-user-blue.svg" alt="security user blue"></div>
+                                            <div class="security-user-text">Admin</div>
+                                        </div>
+                                    </td>
+                                    <td>Mentor & Recruit</td>
+                                    <td>May 21, 2022  @ 11:20PM</td>
+                                    <td>
+                                        <div class="dropdown page-dropdown-page d-flex align-items-center">
+                                            <button class="dropdown-toggle admin-toggler-button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/fa-ellipsis-h.svg" alt=""></button>
+                                            <div class="dropdown-menu dropdown-menu-right">
+                                               <a href="#" class="dropdown-item"> Edit user</a>
+                                               <a href="#" class="dropdown-item"> Remove user </a>
+                                            </div>
+                                        </div>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td>
+                                        <div class="admin-profile d-flex flex-wrap align-items-center">
+                                            <div class="admin-profile-img rounded-circle d-flex align-items-center justify-content-center overflow-hidden">
+                                               <img src="include/images/alission.jpg" alt="">
+                                            </div>
+                                            <div class="admin-profile-content d-flex flex-column">
+                                               <p>Allison Hazel</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <div class="security-user-block d-flex align-items-center position-relative">
+                                            <div class="security-user-img"><img src="include/images/security-user-blue.svg" alt="security user blue"></div>
+                                            <div class="security-user-text">Super admin</div>
+                                            <div class="alert-left alert alert-dismissible fade show" role="alert">
+                                                <div class="alert-head d-flex align-items-center position-relative">
+                                                    <h6>Access</h6>
+                                                    <button type="button" class="alert-left-close" data-dismiss="alert" aria-label="Close">
+                                                    <img src="include/images/close_big-24x24.svg" alt="">
+                                                    </button>
+                                                </div>
+                                                <ul class="white-dots-list">
+                                                    <li>Create and Post job.</li>
+                                                    <li>Delete job.</li>
+                                                    <li>Manage Applicants and Job (chat, hiring team & interviews).</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Mentorship</td>
+                                    <td>May 21, 2022  @ 11:20PM</td>
+                                    <td>
+                                        <div class="dropdown page-dropdown-page d-flex align-items-center">
+                                            <button class="dropdown-toggle admin-toggler-button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><img src="include/images/fa-ellipsis-h.svg" alt=""></button>
+                                            <div class="dropdown-menu dropdown-menu-right">
+                                               <a href="#" class="dropdown-item"> Edit user</a>
+                                               <a href="#" class="dropdown-item"> Remove user </a>
+                                            </div>
+                                        </div>
+                                    </td>
+                                  </tr>
+                                 
+                                </tbody>
+                            </table>
+                        <!-- </div> -->
+
+                    </div>
+                </div>
+            </div>
+        </div>
+      </div>
+      <!-- ============================== ADMIN PANNEL END HERE ==================================== -->
+
+      <script src="include/js/jquery-2.2.2.min.js"></script>
+      <script src="include/js/bootstrap.min.js"></script>
+      <script src="include/js/main.js"></script>
+      <script src="include/js/custom.js"></script>  
+   </body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>skilbi</title>
+      <link rel="icon" href="include/images/favicon.png" sizes="32x32" />
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+      <link href="include/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+      <link href="include/css/style.css" rel="stylesheet" type="text/css" />
+      <script src="https://kit.fontawesome.com/20dd01c86d.js" crossorigin="anonymous"></script>     
+   </head>
+   <body>
+
+    <!-- ================================ Page Content Start ========================= -->
+    <div class="page-enterprise-container font-family-plus-jakarta-sans page-dark-bg min-vh-100 position-relative align-items-center justify-content-center">
+        <img class="page-enterprise-bg" src="include/images/page-shape-01.png" alt="" />
+        <img class="star-shape-5" src="include/images/star-shape-5.svg" alt="" />
+        <div class="container h-100">
+            <div class="row h-100">
+                <div class="col-md-12 position-relative">
+                    <div class="page-enterprise-box w-100 min-vh-100 d-flex flex-column position-relative">                        
+                        <div class="page-logo-area"><img src="include/images/page-logo.svg" alt="" /></div>
+                        <div class="page-content-box flex-xl-grow-1 d-flex flex-column  mx-auto position-relative">
+                            <div class="page-content-head">
+                                <div class="step-row-parent d-flex flex-wrap">
+                                    <div class="step-row-child">
+                                    <div class="step-row-progress rounded-pill overflow-hidden">
+                                        <div class="step-progressor" style="width:100%"></div>
+                                    </div>
+                                    </div>
+                                    <div class="step-row-child">
+                                    <div class="step-row-progress rounded-pill overflow-hidden">
+                                        <div class="step-progressor" style="width:0%"></div>
+                                    </div>
+                                    </div>
+                                    <div class="step-row-child">
+                                    <div class="step-row-progress rounded-pill overflow-hidden">
+                                        <div class="step-progressor" style="width:0%;"></div>
+                                    </div>
+                                    </div>
+                                    <div class="step-row-child">
+                                    <div class="step-row-progress rounded-pill overflow-hidden">
+                                        <div class="step-progressor" style="width:0%;"></div>
+                                    </div>
+                                    </div>
+                                    <div class="step-row-child">
+                                    <div class="step-row-progress rounded-pill overflow-hidden">
+                                        <div class="step-progressor" style="width:0%;"></div>
+                                    </div>
+                                    </div>
+                                    <div class="step-row-child">
+                                    <div class="step-row-progress rounded-pill overflow-hidden">
+                                        <div class="step-progressor" style="width:0%;"></div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="page-content-body flex-grow-1 add-custom-scroll">
+                                <div class="page-content-heading text-center">
+                                    <h1>Create account</h1>
+                                    <p>Let’s create an account for you</p>
+                                </div>
+                                <fieldset>
+                                    <div class="pannel-form-group">
+                                        <label for="enterpriseName">Enterprise name</label>
+                                        <input type="text" class="new-form-control" id="enterpriseName" />
+                                    </div>
+                                </fieldset>
+                                <fieldset>
+                                    <div class="pannel-form-group">
+                                        <label for="email">Email address</label>
+                                        <input type="email" class="new-form-control" id="email" />
+                                    </div>
+                                </fieldset>
+                                <fieldset>
+                                    <div class="pannel-form-group">
+                                        <label for="password" class="form-label">Password</label>
+                                        <div class="input-group">
+                                        <input type="password" id="passwd" name="passwd" class="new-form-control">
+                                        <div class="eye-icon-box">
+                                            <img src="include/images/eye.svg"  onClick="showPwd('passwd', this)" alt="" />
+                                        </div>
+                                        <div class="input-group-dropdown">
+                                            <div class="input-group-flex d-flex align-items-center">Strength <label class="badge red">Weak</label></div>
+                                            <ul class="tickicon-list">
+                                                <li class="tickicon-item">
+                                                    <div class="tickicon-box position-relative">
+                                                    <div class="tickicon"><img src="include/images/!tick-icon01.svg" alt="" /></div>
+                                                    Must contain 6-24 characters
+                                                    </div>
+                                                </li>
+                                                <li class="tickicon-item">
+                                                    <div class="tickicon-box position-relative">
+                                                    <div class="tickicon"><img src="include/images/!tick-icon01.svg" alt="" /></div>
+                                                    Must contain a uppercase letter
+                                                    </div>
+                                                </li>
+                                                <li class="tickicon-item">
+                                                    <div class="tickicon-box position-relative">
+                                                    <div class="tickicon"><img src="include/images/!warning-icon01.svg" alt="" /></div>
+                                                    Include at least a number or symbol
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-check blue-tick-checkbox">
+                                        <input class="form-check-input" type="checkbox" value="" id="agree">
+                                        <label class="form-check-label m-0" for="agree">By continuing you agree to our <a href="#!">terms & conditions</a></label>
+                                    </div>
+                                </fieldset>
+                            </div>
+                            <div class="page-content-footer">
+                                <div class="member-hero-btn-group d-flex flex-wrap align-items-center">
+                                    <div class="member-hero-item"><a href="#!" target="_blank" class="btn btn-default-outline btn-block">Back</a></div>
+                                    <div class="member-hero-item"><a href="#!" target="_blank" class="btn btn-default-green btn-block">Continue</a></div>
+                                </div>
+                            </div>                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ================================ Page Content End =========================== -->
+
+    <script src="include/js/jquery-2.2.2.min.js"></script>
+    <script src="include/js/bootstrap.min.js"></script>
+    <script src="include/js/main.js"></script>
+    <script src="include/js/custom.js"></script>  
+ </body>
+</html>
